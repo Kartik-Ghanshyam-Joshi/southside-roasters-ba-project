@@ -1,0 +1,498 @@
+feedback_id,customer_id,order_id,feedback_date,rating,comment
+F0001,C11081,O500101,2025-09-26,3,Great coffee but the price rise hurt.
+F0002,C11596,O509161,2026-08-23,5,"Decaf actually tastes like real coffee, love it."
+F0003,C10376,O507364,2026-08-03,1,Took over a week to arrive to Sydney.
+F0004,C11272,O508531,2025-11-12,5,"The Ethiopia is incredible, best coffee I've had."
+F0005,C11324,O510643,2026-07-19,1,I want to pause my subscription for a holiday.
+F0006,C10115,O512624,2026-05-27,1,Roast was darker than usual this time.
+F0007,C10535,O500554,2025-11-13,1,Emailed twice and no reply.
+F0008,C11053,O511770,2026-01-12,3,Took a week to get a response about my refund.
+F0009,C11599,O504009,2026-05-03,5,Consistently fantastic beans.
+F0010,C11218,O508370,2026-04-09,5,Espresso blend tastes amazing in my machine.
+F0011,C11074,O511488,2025-11-10,1,My subscription bag keeps arriving late since you changed couriers.
+F0012,C11569,O503121,2026-09-26,1,Love the beans but the delivery has been unreliable lately.
+F0013,C10139,O501181,2026-07-22,1,Late again. Thinking about cancelling.
+F0014,C11156,O510159,2025-11-20,5,Consistently fantastic beans.
+F0015,C11445,O505248,2026-02-25,2,Would like to swap beans each month.
+F0016,C11140,O508500,2026-05-07,2,Courier left it at the wrong address.
+F0017,C11299,O513828,2026-10-25,2,Love the beans but the delivery has been unreliable lately.
+F0018,C11426,O507509,2026-07-05,1,Took a week to get a response about my refund.
+F0019,C10872,O505822,2025-08-26,2,A bit expensive compared to the supermarket.
+F0020,C11580,O504917,2026-05-10,3,Postage costs too much for one bag.
+F0021,C10907,O508689,2026-03-18,4,Espresso blend tastes amazing in my machine.
+F0022,C10786,O512916,2026-07-14,2,The valve on the bag was broken.
+F0023,C11527,O501152,2026-02-27,1,Took a week to get a response about my refund.
+F0024,C11481,O512765,2026-06-17,5,"Decaf actually tastes like real coffee, love it."
+F0025,C10319,O500470,2026-01-19,1,Please let me skip a delivery without emailing.
+F0026,C10678,O502890,2026-08-20,2,Tracking said delivered but nothing came for 7 days.
+F0027,C10661,O500070,2026-07-08,3,Love the beans but the delivery has been unreliable lately.
+F0028,C11382,O505786,2026-10-23,3,My subscription bag keeps arriving late since you changed couriers.
+F0029,C11172,O509226,2025-09-01,2,Tracking said delivered but nothing came for 5 days.
+F0030,C10226,O509447,2026-01-26,5,Consistently fantastic beans.
+F0031,C11592,O502093,2026-02-23,3,"Prices have gone up, getting hard to justify."
+F0032,C11224,O511735,2026-01-06,5,"Decaf actually tastes like real coffee, love it."
+F0033,C10342,O500695,2026-10-04,1,Love the beans but the delivery has been unreliable lately.
+F0034,C11513,O506532,2026-08-31,5,"The Ethiopia is incredible, best coffee I've had."
+F0035,C10960,O508513,2025-10-29,1,Roast was darker than usual this time.
+F0036,C11640,O510991,2025-12-16,3,This batch tasted a bit stale.
+F0037,C10683,O509278,2026-06-01,5,Consistently fantastic beans.
+F0038,C10677,O506240,2026-04-06,3,This batch tasted a bit stale.
+F0039,C10681,O501749,2025-10-28,5,Consistently fantastic beans.
+F0040,C11439,O510590,2026-08-31,2,This batch tasted a bit stale.
+F0041,C10861,O504080,2026-07-17,5,Espresso blend tastes amazing in my machine.
+F0042,C11647,O509334,2026-05-09,2,The valve on the bag was broken.
+F0043,C10830,O509748,2025-11-26,5,Espresso blend tastes amazing in my machine.
+F0044,C10677,O506262,2026-09-09,5,Espresso blend tastes amazing in my machine.
+F0045,C11233,O507176,2026-01-10,2,Would like to swap beans each month.
+F0046,C11355,O506990,2026-09-17,1,Courier left it at the wrong address.
+F0047,C11425,O512146,2026-03-14,2,Bag arrived torn and beans spilled.
+F0048,C11426,O507487,2025-09-04,2,Tracking said delivered but nothing came for 7 days.
+F0049,C11233,O507164,2025-07-29,5,Consistently fantastic beans.
+F0050,C10749,O505553,2026-09-22,2,Great coffee but the price rise hurt.
+F0051,C10929,O504587,2026-01-22,4,Staff were super helpful at the markets.
+F0052,C11439,O510584,2026-06-09,5,"Decaf actually tastes like real coffee, love it."
+F0053,C10989,O502469,2025-10-12,1,Box was crushed on arrival.
+F0054,C10647,O503660,2026-08-13,5,Staff were super helpful at the markets.
+F0055,C10303,O506686,2026-02-25,3,A bit expensive compared to the supermarket.
+F0056,C10960,O508517,2025-12-24,1,Would love fully compostable packaging.
+F0057,C11539,O506290,2025-12-05,2,I want to pause my subscription for a holiday.
+F0058,C10120,O502128,2025-11-13,2,The valve on the bag was broken.
+F0059,C10735,O502457,2026-06-03,1,Courier left it at the wrong address.
+F0060,C11617,O500589,2026-04-18,5,Consistently fantastic beans.
+F0061,C10620,O511481,2025-11-11,5,"Decaf actually tastes like real coffee, love it."
+F0062,C10243,O506891,2026-12-02,1,Roast was darker than usual this time.
+F0063,C10602,O501978,2026-05-28,2,Roast was darker than usual this time.
+F0064,C10604,O508988,2026-05-03,3,Late again. Thinking about cancelling.
+F0065,C11135,O501376,2026-05-22,4,Customer service sorted my issue in minutes.
+F0066,C10049,O506668,2026-05-07,5,Consistently fantastic beans.
+F0067,C10797,O503760,2026-11-11,3,I want to pause my subscription for a holiday.
+F0068,C10342,O500691,2026-08-12,3,"Prices have gone up, getting hard to justify."
+F0069,C10201,O512562,2026-05-22,3,Would like to swap beans each month.
+F0070,C10984,O512218,2026-03-28,3,Late again. Thinking about cancelling.
+F0071,C11325,O502408,2026-11-12,3,"Third late delivery this month, very frustrating."
+F0072,C10309,O507809,2025-08-10,4,Consistently fantastic beans.
+F0073,C10788,O505444,2025-10-25,3,Roast was darker than usual this time.
+F0074,C11374,O504484,2025-08-28,5,"Decaf actually tastes like real coffee, love it."
+F0075,C10599,O513128,2026-08-11,1,Roast was darker than usual this time.
+F0076,C10166,O502632,2026-08-14,1,Late again. Thinking about cancelling.
+F0077,C10864,O514113,2026-11-24,4,Staff were super helpful at the markets.
+F0078,C10010,O500038,2026-11-13,2,Would love fully compostable packaging.
+F0079,C10843,O503880,2026-03-07,5,Consistently fantastic beans.
+F0080,C11323,O505184,2025-10-23,5,"The Ethiopia is incredible, best coffee I've had."
+F0081,C11146,O503983,2026-03-17,3,Would love fully compostable packaging.
+F0082,C11147,O511650,2025-12-17,3,This batch tasted a bit stale.
+F0083,C10749,O505548,2026-08-14,3,Emailed twice and no reply.
+F0084,C11600,O506175,2026-02-11,1,Box was crushed on arrival.
+F0085,C11189,O508620,2025-08-24,1,Bag arrived torn and beans spilled.
+F0086,C11325,O502394,2026-08-03,5,Espresso blend tastes amazing in my machine.
+F0087,C11230,O500159,2025-09-03,5,"Decaf actually tastes like real coffee, love it."
+F0088,C10429,O511346,2025-09-29,5,"The Ethiopia is incredible, best coffee I've had."
+F0089,C11273,O506931,2026-02-24,2,Tracking said delivered but nothing came for 3 days.
+F0090,C10353,O501593,2026-03-20,3,My subscription bag keeps arriving late since you changed couriers.
+F0091,C10114,O513522,2026-09-22,2,The valve on the bag was broken.
+F0092,C10014,O513002,2026-07-23,4,Staff were super helpful at the markets.
+F0093,C10830,O509769,2026-04-16,4,Customer service sorted my issue in minutes.
+F0094,C11169,O513788,2026-10-22,1,Roast was darker than usual this time.
+F0095,C10647,O503661,2026-08-26,3,Would love fully compostable packaging.
+F0096,C10390,O503010,2026-11-14,4,Espresso blend tastes amazing in my machine.
+F0097,C10292,O504316,2026-03-13,5,Espresso blend tastes amazing in my machine.
+F0098,C10152,O508186,2026-01-23,2,Roast was darker than usual this time.
+F0099,C10289,O508856,2026-11-14,1,Great coffee but the price rise hurt.
+F0100,C11644,O504157,2026-08-14,3,Took over a week to arrive to Brisbane.
+F0101,C11569,O503086,2026-01-22,1,I want to pause my subscription for a holiday.
+F0102,C10822,O509055,2025-07-17,5,Consistently fantastic beans.
+F0103,C10567,O511568,2025-11-27,4,"The Ethiopia is incredible, best coffee I've had."
+F0104,C10861,O504084,2026-09-08,2,Courier left it at the wrong address.
+F0105,C11445,O505259,2026-07-23,1,Great coffee but the price rise hurt.
+F0106,C10063,O509313,2026-04-14,5,Staff were super helpful at the markets.
+F0107,C10261,O502558,2026-01-28,5,"The Ethiopia is incredible, best coffee I've had."
+F0108,C11457,O506549,2025-11-22,3,Box was crushed on arrival.
+F0109,C11296,O501545,2026-02-14,2,Emailed twice and no reply.
+F0110,C11344,O511237,2025-08-26,3,"Third late delivery this month, very frustrating."
+F0111,C11078,O513986,2026-11-16,2,Roast was darker than usual this time.
+F0112,C11124,O508934,2025-09-02,1,Took a week to get a response about my refund.
+F0113,C10859,O510950,2026-06-05,1,This batch tasted a bit stale.
+F0114,C10289,O508851,2026-10-16,3,Took a week to get a response about my refund.
+F0115,C11269,O511639,2025-12-19,2,"Third late delivery this month, very frustrating."
+F0116,C10960,O508522,2026-03-05,1,This batch tasted a bit stale.
+F0117,C10853,O508460,2026-09-19,2,Great coffee but the price rise hurt.
+F0118,C10699,O511369,2025-10-09,5,"Decaf actually tastes like real coffee, love it."
+F0119,C10305,O510300,2026-11-04,1,Please let me skip a delivery without emailing.
+F0120,C10095,O512648,2026-06-05,1,Great coffee but the price rise hurt.
+F0121,C11049,O511594,2025-12-11,2,This batch tasted a bit stale.
+F0122,C10611,O513270,2026-08-27,1,A bit expensive compared to the supermarket.
+F0123,C10384,O502736,2026-03-31,5,Customer service sorted my issue in minutes.
+F0124,C10678,O502894,2026-10-13,1,Took over a week to arrive to Perth.
+F0125,C10052,O508463,2026-05-09,4,"Decaf actually tastes like real coffee, love it."
+F0126,C10878,O503548,2026-09-02,4,"The Ethiopia is incredible, best coffee I've had."
+F0127,C11019,O513479,2026-09-22,1,Took a week to get a response about my refund.
+F0128,C10097,O512344,2026-04-17,5,Espresso blend tastes amazing in my machine.
+F0129,C10618,O509792,2026-04-10,1,My subscription bag keeps arriving late since you changed couriers.
+F0130,C11420,O508570,2025-08-20,1,Love the beans but the delivery has been unreliable lately.
+F0131,C10454,O509024,2025-10-10,2,Box was crushed on arrival.
+F0132,C10795,O510094,2026-06-06,5,Espresso blend tastes amazing in my machine.
+F0133,C11323,O505192,2026-02-12,1,The valve on the bag was broken.
+F0134,C11402,O511834,2026-01-21,1,Box was crushed on arrival.
+F0135,C11576,O509860,2025-08-09,2,I want to pause my subscription for a holiday.
+F0136,C10308,O500733,2026-03-03,2,"Prices have gone up, getting hard to justify."
+F0137,C11074,O504796,2026-06-07,3,The valve on the bag was broken.
+F0138,C10197,O506766,2026-11-26,5,"Decaf actually tastes like real coffee, love it."
+F0139,C10333,O513175,2026-08-16,2,"Prices have gone up, getting hard to justify."
+F0140,C10073,O501617,2026-05-12,4,"The Ethiopia is incredible, best coffee I've had."
+F0141,C11124,O508954,2026-06-05,3,A bit expensive compared to the supermarket.
+F0142,C10604,O508993,2026-09-30,1,"Prices have gone up, getting hard to justify."
+F0143,C10933,O507052,2026-01-14,4,Consistently fantastic beans.
+F0144,C11646,O508635,2025-07-19,1,Great coffee but the price rise hurt.
+F0145,C10240,O503829,2026-04-02,3,Box was crushed on arrival.
+F0146,C10056,O512390,2026-04-26,2,Please let me skip a delivery without emailing.
+F0147,C10267,O513932,2026-11-04,5,Staff were super helpful at the markets.
+F0148,C10860,O504437,2026-07-02,2,Coffee arrived 5 days late again.
+F0149,C10115,O510349,2026-04-22,5,"The Ethiopia is incredible, best coffee I've had."
+F0150,C11398,O510021,2026-09-10,3,My subscription bag keeps arriving late since you changed couriers.
+F0151,C10988,O514079,2026-11-22,4,"Decaf actually tastes like real coffee, love it."
+F0152,C10226,O509433,2025-10-20,2,Roast was darker than usual this time.
+F0153,C10167,O507131,2026-08-22,4,Staff were super helpful at the markets.
+F0154,C10365,O513211,2026-08-17,5,"The Ethiopia is incredible, best coffee I've had."
+F0155,C10859,O510948,2026-04-05,5,Espresso blend tastes amazing in my machine.
+F0156,C10780,O513569,2026-10-02,5,"Decaf actually tastes like real coffee, love it."
+F0157,C10156,O505769,2026-07-07,2,Took over a week to arrive to Hobart.
+F0158,C10989,O502480,2026-03-12,4,"The Ethiopia is incredible, best coffee I've had."
+F0159,C10165,O508064,2026-09-01,5,Customer service sorted my issue in minutes.
+F0160,C10204,O506135,2026-08-25,1,This batch tasted a bit stale.
+F0161,C10015,O502318,2025-07-31,2,Emailed twice and no reply.
+F0162,C10474,O508158,2026-04-30,5,Espresso blend tastes amazing in my machine.
+F0163,C10694,O507797,2026-04-09,3,Hard to change my grind size online.
+F0164,C11600,O506196,2026-07-08,2,Postage costs too much for one bag.
+F0165,C11010,O503156,2025-08-07,4,Staff were super helpful at the markets.
+F0166,C10112,O509945,2026-02-09,1,Please let me skip a delivery without emailing.
+F0167,C10220,O505374,2026-07-02,2,My subscription bag keeps arriving late since you changed couriers.
+F0168,C11596,O509142,2026-04-12,2,Tracking said delivered but nothing came for 3 days.
+F0169,C10777,O500779,2026-09-06,3,"Prices have gone up, getting hard to justify."
+F0170,C11464,O501699,2026-01-26,5,Consistently fantastic beans.
+F0171,C11067,O510188,2025-12-21,5,Customer service sorted my issue in minutes.
+F0172,C10887,O512792,2026-06-22,5,"The Ethiopia is incredible, best coffee I've had."
+F0173,C10332,O500195,2026-05-03,1,Roast was darker than usual this time.
+F0174,C10113,O507624,2026-01-15,3,Coffee arrived 4 days late again.
+F0175,C10656,O500949,2026-08-26,2,Love the beans but the delivery has been unreliable lately.
+F0176,C11217,O500624,2026-02-18,4,Customer service sorted my issue in minutes.
+F0177,C10182,O502706,2026-06-11,4,"The Ethiopia is incredible, best coffee I've had."
+F0178,C11374,O504485,2025-09-06,1,Box was crushed on arrival.
+F0179,C11313,O508880,2026-05-05,1,My subscription bag keeps arriving late since you changed couriers.
+F0180,C10246,O501924,2026-05-20,2,I want to pause my subscription for a holiday.
+F0181,C10305,O510296,2026-07-10,4,Espresso blend tastes amazing in my machine.
+F0182,C11098,O505514,2026-10-21,3,Great coffee but the price rise hurt.
+F0183,C10041,O511085,2026-02-02,5,"The Ethiopia is incredible, best coffee I've had."
+F0184,C10704,O512133,2026-03-18,1,Postage costs too much for one bag.
+F0185,C10357,O501290,2025-12-27,2,This batch tasted a bit stale.
+F0186,C10088,O508718,2026-06-28,3,Would like to swap beans each month.
+F0187,C11317,O508278,2026-01-29,2,Bag arrived torn and beans spilled.
+F0188,C10384,O502757,2026-08-31,5,Customer service sorted my issue in minutes.
+F0189,C11347,O513667,2026-10-09,1,Took over a week to arrive to Hobart.
+F0190,C10332,O500174,2025-12-05,1,Box was crushed on arrival.
+F0191,C10126,O501344,2026-08-10,2,Tracking said delivered but nothing came for 4 days.
+F0192,C10776,O502996,2026-06-15,2,This batch tasted a bit stale.
+F0193,C10047,O503334,2025-12-19,1,This batch tasted a bit stale.
+F0194,C10703,O503294,2026-02-04,2,The valve on the bag was broken.
+F0195,C11576,O509858,2025-07-15,4,"The Ethiopia is incredible, best coffee I've had."
+F0196,C11124,O508963,2026-10-09,1,Would love fully compostable packaging.
+F0197,C10300,O500886,2025-11-10,1,I want to pause my subscription for a holiday.
+F0198,C10504,O507352,2026-09-04,3,"Prices have gone up, getting hard to justify."
+F0199,C10396,O512847,2026-06-29,4,"The Ethiopia is incredible, best coffee I've had."
+F0200,C11075,O506603,2026-11-13,5,"The Ethiopia is incredible, best coffee I've had."
+F0201,C11202,O501067,2026-04-28,2,A bit expensive compared to the supermarket.
+F0202,C11190,O506819,2026-11-04,5,Customer service sorted my issue in minutes.
+F0203,C11576,O509870,2025-12-29,3,"Third late delivery this month, very frustrating."
+F0204,C10849,O511702,2025-12-26,1,Took a week to get a response about my refund.
+F0205,C10566,O505336,2026-01-24,5,"The Ethiopia is incredible, best coffee I've had."
+F0206,C10626,O502600,2026-06-05,3,This batch tasted a bit stale.
+F0207,C11189,O508616,2025-07-27,1,Emailed twice and no reply.
+F0208,C10295,O510498,2026-10-01,3,Would like to swap beans each month.
+F0209,C10776,O502982,2026-03-07,3,Roast was darker than usual this time.
+F0210,C10069,O512246,2026-04-06,3,Would like to swap beans each month.
+F0211,C10917,O511957,2026-02-12,3,Late again. Thinking about cancelling.
+F0212,C10320,O511897,2026-02-05,2,I want to pause my subscription for a holiday.
+F0213,C11225,O502544,2026-10-19,1,Postage costs too much for one bag.
+F0214,C11007,O510772,2026-08-29,4,Consistently fantastic beans.
+F0215,C11426,O507495,2025-12-20,3,Love the beans but the delivery has been unreliable lately.
+F0216,C10900,O503706,2026-11-25,3,This batch tasted a bit stale.
+F0217,C10779,O510233,2026-10-16,1,Took a week to get a response about my refund.
+F0218,C10907,O513286,2026-08-28,2,"Third late delivery this month, very frustrating."
+F0219,C10929,O504571,2025-09-29,1,Roast was darker than usual this time.
+F0220,C10499,O513356,2026-09-05,1,My subscription bag keeps arriving late since you changed couriers.
+F0221,C10134,O502669,2026-05-06,2,Great coffee but the price rise hurt.
+F0222,C11407,O508567,2025-12-31,5,Customer service sorted my issue in minutes.
+F0223,C10449,O502021,2026-10-29,2,Love the beans but the delivery has been unreliable lately.
+F0224,C10305,O510292,2026-03-10,2,This batch tasted a bit stale.
+F0225,C10777,O500757,2026-04-05,1,Hard to change my grind size online.
+F0226,C10900,O503676,2025-10-04,2,This batch tasted a bit stale.
+F0227,C11421,O505292,2025-10-27,1,Please let me skip a delivery without emailing.
+F0228,C11124,O508935,2025-09-11,1,Hard to change my grind size online.
+F0229,C11072,O502269,2026-07-31,1,My subscription bag keeps arriving late since you changed couriers.
+F0230,C11098,O505498,2026-06-26,3,I want to pause my subscription for a holiday.
+F0231,C10454,O509046,2026-08-14,5,Consistently fantastic beans.
+F0232,C10259,O512083,2026-03-08,5,"The Ethiopia is incredible, best coffee I've had."
+F0233,C10721,O500003,2025-08-12,2,Great coffee but the price rise hurt.
+F0234,C10222,O511277,2025-09-12,2,Emailed twice and no reply.
+F0235,C11471,O500308,2026-03-30,1,Please let me skip a delivery without emailing.
+F0236,C11033,O513114,2026-08-05,1,Great coffee but the price rise hurt.
+F0237,C10357,O501292,2026-01-27,5,"Decaf actually tastes like real coffee, love it."
+F0238,C10220,O505359,2025-12-08,1,Hard to change my grind size online.
+F0239,C10116,O511824,2026-01-17,5,Consistently fantastic beans.
+F0240,C11202,O501049,2025-12-19,1,Love the beans but the delivery has been unreliable lately.
+F0241,C11062,O510280,2026-09-29,5,"The Ethiopia is incredible, best coffee I've had."
+F0242,C11072,O502241,2026-01-21,4,"The Ethiopia is incredible, best coffee I've had."
+F0243,C10152,O508203,2026-09-14,1,Tracking said delivered but nothing came for 7 days.
+F0244,C10302,O504017,2026-06-03,2,A bit expensive compared to the supermarket.
+F0245,C11536,O511998,2026-02-19,2,"Prices have gone up, getting hard to justify."
+F0246,C10226,O509469,2026-06-29,2,Took over a week to arrive to Sydney.
+F0247,C10624,O510901,2026-10-18,2,Took a week to get a response about my refund.
+F0248,C11607,O508674,2026-04-28,1,Roast was darker than usual this time.
+F0249,C10075,O506220,2026-12-04,3,"Prices have gone up, getting hard to justify."
+F0250,C10240,O503831,2026-04-18,5,Espresso blend tastes amazing in my machine.
+F0251,C10779,O510206,2025-10-06,2,Postage costs too much for one bag.
+F0252,C10933,O507086,2026-09-07,3,I want to pause my subscription for a holiday.
+F0253,C11340,O509258,2026-11-29,2,Would love fully compostable packaging.
+F0254,C11443,O512489,2026-05-10,2,Great coffee but the price rise hurt.
+F0255,C10471,O500022,2026-10-06,3,This batch tasted a bit stale.
+F0256,C10575,O504475,2026-08-02,3,Tracking said delivered but nothing came for 7 days.
+F0257,C11445,O505256,2026-06-15,5,Espresso blend tastes amazing in my machine.
+F0258,C11317,O508276,2026-01-03,2,"Third late delivery this month, very frustrating."
+F0259,C10776,O503004,2026-08-10,1,Roast was darker than usual this time.
+F0260,C10762,O507665,2026-10-22,5,"The Ethiopia is incredible, best coffee I've had."
+F0261,C10008,O501230,2026-11-30,1,Coffee arrived 5 days late again.
+F0262,C10220,O505383,2026-11-08,5,Staff were super helpful at the markets.
+F0263,C10300,O500891,2026-01-22,1,Coffee arrived 5 days late again.
+F0264,C10408,O511340,2025-09-27,5,"The Ethiopia is incredible, best coffee I've had."
+F0265,C11145,O500998,2026-05-02,1,This batch tasted a bit stale.
+F0266,C11244,O506408,2026-04-11,2,Took over a week to arrive to Ballarat.
+F0267,C10029,O506592,2026-06-24,3,My subscription bag keeps arriving late since you changed couriers.
+F0268,C10704,O513158,2026-08-12,2,Emailed twice and no reply.
+F0269,C10581,O511951,2026-02-08,4,Consistently fantastic beans.
+F0270,C10342,O500676,2026-01-10,5,"Decaf actually tastes like real coffee, love it."
+F0271,C11099,O501247,2026-11-23,3,"Third late delivery this month, very frustrating."
+F0272,C10213,O507273,2026-05-24,5,"The Ethiopia is incredible, best coffee I've had."
+F0273,C10305,O510299,2026-10-08,2,"Prices have gone up, getting hard to justify."
+F0274,C10783,O507260,2026-07-10,1,This batch tasted a bit stale.
+F0275,C10618,O509790,2026-04-01,1,Took a week to get a response about my refund.
+F0276,C11360,O513822,2026-10-30,1,Box was crushed on arrival.
+F0277,C10127,O506351,2026-09-23,2,A bit expensive compared to the supermarket.
+F0278,C10051,O512112,2026-03-10,1,Took a week to get a response about my refund.
+F0279,C10260,O509417,2026-09-02,2,Postage costs too much for one bag.
+F0280,C10353,O501594,2026-04-07,5,Espresso blend tastes amazing in my machine.
+F0281,C10098,O500276,2026-05-18,2,Great coffee but the price rise hurt.
+F0282,C10469,O506735,2026-02-28,4,"Decaf actually tastes like real coffee, love it."
+F0283,C11217,O500663,2026-11-17,1,Late again. Thinking about cancelling.
+F0284,C10197,O506743,2026-01-13,1,This batch tasted a bit stale.
+F0285,C10145,O501842,2025-11-10,1,Box was crushed on arrival.
+F0286,C10736,O505668,2026-08-18,1,"Third late delivery this month, very frustrating."
+F0287,C11072,O502261,2026-06-06,1,My subscription bag keeps arriving late since you changed couriers.
+F0288,C10152,O508178,2025-10-05,3,This batch tasted a bit stale.
+F0289,C10454,O509047,2026-08-27,2,Took over a week to arrive to Hobart.
+F0290,C10298,O510720,2026-11-27,1,Tracking said delivered but nothing came for 5 days.
+F0291,C10324,O508732,2026-07-14,2,"Third late delivery this month, very frustrating."
+F0292,C10882,O502416,2026-10-30,2,Courier left it at the wrong address.
+F0293,C10406,O509512,2026-07-22,1,This batch tasted a bit stale.
+F0294,C11252,O506788,2025-10-24,4,Espresso blend tastes amazing in my machine.
+F0295,C10850,O502689,2026-09-09,2,Please let me skip a delivery without emailing.
+F0296,C11445,O505262,2026-09-08,1,This batch tasted a bit stale.
+F0297,C11545,O501724,2026-11-14,1,Love the beans but the delivery has been unreliable lately.
+F0298,C10731,O508032,2026-05-18,1,Coffee arrived 5 days late again.
+F0299,C11098,O505465,2025-11-12,4,"Decaf actually tastes like real coffee, love it."
+F0300,C11262,O512455,2026-05-03,4,"The Ethiopia is incredible, best coffee I've had."
+F0301,C11569,O503072,2025-10-19,2,I want to pause my subscription for a holiday.
+F0302,C11381,O509837,2026-02-21,3,I want to pause my subscription for a holiday.
+F0303,C10520,O513125,2026-08-11,5,"Decaf actually tastes like real coffee, love it."
+F0304,C11492,O510760,2026-10-03,1,"Third late delivery this month, very frustrating."
+F0305,C10661,O500066,2026-05-15,1,Hard to change my grind size online.
+F0306,C11288,O508613,2025-09-15,1,Tracking said delivered but nothing came for 6 days.
+F0307,C10454,O509032,2026-01-30,3,Late again. Thinking about cancelling.
+F0308,C11098,O505496,2026-06-17,1,"Third late delivery this month, very frustrating."
+F0309,C10613,O514187,2026-12-06,4,Espresso blend tastes amazing in my machine.
+F0310,C11364,O500540,2026-10-16,2,"Third late delivery this month, very frustrating."
+F0311,C10556,O511795,2026-01-14,2,I want to pause my subscription for a holiday.
+F0312,C10106,O500918,2026-07-31,2,Great coffee but the price rise hurt.
+F0313,C11127,O508112,2026-06-10,3,Emailed twice and no reply.
+F0314,C11104,O506364,2026-10-11,5,Staff were super helpful at the markets.
+F0315,C11371,O507586,2026-03-23,5,Consistently fantastic beans.
+F0316,C11642,O505903,2026-01-26,2,Bag arrived torn and beans spilled.
+F0317,C10127,O506340,2025-10-29,2,Bag arrived torn and beans spilled.
+F0318,C11013,O509540,2026-03-13,2,Emailed twice and no reply.
+F0319,C10709,O513408,2026-09-12,1,This batch tasted a bit stale.
+F0320,C10859,O510949,2026-05-08,5,"The Ethiopia is incredible, best coffee I've had."
+F0321,C10282,O501111,2026-10-11,1,Took over a week to arrive to Perth.
+F0322,C10261,O502552,2025-11-05,5,"The Ethiopia is incredible, best coffee I've had."
+F0323,C11491,O509357,2026-01-27,5,Espresso blend tastes amazing in my machine.
+F0324,C11556,O504106,2026-03-02,5,Customer service sorted my issue in minutes.
+F0325,C11325,O502407,2026-11-05,5,Staff were super helpful at the markets.
+F0326,C11566,O511999,2026-02-16,2,Great coffee but the price rise hurt.
+F0327,C11333,O507991,2025-12-25,3,This batch tasted a bit stale.
+F0328,C10569,O510655,2026-09-19,5,"The Ethiopia is incredible, best coffee I've had."
+F0329,C10289,O508850,2026-10-08,3,Postage costs too much for one bag.
+F0330,C10681,O501756,2026-02-04,5,"Decaf actually tastes like real coffee, love it."
+F0331,C10677,O506236,2026-03-11,3,My subscription bag keeps arriving late since you changed couriers.
+F0332,C11371,O512303,2026-04-09,3,Would love fully compostable packaging.
+F0333,C10476,O503226,2026-10-11,5,"The Ethiopia is incredible, best coffee I've had."
+F0334,C11227,O504663,2026-08-12,3,This batch tasted a bit stale.
+F0335,C10878,O503544,2026-04-30,2,This batch tasted a bit stale.
+F0336,C10257,O501779,2025-11-30,2,This batch tasted a bit stale.
+F0337,C11021,O512886,2026-07-08,5,Consistently fantastic beans.
+F0338,C10618,O513327,2026-09-01,3,Great coffee but the price rise hurt.
+F0339,C11332,O500403,2026-07-06,5,Customer service sorted my issue in minutes.
+F0340,C11124,O508947,2026-02-28,5,Consistently fantastic beans.
+F0341,C11325,O502373,2026-03-11,5,"Decaf actually tastes like real coffee, love it."
+F0342,C11373,O507772,2026-01-08,5,Staff were super helpful at the markets.
+F0343,C11005,O501819,2026-11-16,2,Roast was darker than usual this time.
+F0344,C10484,O508554,2025-12-01,4,"Decaf actually tastes like real coffee, love it."
+F0345,C11295,O513446,2026-09-15,2,Tracking said delivered but nothing came for 6 days.
+F0346,C10857,O514194,2026-12-06,1,Box was crushed on arrival.
+F0347,C10351,O508301,2025-10-25,2,Hard to change my grind size online.
+F0348,C10665,O513664,2026-10-10,1,Love the beans but the delivery has been unreliable lately.
+F0349,C11030,O507469,2026-11-08,1,Bag arrived torn and beans spilled.
+F0350,C11573,O510462,2026-03-01,2,Please let me skip a delivery without emailing.
+F0351,C10793,O502536,2026-11-30,5,"The Ethiopia is incredible, best coffee I've had."
+F0352,C11249,O512490,2026-05-13,3,This batch tasted a bit stale.
+F0353,C11613,O507936,2026-04-15,4,Consistently fantastic beans.
+F0354,C11299,O505716,2026-01-03,5,Customer service sorted my issue in minutes.
+F0355,C10668,O513225,2026-08-18,1,Hard to change my grind size online.
+F0356,C11573,O510485,2026-08-10,1,Bag arrived torn and beans spilled.
+F0357,C11233,O513970,2026-11-09,2,Took over a week to arrive to Adelaide.
+F0358,C11002,O510929,2025-11-06,4,Espresso blend tastes amazing in my machine.
+F0359,C11642,O505917,2026-08-12,1,Hard to change my grind size online.
+F0360,C11647,O509337,2026-05-30,3,Roast was darker than usual this time.
+F0361,C11474,O513046,2026-07-31,4,Consistently fantastic beans.
+F0362,C10735,O502450,2026-04-16,2,My subscription bag keeps arriving late since you changed couriers.
+F0363,C10708,O513882,2026-11-06,3,Coffee arrived 5 days late again.
+F0364,C11004,O503916,2026-12-01,5,Consistently fantastic beans.
+F0365,C11039,O514159,2026-12-05,3,Great coffee but the price rise hurt.
+F0366,C10250,O509920,2026-10-22,2,Roast was darker than usual this time.
+F0367,C10282,O501101,2026-05-22,5,"The Ethiopia is incredible, best coffee I've had."
+F0368,C10193,O507304,2026-08-28,1,Tracking said delivered but nothing came for 3 days.
+F0369,C10804,O513302,2026-08-29,3,This batch tasted a bit stale.
+F0370,C10777,O513634,2026-10-10,2,Took a week to get a response about my refund.
+F0371,C10271,O511068,2026-09-14,1,Emailed twice and no reply.
+F0372,C11497,O509522,2025-11-17,3,This batch tasted a bit stale.
+F0373,C10615,O511865,2026-01-31,2,Great coffee but the price rise hurt.
+F0374,C10800,O503420,2026-09-07,4,"Decaf actually tastes like real coffee, love it."
+F0375,C10442,O512822,2026-06-29,5,Espresso blend tastes amazing in my machine.
+F0376,C10167,O507139,2026-10-21,2,Emailed twice and no reply.
+F0377,C10800,O503369,2025-09-12,4,Staff were super helpful at the markets.
+F0378,C10454,O509040,2026-05-22,4,"Decaf actually tastes like real coffee, love it."
+F0379,C11286,O501449,2025-10-17,3,Took over a week to arrive to Brisbane.
+F0380,C11332,O500405,2026-09-04,5,"The Ethiopia is incredible, best coffee I've had."
+F0381,C10193,O507300,2026-06-29,2,Roast was darker than usual this time.
+F0382,C10028,O509320,2026-06-09,3,"Third late delivery this month, very frustrating."
+F0383,C10115,O513698,2026-10-16,2,Would like to swap beans each month.
+F0384,C10669,O511819,2026-01-20,2,Hard to change my grind size online.
+F0385,C10045,O500411,2026-05-24,2,Postage costs too much for one bag.
+F0386,C11579,O511334,2025-09-24,2,A bit expensive compared to the supermarket.
+F0387,C11507,O512313,2026-04-13,2,Postage costs too much for one bag.
+F0388,C10681,O501754,2026-01-06,2,Would love fully compostable packaging.
+F0389,C11396,O505707,2026-07-06,3,A bit expensive compared to the supermarket.
+F0390,C10134,O502672,2026-08-07,1,Hard to change my grind size online.
+F0391,C11124,O508950,2026-04-09,2,This batch tasted a bit stale.
+F0392,C11522,O506051,2026-10-18,2,Love the beans but the delivery has been unreliable lately.
+F0393,C10175,O511756,2026-01-06,3,This batch tasted a bit stale.
+F0394,C10197,O506747,2026-03-07,1,Please let me skip a delivery without emailing.
+F0395,C10970,O511114,2025-07-10,5,"The Ethiopia is incredible, best coffee I've had."
+F0396,C10950,O506650,2026-09-14,1,Roast was darker than usual this time.
+F0397,C10165,O508056,2026-07-08,3,"Third late delivery this month, very frustrating."
+F0398,C10455,O502942,2026-04-11,5,"Decaf actually tastes like real coffee, love it."
+F0399,C10852,O506446,2026-11-29,2,Coffee arrived 2 days late again.
+F0400,C10684,O512727,2026-06-13,4,"The Ethiopia is incredible, best coffee I've had."
+F0401,C10384,O502769,2026-11-22,2,Would love fully compostable packaging.
+F0402,C10297,O510962,2026-06-09,2,Late again. Thinking about cancelling.
+F0403,C10012,O511551,2025-11-29,1,I want to pause my subscription for a holiday.
+F0404,C10842,O513836,2026-10-31,5,"The Ethiopia is incredible, best coffee I've had."
+F0405,C11074,O504787,2026-01-30,5,"The Ethiopia is incredible, best coffee I've had."
+F0406,C11030,O507446,2026-05-27,2,Took over a week to arrive to Ballarat.
+F0407,C11533,O512001,2026-02-19,4,Consistently fantastic beans.
+F0408,C10752,O503264,2026-01-16,2,The valve on the bag was broken.
+F0409,C11004,O503902,2025-10-11,4,"Decaf actually tastes like real coffee, love it."
+F0410,C10527,O511559,2025-11-30,2,A bit expensive compared to the supermarket.
+F0411,C11107,O507631,2025-11-06,2,Emailed twice and no reply.
+F0412,C10240,O503832,2026-04-22,3,"Prices have gone up, getting hard to justify."
+F0413,C10409,O508328,2026-07-21,1,Great coffee but the price rise hurt.
+F0414,C10706,O510915,2026-11-26,5,"Decaf actually tastes like real coffee, love it."
+F0415,C11363,O504196,2026-04-25,1,I want to pause my subscription for a holiday.
+F0416,C10521,O508225,2025-07-11,2,Please let me skip a delivery without emailing.
+F0417,C10371,O512243,2026-04-04,2,The valve on the bag was broken.
+F0418,C10469,O506728,2025-07-31,1,Tracking said delivered but nothing came for 2 days.
+F0419,C10316,O512481,2026-05-06,2,Would like to swap beans each month.
+F0420,C10202,O500930,2026-09-04,1,Emailed twice and no reply.
+F0421,C10282,O501113,2026-11-07,1,This batch tasted a bit stale.
+F0422,C11051,O501678,2026-10-19,3,Courier left it at the wrong address.
+F0423,C11513,O506533,2026-09-14,1,"Prices have gone up, getting hard to justify."
+F0424,C11290,O505080,2026-07-08,1,Bag arrived torn and beans spilled.
+F0425,C10680,O510330,2026-09-03,1,Would like to swap beans each month.
+F0426,C11374,O504501,2025-12-28,2,This batch tasted a bit stale.
+F0427,C10573,O509080,2026-05-14,3,"Prices have gone up, getting hard to justify."
+F0428,C11233,O507165,2025-08-12,3,Took a week to get a response about my refund.
+F0429,C11505,O503577,2025-09-16,5,Espresso blend tastes amazing in my machine.
+F0430,C10714,O508656,2026-05-18,2,Coffee arrived 4 days late again.
+F0431,C11088,O510525,2026-01-16,5,Customer service sorted my issue in minutes.
+F0432,C10457,O502071,2026-10-09,3,A bit expensive compared to the supermarket.
+F0433,C11290,O511318,2025-09-24,1,"Third late delivery this month, very frustrating."
+F0434,C10707,O507683,2026-04-08,1,This batch tasted a bit stale.
+F0435,C10555,O502910,2026-10-31,3,I want to pause my subscription for a holiday.
+F0436,C10156,O505768,2026-06-25,1,Box was crushed on arrival.
+F0437,C11492,O510748,2026-07-07,1,Emailed twice and no reply.
+F0438,C10734,O509018,2026-08-11,2,This batch tasted a bit stale.
+F0439,C10289,O508793,2025-09-04,1,I want to pause my subscription for a holiday.
+F0440,C10549,O509106,2026-09-19,5,Staff were super helpful at the markets.
+F0441,C10183,O513892,2026-11-06,4,Consistently fantastic beans.
+F0442,C10822,O511693,2025-12-26,5,Customer service sorted my issue in minutes.
+F0443,C11421,O505303,2026-03-31,4,Espresso blend tastes amazing in my machine.
+F0444,C10513,O500126,2026-05-10,5,"The Ethiopia is incredible, best coffee I've had."
+F0445,C10905,O508356,2026-11-19,1,Hard to change my grind size online.
+F0446,C10683,O509260,2026-01-23,4,Consistently fantastic beans.
+F0447,C11556,O511234,2025-08-27,2,Hard to change my grind size online.
+F0448,C10951,O511894,2026-02-04,1,Roast was darker than usual this time.
+F0449,C10109,O504935,2025-11-10,2,Roast was darker than usual this time.
+F0450,C10204,O512171,2026-03-19,3,Great coffee but the price rise hurt.
+F0451,C10825,O513068,2026-08-03,1,Roast was darker than usual this time.
+F0452,C10128,O508406,2025-09-07,5,"Decaf actually tastes like real coffee, love it."
+F0453,C10275,O502860,2026-12-07,2,Would love fully compostable packaging.
+F0454,C11035,O511478,2025-11-09,2,Late again. Thinking about cancelling.
+F0455,C10384,O502739,2026-04-26,1,Would love fully compostable packaging.
+F0456,C11530,O504040,2026-05-20,2,Emailed twice and no reply.
+F0457,C10825,O500843,2026-03-30,4,Consistently fantastic beans.
+F0458,C11122,O511362,2025-10-08,3,"Prices have gone up, getting hard to justify."
+F0459,C11150,O505123,2025-12-20,2,Would love fully compostable packaging.
+F0460,C10289,O508800,2025-10-19,2,Box was crushed on arrival.
+F0461,C11549,O514145,2026-12-01,4,Consistently fantastic beans.
+F0462,C10145,O501845,2025-12-23,3,Coffee arrived 7 days late again.
+F0463,C10301,O513511,2026-09-21,3,Late again. Thinking about cancelling.
+F0464,C10166,O502626,2026-07-02,1,Courier left it at the wrong address.
+F0465,C11190,O506806,2025-10-12,1,Hard to change my grind size online.
+F0466,C11148,O509993,2026-02-04,1,I want to pause my subscription for a holiday.
+F0467,C10726,O509804,2026-03-27,3,Emailed twice and no reply.
+F0468,C10128,O508420,2025-12-16,2,Bag arrived torn and beans spilled.
+F0469,C10259,O511540,2025-11-22,3,This batch tasted a bit stale.
+F0470,C10777,O500763,2026-05-18,2,Please let me skip a delivery without emailing.
+F0471,C10456,O504746,2026-01-27,2,The valve on the bag was broken.
+F0472,C10888,O511811,2026-01-18,1,I want to pause my subscription for a holiday.
+F0473,C10844,O511920,2026-02-06,5,Consistently fantastic beans.
+F0474,C10907,O508700,2026-08-20,5,Consistently fantastic beans.
+F0475,C10275,O502843,2026-08-09,3,Hard to change my grind size online.
+F0476,C11152,O513451,2026-09-16,1,Late again. Thinking about cancelling.
+F0477,C10244,O507037,2025-11-15,5,Consistently fantastic beans.
+F0478,C11355,O506981,2026-05-18,3,Would love fully compostable packaging.
+F0479,C10145,O501858,2026-06-23,2,Courier left it at the wrong address.
+F0480,C11256,O511747,2026-01-05,4,Espresso blend tastes amazing in my machine.
+F0481,C10602,O501972,2026-04-21,5,"Decaf actually tastes like real coffee, love it."
+F0482,C10590,O511383,2025-10-12,1,Late again. Thinking about cancelling.
+F0483,C11356,O505147,2025-10-03,2,A bit expensive compared to the supermarket.
+F0484,C10575,O504467,2025-12-06,1,I want to pause my subscription for a holiday.
+F0485,C11398,O510008,2026-03-12,3,My subscription bag keeps arriving late since you changed couriers.
+F0486,C10555,O502906,2026-09-03,1,Great coffee but the price rise hurt.
+F0487,C11579,O503038,2026-10-13,3,Please let me skip a delivery without emailing.
+F0488,C10088,O508719,2026-07-10,3,This batch tasted a bit stale.
+F0489,C10064,O511024,2026-08-17,2,Hard to change my grind size online.
+F0490,C10822,O509056,2025-07-24,1,Great coffee but the price rise hurt.
+F0491,C10359,O506467,2026-04-16,2,Love the beans but the delivery has been unreliable lately.
+F0492,C10551,O504700,2026-02-14,2,Roast was darker than usual this time.
+F0493,C10006,O512115,2026-03-10,5,"Decaf actually tastes like real coffee, love it."
+F0494,C10063,O511616,2025-12-15,2,This batch tasted a bit stale.
+F0495,C11290,O505070,2026-04-29,5,"Decaf actually tastes like real coffee, love it."
+F0496,C11390,O500299,2026-11-09,2,Hard to change my grind size online.
+F0497,C10406,O509511,2026-07-12,5,Espresso blend tastes amazing in my machine.

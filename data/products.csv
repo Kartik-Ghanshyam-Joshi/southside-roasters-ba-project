@@ -1,0 +1,19 @@
+product_id,product_name,category,size_g,retail_price,wholesale_price
+P01,House Blend,Blend,250,22.0,
+P02,House Blend,Blend,1000,68.0,36.0
+P03,Espresso Blend,Blend,250,23.0,
+P04,Espresso Blend,Blend,1000,70.0,38.0
+P05,Swiss Water Decaf,Blend,250,24.0,
+P06,Swiss Water Decaf,Blend,1000,74.0,42.0
+P07,Ethiopia Yirgacheffe,Single Origin,250,28.0,
+P08,Ethiopia Yirgacheffe,Single Origin,1000,88.0,52.0
+P09,Colombia Huila,Single Origin,250,26.0,
+P10,Colombia Huila,Single Origin,1000,82.0,48.0
+P11,Brazil Cerrado,Single Origin,250,24.0,
+P12,Kenya AA,Single Origin,250,30.0,
+P13,PNG Highlands,Single Origin,250,26.0,
+P14,Cold Brew Concentrate 1L,Cold Brew,1000,19.0,12.0
+P15,Drip Bags (10 pack),Accessories,100,16.0,
+P16,Hand Grinder,Equipment,0,89.0,
+P17,AeroPress Starter Kit,Equipment,0,79.0,
+P18,Christmas Gift Box,Gift,0,65.0,

@@ -1,0 +1,1752 @@
+customer_id,customer_name,customer_type,email,suburb,state,signup_date,acquisition_channel
+C11234,Grace Hall,Retail,grace.hall837@yahoo.com.au,Coburg,VIC,2026-04-06,Farmers market
+C10189,Aisha Wilson,Retail,aisha.wilson91@yahoo.com.au,Coburg,VIC,2026-09-30,Google
+C10094,Arjun Scott,Retail,arjun.scott697@outlook.com,Collingwood,VIC,08/02/2026,Farmers market
+C11264,Lachlan Thompson,Retail,lachlan.thompson976@icloud.com,Hawthorn,VIC,2025-11-26,Instagram
+C10247,Sienna King,Retail,sienna.king255@gmail.com,Brunswick,VIC,15/10/2026,Referral
+C10083,Grace Kelly,Retail,grace.kelly37@gmail.com,Collingwood,vic,2025-10-07,Farmers market
+C10777,Jack White,Retail,jack.white862@outlook.com,Prahran,vic,2026-03-09,Website
+C10043,Harper Wilson,Retail,harper.wilson958@outlook.com,Prahran,VIC,27/09/2026,Website
+C11473,Zoe Singh,Retail,zoe.singh173@icloud.com,Glen Waverley,VIC,2026-10-20,Website
+C10337,Harper Chen,Retail,harper.chen785@outlook.com,Box Hill,VIC,2025-07-19,Website
+C10613,Wei Ali,Retail,wei.ali427@icloud.com,Fitzroy,VIC,2025-11-25,Instagram
+C11296,Hiroshi Johnson,Retail,hiroshi.johnson854@gmail.com,Northcote,VIC,26/04/2025,Referral
+C10270,Olivia Clarke,Retail,olivia.clarke544@outlook.com,Hawthorn,VIC,21/05/2025,Farmers market
+C11435,Lachlan Green,Retail,lachlan.green723@icloud.com,Camberwell,VIC,2026-05-23,Website
+W237,Bean Roasters Bar,Wholesale,orders@beanroastersbar.com.au,Coburg,VIC,2023-06-28,Wholesale rep
+C10202,Matilda Johnson,Retail,matilda.johnson840@icloud.com,Collingwood,VIC,2026-05-04,Referral
+C10717,Sofia Wang,Retail,sofia.wang523@bigpond.com,Elwood,VIC,2026-03-16,Referral
+C10003,Ben Thompson,Retail,ben.thompson705@yahoo.com.au,Carlton,VIC,2026-04-03,Website
+C10039,Lachlan Harris,Retail,lachlan.harris673@outlook.com,Hawthorn,VIC,2025-12-08,Referral
+C10799,Hiroshi Kaur,Retail,hiroshi.kaur558@icloud.com,Collingwood,VIC,2026-07-21,Instagram
+C10414,Oliver Kim,Retail,oliver.kim802@bigpond.com,Brisbane,QLD,07/06/2026,Instagram
+C11321,Ben Taylor,Retail,ben.taylor644@bigpond.com,Sydney,NSW,2026-08-13,Referral
+C10663,Olivia Anderson,Retail,olivia.anderson765@gmail.com,Box Hill,VIC,2026-04-06,Referral
+C10023,William Singh,Retail,william.singh683@outlook.com,Glen Waverley,VIC,2025-04-23,Referral
+C10240,Chloe Singh,Retail,chloe.singh768@icloud.com,Prahran,VIC,2026-02-24,Google
+C10661,Liam Harris,Retail,liam.harris776@icloud.com,Box Hill,VIC,2025-12-09,Farmers market
+C10251,Mateo Martin,Retail,mateo.martin729@yahoo.com.au,Gold Coast,QLD,2025-07-05,Referral
+C10665,Sarah White,Retail,sarah.white69@outlook.com,Mentone,Vic,2025-12-23,Google
+C11040,Mia Clarke,Retail,mia.clarke567@bigpond.com,Elwood,VIC,2025-10-23,Farmers market
+C11043,Oliver Scott,Retail,oliver.scott144@bigpond.com,Cheltenham,VIC,2025-07-09,Farmers market
+C12032,Priya Wright,Retail,priya.wright874@outlook.com,Prahran,VIC,2025-12-26,Google
+C10807,Mateo Taylor,Retail,mateo.taylor402@icloud.com,Elwood,VIC,2026-10-08,Website
+C11648,Aisha Wilson,Retail,aisha.wilson801@yahoo.com.au,,TAS,2025-06-05,Website
+C11650,Tom Chen,Retail,tom.chen626@yahoo.com.au,Fitzroy,VIC,2026-05-04,Farmers market
+C11056,  HIROSHI WHITE,Retail,hiroshi.white253@icloud.com,Box Hill,VIC,2025-11-16,Google
+C10577,Henry Wang,Retail,henry.wang294@yahoo.com.au,Shepparton,vic,2025-03-02,Website
+C10950,Jack Johnson,Retail,jack.johnson998@yahoo.com.au,Mentone,VIC,2025-08-15,Google
+C11182,Sarah Ali,Retail,sarah.ali75@yahoo.com.au,Shepparton,VIC,2026-08-09,Farmers market
+C10564,Henry Rossi,Retail,henry.rossi363@yahoo.com.au,Elwood,VIC,28/06/2026,Instagram
+C10364,Amelia Tran,Retail,amelia.tran655@outlook.com,Camberwell,VIC,2025-12-27,Referral
+C11478,Emily Wilson,Retail,emily.wilson115@gmail.com,Coburg,Vic,2025-09-14,Instagram
+C10679,Priya Murphy,Retail,priya.murphy794@icloud.com,Box Hill,VIC,2026-01-06,Website
+W262,Copper Canteen,Wholesale,orders@coppercanteen.com.au,Northcote,VIC,2023-09-29,Wholesale rep
+C10504,Sofia Singh,Retail,sofia.singh257@yahoo.com.au,Ballarat,VIC ,2026-06-27,Google
+C10221,Arjun Rossi,Retail,arjun.rossi113@yahoo.com.au,Richmond,VIC,2026-06-15,Google
+C10371,Emily Anderson,Retail,emily.anderson90@gmail.com,Adelaide,SA,2025-11-08,Instagram
+C11260,Zoe Ali,Retail,zoe.ali248@bigpond.com,Prahran,VIC,2025-04-06,Google
+C11462,Charlotte Rossi,Retail,charlotte.rossi418@outlook.com,Carlton,VIC,2026-05-12,Instagram
+C11240,Oliver Brown,Retail,oliver.brown67@bigpond.com,Moorabbin,VIC,2026-05-14,Instagram
+C11447,James Tran,Retail,james.tran977@icloud.com,Hobart,TAS,2026-08-18,Instagram
+C10066,Zoe King,Retail,zoe.king903@yahoo.com.au,Sydney,NSW,2025-01-06,Farmers market
+C10473,Mateo Patel,Retail,mateo.patel464@gmail.com,St Kilda,VIC,2026-07-05,Website
+C10288,Oliver King,Retail,oliver.king198@icloud.com,Brunswick,VIC,2026-08-16,Google
+C10600,Ben Allen,Retail,ben.allen216@gmail.com,St Kilda,VIC,2025-04-07,Google
+C11160,Emily Wilson,Retail,emily.wilson313@gmail.com,Brisbane,QLD,2025-11-21,Instagram
+C11023,Jack Johnson,Retail,jack.johnson587@bigpond.com,Cheltenham,VIC,2025-02-18,Farmers market
+C11235,Lachlan Kaur,Retail,lachlan.kaur35@bigpond.com,Richmond,VIC,2026-02-23,Referral
+C10176,Ruby Jones,Retail,ruby.jones186@icloud.com,Northcote,VIC,2025-07-25,Website
+C11185,Henry Harris,Retail,henry.harris125@yahoo.com.au,Ballarat,VIC,2026-05-12,Farmers market
+C10927,Lucas King,Retail,lucas.king756@yahoo.com.au,Bendigo,VIC,2025-06-08,Farmers market
+C11120,William King,Retail,william.king388@gmail.com,Adelaide,SA,2026-02-10,Google
+C10815,Omar Wright,Retail,omar.wright46@outlook.com,Brunswick,VIC,2025-12-30,Google
+C10924,Yuki Harris,Retail,yuki.harris821@icloud.com,Gold Coast,QLD,28/10/2025,Google
+C11088,Leo Tran,Retail,leo.tran55@icloud.com,Canberra,ACT,2025-07-15,Instagram
+C11483,Arjun Lee,Retail,arjun.lee669@outlook.com,St Kilda,VIC,2025-02-09,Farmers market
+C10606,Sarah Williams,Retail,sarah.williams695@gmail.com,Collingwood,VIC,2026-10-24,Website
+C10350,Zoe Walker,Retail,zoe.walker85@icloud.com,Brunswick,VIC,2025-07-08,Google
+C11426,Zoe Lee,Retail,zoe.lee815@gmail.com,Sandringham,VIC ,2025-04-25,Google
+C10222,Leo Tran,Retail,leo.tran671@outlook.com,Sandringham,VIC,04/01/2025,Farmers market
+C11255,Noah Ali,Retail,noah.ali78@bigpond.com,Elwood,VIC,2026-10-15,Google
+C11295,Sarah Murphy,Retail,sarah.murphy957@outlook.com,Cheltenham,VIC,2026-01-22,Referral
+C10696,Mateo Costa,Retail,mateo.costa181@yahoo.com.au,Shepparton,VIC,2026-10-04,Instagram
+C10461,Omar Hughes,Retail,omar.hughes717@gmail.com,Camberwell,VIC,2025-07-21,Farmers market
+C10431,Grace Singh,Retail,grace.singh249@bigpond.com,Brighton,Vic,09/10/2026,Instagram
+C11230,Emily Baker,Retail,emily.baker355@yahoo.com.au,St Kilda,VIC,2025-04-01,Website
+C11151,Ella Ryan,Retail,ella.ryan395@icloud.com,Fitzroy,VIC,2025-09-25,Website
+C11333,Ethan Nguyen,Retail,ethan.nguyen943@outlook.com,Coburg,VIC,2025-06-28,Website
+C10483,Ben Lewis,Retail,ben.lewis79@outlook.com,Brisbane,QLD,2026-07-06,Referral
+C10353,James Nguyen,Retail,james.nguyen327@gmail.com,Coburg,Vic,2025-12-14,Instagram
+C10882,  OLIVER THOMPSON,Retail,oliver.thompson426@icloud.com,Sandringham,VIC,2026-05-26,Instagram
+C10951,Mei Hughes,Retail,mei.hughes570@gmail.com,Cheltenham,VIC,2025-09-21,Website
+C11095,Zoe Wang,Retail,zoe.wang749@gmail.com,Brisbane,Qld,2025-11-09,Farmers market
+C11281,Cooper Anderson,Retail,cooper.anderson488@icloud.com,Richmond,VIC,2025-07-09,Website
+C11390,Sofia Smith,Retail,sofia.smith740@gmail.com,Shepparton,VIC,2026-07-17,Google
+C10972,Charlotte Hughes,Retail,charlotte.hughes696@icloud.com,Brisbane,QLD,2025-04-04,Instagram
+C10538,Leo Kim,Retail,leo.kim933@yahoo.com.au,Hawthorn,VIC,2026-03-19,Google
+C10395,Henry Taylor,Retail,henry.taylor66@outlook.com,Mentone,VIC,2025-06-26,Referral
+C10827,Ella White,Retail,ella.white371@icloud.com,Fitzroy,VIC,2025-10-10,Website
+C11522,Liam Lewis,Retail,liam.lewis498@yahoo.com.au,Elwood,VIC,19/09/2026,Google
+C11427,Lucas Jones,Retail,lucas.jones369@icloud.com,Sandringham,VIC,2025-10-02,Instagram
+C10465,Lucas Kelly,Retail,lucas.kelly445@bigpond.com,,VIC,2025-06-23,Referral
+C10131,Noah Walker,Retail,noah.walker543@outlook.com,Newcastle,NSW,2026-05-24,Website
+C10557,Wei Costa,Retail,wei.costa608@yahoo.com.au,Mentone,Victoria,2026-01-05,Google
+C11423,Amelia Baker,Retail,amelia.baker555@icloud.com,Geelong,VIC,2025-11-07,Referral
+C10732,  LIAM LEE,Retail,liam.lee19@outlook.com,Elwood,VIC,2024-12-18,Farmers market
+C11206,Wei Lewis,Retail,wei.lewis658@icloud.com,Box Hill,vic,2025-06-03,Website
+C10829,Cooper Hughes,Retail,cooper.hughes515@icloud.com,Collingwood,VIC,2026-05-27,Google
+C11094,Henry Thompson,Retail,henry.thompson387@icloud.com,Brunswick,VIC,2026-09-27,Referral
+C11314,Lucas White,Retail,lucas.white488@gmail.com,Hawthorn,VIC,2026-11-03,Instagram
+C10977,Harper Thompson,Retail,harper.thompson134@gmail.com,Perth,WA,2026-07-04,Instagram
+C10070,Mei Hall,Retail,mei.hall63@gmail.com,Collingwood,vic,2025-02-13,Website
+C10784,Ethan White,Retail,ethan.white771@outlook.com,Prahran,VIC,2026-06-03,Instagram
+C10403,Sarah Nguyen,Retail,sarah.nguyen66@gmail.com,Perth,WA,2026-08-13,Google
+C11539,Mia Harris,Retail,mia.harris399@gmail.com,Fitzroy,VIC,2025-01-13,Instagram
+C10692,Mateo Jones,Retail,mateo.jones849@outlook.com,Elwood,VIC,2026-05-04,Farmers market
+C12001,William Anderson ,Retail,WILLIAM.ANDERSON239@BIGPOND.COM,Collingwood,VIC,2026-09-26,Referral
+C10172,Olivia Sato,Retail,olivia.sato387@gmail.com,Hawthorn,VIC,29/05/2025,Farmers market
+C11366,Emily Kelly,Retail,emily.kelly147@yahoo.com.au,Geelong,VIC,2025-02-13,Referral
+C10233,Cooper Hughes,Retail,cooper.hughes90@outlook.com,Glen Waverley,VIC,2025-10-28,Instagram
+C11495,Zoe Kelly,Retail,zoe.kelly120@outlook.com,Hawthorn,VIC,25/12/2025,Instagram
+C10944,Lucas Nguyen,Retail,lucas.nguyen928@icloud.com,Prahran,VIC,2025-10-11,Google
+C11022,Ethan Harris,Retail,ethan.harris14@yahoo.com.au,Perth,WA,2026-09-09,Google
+C10636,Sienna Baker,Retail,sienna.baker864@yahoo.com.au,Hobart,TAS,2026-10-10,Instagram
+C11186,Ethan Kaur,Retail,ethan.kaur296@outlook.com,Cheltenham,VIC,2026-07-15,Instagram
+C10539,Ben Lee,Retail,ben.lee634@gmail.com,Cheltenham,VIC,30/09/2025,Farmers market
+C10853,Ava Ali,Retail,ava.ali634@icloud.com,Elwood,VIC,2025-10-07,Referral
+C11386,Mateo King,Retail,mateo.king31@yahoo.com.au,Ballarat,VIC,2025-10-05,Website
+C10614,Olivia Williams,Retail,olivia.williams586@yahoo.com.au,Brunswick,VIC,14/07/2026,Google
+C11218,Aisha Allen,Retail,aisha.allen8@icloud.com,Cheltenham,VIC,2025-12-19,Website
+C10326,Leo Murphy,Retail,leo.murphy861@icloud.com,Brisbane,QLD,2024-12-23,Referral
+C11093,Aisha Kelly,Retail,aisha.kelly139@bigpond.com,Newcastle,NSW,2026-10-18,Google
+C11228,Emily Jones,Retail,emily.jones623@yahoo.com.au,Brunswick,VIC,2025-10-29,Farmers market
+W234,Wild Social,Wholesale,orders@wildsocial.com.au,Cheltenham,VIC,2023-01-31,Wholesale rep
+C11475,Grace Williams,Retail,grace.williams943@outlook.com,Mentone,VIC,2025-09-06,Instagram
+C10081,Arjun Harris,Retail,arjun.harris788@bigpond.com,Cheltenham,VIC,2025-09-11,Instagram
+C10485,Yuki Singh,Retail,yuki.singh773@icloud.com,Elwood,VIC,2026-10-30,Google
+C11257,Priya Lewis,Retail,priya.lewis793@icloud.com,Perth,WA,2025-05-10,Google
+C10536,Hiroshi Kelly,Retail,hiroshi.kelly209@icloud.com,Brunswick,VIC,2026-08-12,Instagram
+C10266,Ethan Wright,Retail,ethan.wright721@bigpond.com,Fitzroy,VIC,30/10/2025,Instagram
+W222,Daily Kitchen,Wholesale,orders@dailykitchen.com.au,Carlton,VIC,2024-11-21,Wholesale rep
+C10057,Ruby Green,Retail,ruby.green516@gmail.com,Northcote,VIC,04/02/2025,Instagram
+C10215,Lachlan Scott,Retail,lachlan.scott361@gmail.com,Box Hill,VIC,14/08/2025,Referral
+C11071,Yuki Rossi,Retail,yuki.rossi231@outlook.com,Coburg,VIC,2025-01-05,Referral
+C10922,Yuki Wang,Retail,yuki.wang811@gmail.com,Collingwood,VIC,2025-11-12,Google
+C10552,Aisha Williams,Retail,aisha.williams948@gmail.com,Bendigo,VIC,2025-12-12,Farmers market
+C11608,Leo Hughes,Retail,leo.hughes639@yahoo.com.au,Mentone,VIC,2026-02-15,Farmers market
+C10878,James Rossi,Retail,james.rossi644@yahoo.com.au,Box Hill,VIC,26/11/2025,Referral
+C11394,Olivia Nguyen,Retail,olivia.nguyen40@outlook.com,Carlton,VIC,2025-12-08,Instagram
+C11561,Hiroshi Hall,Retail,hiroshi.hall864@icloud.com,Cheltenham,VIC,25/01/2026,Referral
+C10305,Ella Wang,Retail,ella.wang451@bigpond.com,Carlton,VIC,2025-04-09,Website
+C10842,Yuki Jones,Retail,yuki.jones159@bigpond.com,Hawthorn,VIC,2026-04-27,Instagram
+W207,Brew House,Wholesale,orders@brewhouse.com.au,Elwood,VIC,2023-04-26,Wholesale rep
+C10963,Emily Hall,Retail,emily.hall549@outlook.com,Cheltenham,VIC,2025-02-08,Instagram
+C10037,Lucas Harris,Retail,lucas.harris674@icloud.com,Box Hill,VIC,2026-06-02,Google
+C10865,Jack Brown,Retail,jack.brown986@bigpond.com,Sydney,NSW,2026-07-19,Google
+C11208,Amelia Anderson,Retail,amelia.anderson919@gmail.com,Coburg,VIC,04/07/2026,Website
+C10765,Mia Green,Retail,mia.green978@icloud.com,Brighton,VIC,2025-12-10,Google
+W226,Paper Eatery,Wholesale,orders@papereatery.com.au,Footscray,VIC,2023-04-09,Wholesale rep
+C10703,  ISLA WANG,Retail,isla.wang148@yahoo.com.au,Sandringham,VIC,2025-04-12,Farmers market
+C10294,Sarah King,Retail,sarah.king422@gmail.com,Ballarat,VIC,13/02/2025,Referral
+C10863,Grace Young,Retail,grace.young148@gmail.com,Northcote,VIC,2026-01-09,Google
+W216,Wild Roasters Bar,Wholesale,orders@wildroastersbar.com.au,St Kilda,VIC,2024-03-13,Wholesale rep
+W258,Bean Social,Wholesale,orders@beansocial.com.au,St Kilda,VIC,2024-11-08,Wholesale rep
+C10540,Amelia Wang,Retail,amelia.wang693@yahoo.com.au,Bendigo,VIC,2026-08-05,Website
+C10955,Yuki Thompson,Retail,yuki.thompson255@yahoo.com.au,Footscray,Vic,2026-01-04,Website
+C11099,Ava Hall,Retail,ava.hall364@bigpond.com,Box Hill,VIC ,2026-07-05,Referral
+C10457,Isla Wilson,Retail,isla.wilson535@gmail.com,Glen Waverley,VIC,27/02/2026,Referral
+C11476,Mateo Allen,Retail,mateo.allen873@icloud.com,Brunswick,VIC,2026-06-19,Farmers market
+C11452,Grace Allen,Retail,grace.allen96@yahoo.com.au,Canberra,ACT,2025-02-12,Farmers market
+C10321,Lachlan Sato,Retail,lachlan.sato51@gmail.com,,VIC,2026-01-02,Website
+C10567,Hiroshi Taylor,Retail,hiroshi.taylor642@icloud.com,St Kilda,vic,2024-12-24,Google
+C10327,Henry Smith,Retail,henry.smith720@bigpond.com,Brisbane,QLD,2025-12-04,Referral
+C10218,Ava Lee,Retail,ava.lee399@outlook.com,Sydney,NSW,21/05/2026,Referral
+C10537,Jack Ryan,Retail,jack.ryan486@bigpond.com,Hawthorn,VIC,2026-09-02,Website
+C10330,Liam Wang,Retail,liam.wang306@icloud.com,Mentone,VIC,2025-05-07,Google
+C10068,Wei King,Retail,wei.king938@yahoo.com.au,Prahran,VIC,2026-03-13,Instagram
+C10989,Matilda Scott,Retail,matilda.scott780@outlook.com,Mentone,VIC,2025-03-25,Referral
+C11144,Henry Thompson,Retail,henry.thompson716@outlook.com,Brighton,VIC,2026-10-02,Referral
+C11016,Ava Rossi,Retail,ava.rossi191@yahoo.com.au,Cheltenham,VIC,21/10/2026,Farmers market
+C10137,Grace Johnson,Retail,grace.johnson69@icloud.com,Camberwell,VIC,2026-06-19,Referral
+W225,Daily Coffee Co,Wholesale,orders@dailycoffeeco.com.au,Mentone,VIC,2025-02-02,Wholesale rep
+C11637,Yuki Green,Retail,yuki.green825@outlook.com,Glen Waverley,VIC,2026-05-11,Instagram
+C11640,Henry Kelly,Retail,henry.kelly172@gmail.com,Brisbane,QLD,2025-09-23,Instagram
+C10089,Lachlan Martin,Retail,lachlan.martin186@outlook.com,Coburg,Vic,2026-02-25,Referral
+C11621,Hiroshi Smith,Retail,hiroshi.smith996@bigpond.com,Fitzroy,VIC,2025-11-03,Referral
+C11301,Lachlan Kim,Retail,lachlan.kim844@yahoo.com.au,Sydney,NSW,2026-07-07,Referral
+C10785,Aisha Baker,Retail,aisha.baker22@bigpond.com,Sandringham,VIC,2025-12-26,Website
+C10571,Omar Ryan,Retail,omar.ryan617@outlook.com,Sandringham,VIC,2025-05-14,Google
+C11583,James Green,Retail,james.green239@bigpond.com,Sydney,NSW,2025-03-05,Farmers market
+C10738,Sofia Wright,Retail,sofia.wright821@bigpond.com,,VIC,2026-07-20,Website
+C11146,Lucas Scott,Retail,lucas.scott961@yahoo.com.au,Cheltenham,VIC,2025-05-27,Referral
+C11569,Ella Hughes,Retail,ella.hughes731@bigpond.com,Brisbane,QLD,19/01/2025,Referral
+C10481,Mei Johnson,Retail,mei.johnson604@icloud.com,Fitzroy,VIC,2025-05-14,Google
+C10997,Hiroshi Wilson,Retail,hiroshi.wilson828@icloud.com,Brunswick,VIC,2025-11-06,Farmers market
+C10025,Tom Rossi,Retail,tom.rossi693@bigpond.com,Box Hill,VIC,2025-06-07,Instagram
+C10260,Emily Thompson,Retail,emily.thompson703@bigpond.com,Mentone,VIC,2025-09-29,Instagram
+C10459,James Tran,Retail,james.tran318@outlook.com,Camberwell,VIC,2026-03-11,Instagram
+C11006,Mei Sato,Retail,mei.sato874@bigpond.com,Geelong,VIC,2026-08-29,Google
+C10596,Ben Hughes,Retail,ben.hughes443@icloud.com,Brunswick,VIC,2026-02-25,Referral
+C10370,Mia Williams,Retail,mia.williams66@bigpond.com,Hawthorn,VIC,2025-01-02,Website
+C10013,Ethan Walker,Retail,ethan.walker359@gmail.com,Geelong,VIC,2026-07-27,Referral
+C10609,Leo Lee,Retail,leo.lee312@outlook.com,Canberra,ACT,03/02/2025,Instagram
+C11457,Sienna Walker,Retail,sienna.walker702@bigpond.com,Northcote,VIC,2025-03-31,Instagram
+C11196,James Walker,Retail,james.walker916@icloud.com,Richmond,VIC,2026-02-18,Instagram
+C11472,Hiroshi Clarke,Retail,hiroshi.clarke394@yahoo.com.au,Carlton,VIC,2025-06-13,Referral
+C10128,Lachlan Williams,Retail,lachlan.williams186@bigpond.com,Ballarat,VIC,2025-02-23,Website
+C10399,Sienna Scott,Retail,sienna.scott669@outlook.com,Carlton,VIC,2026-06-09,Website
+C10108,Yuki Murphy,Retail,yuki.murphy788@bigpond.com,Collingwood,VIC,2026-01-18,Farmers market
+C10688,Oliver Green,Retail,oliver.green746@yahoo.com.au,Adelaide,SA,31/03/2026,Farmers market
+C10611,Tom Wilson,Retail,tom.wilson334@bigpond.com,Coburg,VIC,2025-09-14,Referral
+C11329,Oliver Nguyen,Retail,oliver.nguyen342@outlook.com,Elwood,VIC,2025-03-04,Instagram
+C11641,charlotte brown ,Retail,charlotte.brown383@bigpond.com,Newcastle,NSW,2026-05-25,Website
+C10562,Liam Wilson,Retail,liam.wilson839@bigpond.com,Shepparton,VIC,23/08/2025,Farmers market
+C10836,Mia Kelly,Retail,mia.kelly249@gmail.com,Brisbane,QLD,2025-08-07,Referral
+C11516,Sienna Johnson,Retail,sienna.johnson177@yahoo.com.au,Glen Waverley,VIC,2026-11-03,Google
+C11297,Charlotte Wright,Retail,charlotte.wright686@outlook.com,Newcastle,New South Wales,2025-09-09,Farmers market
+C11262,James Wright,Retail,james.wright809@bigpond.com,Carlton,VIC,2026-02-03,Farmers market
+C10786,Ethan Harris,Retail,ethan.harris800@outlook.com,Bendigo,VIC,2025-11-17,Website
+C10902,Priya Harris,Retail,priya.harris56@bigpond.com,Gold Coast,QLD,2025-08-06,Referral
+C10293,Mateo Lee,Retail,mateo.lee586@bigpond.com,Richmond,VIC,2026-10-25,Referral
+C10532,Mei Rossi,Retail,mei.rossi26@icloud.com,Hawthorn,VIC,2026-03-18,Instagram
+C10672,Oliver Martin,Retail,oliver.martin251@icloud.com,Geelong,VIC,2025-10-22,Google
+C11019,Harper Ali,Retail,harper.ali928@icloud.com,Brisbane,QLD,2025-03-02,Instagram
+C11564,Leo Kelly,Retail,leo.kelly8@yahoo.com.au,Adelaide,SA,2026-04-29,Instagram
+C12035,Zoe Lewis,Retail,ZOE.LEWIS984@ICLOUD.COM,Prahran,VIC,2025-12-30,Google
+C10837,Yuki Scott,Retail,yuki.scott23@yahoo.com.au,Sydney,New South Wales,2026-04-27,Farmers market
+C11448,Ella Ali,Retail,ella.ali833@icloud.com,,New South Wales,17/09/2026,Website
+C10910,Zoe Hall,Retail,zoe.hall560@icloud.com,Cheltenham,vic,22/10/2026,Instagram
+C10572,Ethan Wright,Retail,ethan.wright718@yahoo.com.au,Collingwood,VIC,2025-04-24,Google
+W256,Common Kitchen,Wholesale,orders@commonkitchen.com.au,Cheltenham,VIC,2023-03-06,Wholesale rep
+W218,Copper Coffee Co,Wholesale,orders@coppercoffeeco.com.au,Hawthorn,VIC,2023-02-24,Wholesale rep
+C11101,Ruby Hughes,Retail,ruby.hughes210@icloud.com,Camberwell,VIC,2025-10-17,Instagram
+C10071,Omar Martin,Retail,omar.martin313@gmail.com,Geelong,VIC,2026-05-14,Instagram
+C10261,Grace Wang,Retail,grace.wang578@bigpond.com,Perth,WA,2025-09-06,Website
+C10357,Mia Jones,Retail,mia.jones809@bigpond.com,Hawthorn,VIC,2024-12-15,Google
+C10506,Hiroshi Smith,Retail,hiroshi.smith484@outlook.com,Carlton,VIC,2026-02-13,Website
+C11585,Sienna Hughes,Retail,sienna.hughes519@outlook.com,Coburg,VIC,2026-02-28,Google
+C10175,Ruby Lewis,Retail,ruby.lewis910@bigpond.com,Northcote,VIC,2025-12-12,Instagram
+C10230,Zoe Smith,Retail,zoe.smith123@bigpond.com,Sandringham,VIC,2026-02-19,Website
+C12007,Zoe Smith ,Retail,ZOE.SMITH123@BIGPOND.COM,Sandringham,VIC,2026-02-19,Website
+C10726,Aisha Kaur,Retail,aisha.kaur301@bigpond.com,Canberra,ACT,2026-02-14,Farmers market
+C10916,Jack Thompson,Retail,jack.thompson739@outlook.com,Richmond,VIC,2026-01-22,Google
+C10729,Liam Singh,Retail,liam.singh140@yahoo.com.au,Elwood,VIC,2025-03-14,Farmers market
+C10118,Henry Hughes,Retail,henry.hughes646@outlook.com,Brighton,VIC,2025-11-12,Google
+C11500,Emily Williams,Retail,emily.williams51@icloud.com,Glen Waverley,VIC,07/02/2026,Website
+C10701,Mia Chen,Retail,mia.chen789@yahoo.com.au,Camberwell,VIC,2026-09-01,Farmers market
+C10054,Lucas Sato,Retail,lucas.sato225@gmail.com,Mentone,VIC,2025-01-20,Website
+C10541,Chloe Taylor,Retail,chloe.taylor755@icloud.com,Mentone,VIC,2026-07-17,Referral
+C10084,Sarah Kaur,Retail,sarah.kaur417@icloud.com,Gold Coast,QLD,2026-03-05,Farmers market
+C10349,Omar Ryan,Retail,omar.ryan495@bigpond.com,,vic,2026-04-16,Instagram
+C11169,Leo Williams,Retail,leo.williams863@bigpond.com,Camberwell,VIC,2026-09-12,Instagram
+C10042,Ella Kim,Retail,ella.kim595@bigpond.com,Brunswick,vic,2026-07-08,Google
+C10495,Leo Tran,Retail,leo.tran641@gmail.com,Brighton,VIC,2024-12-19,Instagram
+C10721,Oliver Green,Retail,oliver.green228@bigpond.com,Coburg,vic,2025-02-22,Website
+C10737,Yuki Johnson,Retail,yuki.johnson948@gmail.com,Sandringham,VIC,2025-03-12,Website
+C10515,Ella Ali,Retail,ella.ali483@icloud.com,Brunswick,VIC,2025-06-22,Google
+C10501,Lucas Sato,Retail,lucas.sato877@icloud.com,,VIC ,2025-01-14,Referral
+C10787,  MIA WANG,Retail,mia.wang684@outlook.com,Glen Waverley,VIC,2025-10-15,Website
+C10318,Mia Ryan,Retail,mia.ryan547@outlook.com,Fitzroy,VIC,2026-10-24,Google
+C10136,Ava Lewis,Retail,ava.lewis604@yahoo.com.au,Hobart,Tas,2026-04-02,Referral
+C10061,Wei Tran,Retail,wei.tran193@yahoo.com.au,Gold Coast,QLD,04/09/2025,Referral
+C11595,Priya Ali,Retail,priya.ali857@yahoo.com.au,Perth,WA,2026-02-28,Referral
+C11430,Noah Jones,Retail,noah.jones73@outlook.com,St Kilda,vic,2026-04-21,Farmers market
+C10574,Priya Wright,Retail,priya.wright874@outlook.com,Prahran,VIC,2025-12-26,Google
+C11590,Lucas Johnson,Retail,lucas.johnson133@outlook.com,Sandringham,VIC,2025-12-16,Instagram
+C10780,Grace Jones,Retail,grace.jones365@gmail.com,Perth,WA,2026-04-23,Google
+W260,Golden Canteen,Wholesale,orders@goldencanteen.com.au,Hawthorn,VIC,2024-10-14,Wholesale rep
+C10795,Henry Costa,Retail,henry.costa297@icloud.com,Richmond,VIC,2025-02-21,Referral
+C12031,Isla White ,Retail,ISLA.WHITE742@YAHOO.COM.AU,Hawthorn,Victoria,04/04/2025,Farmers market
+C11194,Emily Martin,Retail,emily.martin518@gmail.com,Cheltenham,VIC,2025-08-17,Website
+C10513,Harper Lewis,Retail,harper.lewis25@bigpond.com,St Kilda,VIC,31/08/2025,Website
+C11514,Leo Costa,Retail,leo.costa530@bigpond.com,Sydney,NSW,2026-05-25,Referral
+C11323,Mei Kim,Retail,mei.kim557@gmail.com,Brunswick,VIC,2025-03-13,Farmers market
+C10273,Sienna Rossi,Retail,sienna.rossi797@outlook.com,St Kilda,VIC,2025-07-06,Instagram
+C11356,Mei Tran,Retail,mei.tran245@icloud.com,Sydney,NSW,11/08/2025,Website
+C10712,Isla Singh,Retail,isla.singh310@outlook.com,Footscray,VIC,2026-06-17,Instagram
+C10619,Sarah Patel,Retail,sarah.patel416@gmail.com,Mentone,VIC,2025-11-25,Google
+C11459,Hiroshi Wilson,Retail,hiroshi.wilson400@yahoo.com.au,Ballarat,VIC,2026-01-28,Website
+C11354,Grace Martin,Retail,grace.martin324@yahoo.com.au,Coburg,VIC,2025-10-25,Google
+C11431,Ava Wilson,Retail,ava.wilson481@outlook.com,St Kilda,VIC,2026-07-13,Website
+C10500,Arjun Martin,Retail,arjun.martin53@outlook.com,Cheltenham,VIC,2025-04-03,Farmers market
+C11121,Arjun Costa,Retail,arjun.costa289@outlook.com,Bendigo,VIC,2026-10-18,Instagram
+C10237,Arjun Harris,Retail,arjun.harris481@outlook.com,Carlton,VIC,2026-10-14,Google
+C10367,Yuki Martin,Retail,yuki.martin105@yahoo.com.au,Hawthorn,VIC,2026-09-27,Farmers market
+C10864,Yuki Lee,Retail,yuki.lee525@yahoo.com.au,Moorabbin,VIC,2026-08-09,Website
+C10923,Ethan Anderson,Retail,ethan.anderson968@icloud.com,Brisbane,QLD,2025-09-28,Google
+C11195,Noah Walker,Retail,noah.walker594@icloud.com,Brisbane,QLD,2026-05-31,Google
+C11502,Olivia Nguyen,Retail,olivia.nguyen719@yahoo.com.au,Sandringham,VIC,2024-12-15,Website
+C10256,Ruby Singh,Retail,ruby.singh431@outlook.com,Carlton,VIC,2026-05-23,Instagram
+C10124,Hiroshi Costa,Retail,hiroshi.costa478@bigpond.com,Sydney,NSW,2026-09-23,Referral
+C10434,Leo Harris,Retail,leo.harris791@outlook.com,Brighton,VIC,2026-04-09,Google
+C10190,Charlotte Hall,Retail,charlotte.hall872@outlook.com,Canberra,ACT,2025-07-19,Farmers market
+C11334,Aisha Sato,Retail,aisha.sato93@yahoo.com.au,Box Hill,VIC,16/05/2026,Google
+C10881,Arjun Anderson,Retail,arjun.anderson827@bigpond.com,Bendigo,VIC,14/01/2026,Google
+C11618,Matilda King,Retail,matilda.king210@outlook.com,Brunswick,VIC,2026-05-18,Instagram
+C10981,Yuki White,Retail,yuki.white364@icloud.com,Ballarat,VIC,07/07/2026,Instagram
+C10509,James Kelly,Retail,james.kelly415@bigpond.com,Coburg,VIC,2025-01-08,Farmers market
+C11193,Mia Kaur,Retail,mia.kaur648@icloud.com,Shepparton,VIC,2025-06-26,Google
+C10602,Ruby Singh,Retail,ruby.singh468@yahoo.com.au,Footscray,VIC,05/11/2025,Google
+C11248,Matilda Martin,Retail,matilda.martin141@gmail.com,Hawthorn,VIC,2026-04-20,Instagram
+W251,Bean Larder,Wholesale,orders@beanlarder.com.au,Footscray,VIC ,2024-08-28,Wholesale rep
+C10099,Liam Ryan,Retail,liam.ryan400@outlook.com,Collingwood,VIC,2026-03-11,Instagram
+C10238,Ella Allen,Retail,ella.allen117@icloud.com,,VIC,2026-08-30,Website
+C10455,Matilda Scott,Retail,matilda.scott631@gmail.com,Newcastle,NSW,2025-11-20,Farmers market
+C11189,Omar Nguyen,Retail,omar.nguyen754@yahoo.com.au,Hobart,TAS,2025-04-04,Google
+C10852,Sofia Lewis,Retail,sofia.lewis686@outlook.com,St Kilda,VIC,2026-04-27,Website
+C11025,Chloe Murphy,Retail,chloe.murphy693@outlook.com,Collingwood,VIC,2026-05-07,Referral
+C10398,Aisha Clarke,Retail,aisha.clarke890@outlook.com,Brunswick,VIC,09/06/2026,Instagram
+C10341,Priya King,Retail,priya.king490@bigpond.com,Sydney,NSW,2026-06-11,Referral
+C10558,Jack Young,Retail,jack.young382@gmail.com,Carlton,VIC,03/10/2026,Instagram
+C11047,Amelia Singh,Retail,amelia.singh721@icloud.com,Box Hill,VIC,2025-05-30,Farmers market
+C11406,William Martin,Retail,william.martin682@bigpond.com,Ballarat,VIC,2026-09-17,Referral
+C11213,Tom Lewis,Retail,tom.lewis935@outlook.com,Ballarat,VIC,2025-06-29,Google
+C10022,Oliver Taylor,Retail,oliver.taylor736@icloud.com,Footscray,Victoria,2026-03-01,Farmers market
+C11300,Mateo Baker,Retail,mateo.baker190@bigpond.com,Collingwood,VIC,2025-08-25,Google
+C10062,Priya Hall,Retail,priya.hall600@gmail.com,Ballarat,VIC,2026-01-31,Instagram
+C10559,Leo Baker,Retail,leo.baker201@bigpond.com,Brunswick,VIC,2026-08-01,Farmers market
+C10723,Priya Kim,Retail,priya.kim650@outlook.com,Hawthorn,VIC,19/05/2026,Google
+C10170,James Ali,Retail,james.ali907@outlook.com,Fitzroy,VIC,2025-02-28,Instagram
+C12012,Matilda Ryan,Retail,matilda.ryan768@bigpond.com,Shepparton,VIC,2025-11-28,Farmers market
+C10478,Arjun Sato,Retail,arjun.sato996@outlook.com,Perth,WA,2025-12-02,Referral
+C10312,Emily Sato,Retail,emily.sato993@gmail.com,Brighton,VIC,2026-07-22,Website
+C11525,Ben Rossi,Retail,ben.rossi90@yahoo.com.au,Canberra,ACT,2026-10-05,Instagram
+C10045,Mateo Kaur,Retail,mateo.kaur548@gmail.com,Hawthorn,VIC,2026-03-15,Google
+C10660,Matilda Scott,Retail,matilda.scott471@outlook.com,Shepparton,VIC,02/11/2026,Website
+W232,Copper Roasters Bar,Wholesale,orders@copperroastersbar.com.au,Northcote,VIC,2024-11-12,Wholesale rep
+C11432,William Jones,Retail,william.jones899@bigpond.com,Fitzroy,VIC,2025-07-19,Instagram
+C10280,Henry Brown,Retail,henry.brown674@outlook.com,,VIC,2025-06-12,Farmers market
+C11335,Mia Tran,Retail,mia.tran845@bigpond.com,St Kilda,VIC,2025-06-01,Website
+C10906,Liam Young,Retail,liam.young221@gmail.com,Mentone,VIC,2026-10-15,Instagram
+C12038,Lucas Harris,Retail,lucas.harris11@gmail.com,Geelong,VIC,2025-10-11,Referral
+C10346,Charlotte Chen,Retail,charlotte.chen202@gmail.com,Perth,WA,2026-07-25,Website
+C10758,Zoe White,Retail,zoe.white475@icloud.com,Hobart,TAS,20/10/2026,Farmers market
+C10730,Aisha Young,Retail,aisha.young803@outlook.com,Newcastle,NSW,2026-01-04,Google
+C10938,Oliver Martin,Retail,oliver.martin580@gmail.com,Richmond,VIC,09/05/2025,Instagram
+C10855,Omar Martin,Retail,omar.martin299@bigpond.com,Elwood,VIC,2026-02-07,Instagram
+C11284,Olivia Hughes,Retail,olivia.hughes238@yahoo.com.au,Prahran,VIC,2026-04-09,Referral
+C10334,Ella Martin,Retail,ella.martin607@outlook.com,,VIC,15/01/2025,Website
+C10641,Mei Baker,Retail,mei.baker769@gmail.com,Coburg,VIC,2024-12-26,Google
+C11320,Leo King,Retail,leo.king555@bigpond.com,Hobart,TAS,05/04/2026,Farmers market
+C10325,Henry Costa,Retail,henry.costa792@icloud.com,Glen Waverley,VIC,2026-06-04,Google
+C11425,Ben Allen,Retail,ben.allen785@yahoo.com.au,Glen Waverley,VIC,2025-01-17,Website
+C11154,Harper Scott,Retail,harper.scott442@yahoo.com.au,Geelong,VIC,2026-01-10,Instagram
+C10900,Yuki Kelly,Retail,yuki.kelly1@gmail.com,Collingwood,VIC,2025-03-23,Referral
+C11374,Sofia Thompson,Retail,sofia.thompson812@icloud.com,Glen Waverley,VIC,05/05/2025,Google
+C10598,lachlan rossi ,Retail,lachlan.rossi275@gmail.com,Glen Waverley,VIC,2025-02-09,Website
+C11032,Sofia White,Retail,sofia.white484@icloud.com,Footscray,VIC,2025-08-02,Farmers market
+C10899,Sienna Hall,Retail,sienna.hall716@bigpond.com,Shepparton,VIC,2025-11-04,Google
+C10996,William Thompson,Retail,william.thompson366@gmail.com,Brighton,VIC,2026-05-12,Website
+C10857,Chloe Wright,Retail,chloe.wright441@gmail.com,Prahran,Victoria,2026-04-01,Farmers market
+C10720,Ella Walker,Retail,ella.walker460@icloud.com,Sandringham,VIC,2026-04-22,Farmers market
+C11620,Henry Nguyen,Retail,henry.nguyen766@bigpond.com,Prahran,VIC,2025-08-04,Website
+C10279,Emily Singh,Retail,emily.singh416@icloud.com,Cheltenham,VIC,2025-05-19,Farmers market
+C10369,Wei Chen,Retail,wei.chen100@gmail.com,Adelaide,SA,2026-01-29,Google
+C10456,Lucas Hughes,Retail,lucas.hughes524@bigpond.com,Gold Coast,QLD,2025-05-06,Google
+C11420,Lucas Green,Retail,lucas.green69@yahoo.com.au,Carlton,VIC,13/02/2025,Website
+C11164,William Anderson,Retail,william.anderson239@bigpond.com,Collingwood,VIC,2026-09-26,Referral
+C10824,cooper anderson ,Retail,cooper.anderson483@icloud.com,Prahran,VIC,2026-06-19,Google
+C10471,Priya Scott,Retail,priya.scott717@bigpond.com,Box Hill,VIC,2026-09-04,Farmers market
+C11278,Charlotte White,Retail,charlotte.white217@outlook.com,Brisbane,QLD,2026-11-02,Website
+C10656,Emily Scott,Retail,emily.scott487@bigpond.com,Geelong,VIC,2026-05-19,Farmers market
+C12030,Mia Green,Retail,mia.green964@outlook.com,Sydney,NSW,2025-09-07,Referral
+C10874,Matilda Ryan,Retail,matilda.ryan818@gmail.com,Richmond,VIC ,2026-01-26,Google
+C10345,Leo Taylor,Retail,leo.taylor741@outlook.com,Brighton,VIC,2025-10-20,Referral
+C11445,Cooper Wang,Retail,cooper.wang382@icloud.com,Adelaide,SA,2025-12-10,Farmers market
+C10263,Noah Rossi,Retail,noah.rossi152@gmail.com,Footscray,VIC,18/02/2025,Instagram
+C11051,James Martin,Retail,james.martin473@bigpond.com,Northcote,VIC,2025-10-04,Website
+C10287,Sienna Costa,Retail,sienna.costa273@outlook.com,Hobart,TAS,2025-04-13,Referral
+C10711,Cooper Sato,Retail,cooper.sato349@outlook.com,Hawthorn,VIC,2025-12-22,Google
+C12011,Mei Tran,Retail,MEI.TRAN502@GMAIL.COM,,VIC,2025-01-17,Referral
+C10772,Ethan Allen,Retail,ethan.allen681@gmail.com,,VIC,2026-10-28,Instagram
+C12006,Mateo Rossi,Retail,mateo.rossi526@gmail.com,Sandringham,VIC,2025-01-04,Website
+C11293,Ruby Kelly,Retail,ruby.kelly181@icloud.com,Mentone,VIC,2025-09-30,Website
+C10789,Sienna Rossi,Retail,sienna.rossi84@icloud.com,Elwood,VIC,2025-05-02,Referral
+C11118,Sarah Sato,Retail,sarah.sato545@icloud.com,Fitzroy,VIC,2025-04-03,Google
+C10248,Liam Lewis,Retail,liam.lewis822@gmail.com,Mentone,Vic,2025-01-04,Farmers market
+C10310,Oliver Kim,Retail,oliver.kim366@gmail.com,Cheltenham,VIC,2026-11-06,Google
+C11543,Ethan Chen,Retail,ethan.chen132@gmail.com,Geelong,VIC,2026-01-19,Farmers market
+C10796,Matilda King,Retail,matilda.king198@icloud.com,Geelong,VIC,2026-02-19,Website
+C10994,Yuki Lewis,Retail,yuki.lewis287@outlook.com,Northcote,VIC,2025-03-28,Instagram
+C11135,Aisha Kim,Retail,aisha.kim906@outlook.com,Bendigo,VIC,31/12/2024,Farmers market
+C11645,Mei Ali,Retail,mei.ali973@icloud.com,Mentone,VIC,2025-08-21,Referral
+C11178,Ruby Allen,Retail,ruby.allen940@bigpond.com,Moorabbin,Vic,2026-05-05,Instagram
+C10428,Wei Martin,Retail,wei.martin760@bigpond.com,Mentone,VIC,2025-05-11,Farmers market
+C10165,Lucas Chen,Retail,lucas.chen372@bigpond.com,Gold Coast,QLD,2026-03-30,Farmers market
+C10196,charlotte lee ,Retail,charlotte.lee628@outlook.com,Prahran,VIC,2025-10-09,Google
+C10610,Wei White,Retail,wei.white595@gmail.com,Sandringham,VIC,2026-03-21,Website
+W204,Brew Coffee Co,Wholesale,orders@brewcoffeeco.com.au,Moorabbin,VIC,2025-04-05,Wholesale rep
+C11274,Liam Patel,Retail,liam.patel573@gmail.com,Box Hill,VIC,30/05/2025,Website
+C11117,Tom Kaur,Retail,tom.kaur712@icloud.com,Adelaide,SA,2026-05-13,Website
+C10690,Mia Kaur,Retail,mia.kaur447@bigpond.com,Newcastle,NSW,2025-03-15,Farmers market
+C10448,Priya Allen,Retail,priya.allen354@bigpond.com,Canberra,ACT,2025-06-16,Instagram
+C10474,Ethan Wilson,Retail,ethan.wilson817@gmail.com,Collingwood,VIC,2025-06-01,Website
+C10379,Henry Anderson,Retail,henry.anderson546@gmail.com,Richmond,VIC,2026-09-06,Referral
+C11463,Ava Clarke,Retail,ava.clarke308@outlook.com,Footscray,VIC,2025-03-22,Website
+C10047,Grace Kim,Retail,grace.kim581@gmail.com,Glen Waverley,VIC,2025-03-14,Google
+C11414,William Ali,Retail,william.ali834@gmail.com,Richmond,VIC,2025-10-16,Referral
+C11324,Leo Harris,Retail,leo.harris522@gmail.com,Box Hill,VIC,2026-02-12,Google
+C10027,Mia King,Retail,mia.king285@yahoo.com.au,Elwood,VIC,2026-08-10,Google
+C11306,Hiroshi Kim,Retail,hiroshi.kim218@icloud.com,Coburg,Vic,2025-12-02,Farmers market
+C11377,Isla Hall,Retail,isla.hall45@icloud.com,Mentone,VIC,2025-12-10,Farmers market
+C11381,Ruby Tran,Retail,ruby.tran345@bigpond.com,Canberra,ACT,2024-12-26,Google
+C11219,Mia Ryan,Retail,mia.ryan117@yahoo.com.au,Prahran,VIC,2026-07-03,Website
+C11276,Sienna Hall,Retail,sienna.hall352@icloud.com,Hawthorn,VIC,2026-08-20,Website
+C11174,Arjun Wright,Retail,arjun.wright283@yahoo.com.au,Brunswick,VIC,2026-06-22,Google
+C10858,Hiroshi Harris,Retail,hiroshi.harris542@bigpond.com,Camberwell,VIC,2026-05-20,Website
+C10272,Sienna Hughes,Retail,sienna.hughes118@outlook.com,Fitzroy,VIC,05/01/2025,Website
+C10164,Henry Sato,Retail,henry.sato829@yahoo.com.au,Brisbane,QLD,08/09/2026,Farmers market
+C10289,sofia kaur ,Retail,sofia.kaur648@yahoo.com.au,Box Hill,Vic,2025-01-16,Website
+C11003,Ben Baker,Retail,ben.baker926@bigpond.com,Hawthorn,VIC,2026-05-17,Google
+C10096,Olivia Tran,Retail,olivia.tran867@icloud.com,Perth,WA,2025-08-02,Google
+C11199,Priya Baker,Retail,priya.baker218@icloud.com,Perth,WA,2026-10-27,Farmers market
+C11069,Cooper Ryan,Retail,cooper.ryan52@outlook.com,Hawthorn,VIC,2026-06-07,Referral
+C11132,Grace Tran,Retail,grace.tran826@gmail.com,Sydney,NSW,2026-08-29,Instagram
+C10356,Ruby Murphy,Retail,ruby.murphy696@gmail.com,Glen Waverley,VIC,2025-02-05,Farmers market
+C11086,Isla Hughes,Retail,isla.hughes898@icloud.com,Brunswick,VIC,2026-04-03,Website
+C11517,  WILLIAM TRAN,Retail,william.tran825@gmail.com,Carlton,vic,2026-08-08,Google
+C10078,Sienna Scott,Retail,sienna.scott610@gmail.com,Fitzroy,VIC,24/06/2026,Farmers market
+C11417,Omar Wang,Retail,omar.wang744@outlook.com,Geelong,VIC,2026-05-02,Referral
+C10554,Cooper Wilson,Retail,cooper.wilson648@gmail.com,Box Hill,Victoria,15/08/2025,Instagram
+C10605,Aisha Kim,Retail,aisha.kim769@yahoo.com.au,Glen Waverley,VIC,2026-04-15,Instagram
+C10040,Oliver Walker,Retail,oliver.walker259@outlook.com,Glen Waverley,VIC,2025-12-17,Google
+C10044,Cooper Brown,Retail,cooper.brown519@outlook.com,,VIC,2025-04-19,Google
+C11221,Sienna Nguyen,Retail,sienna.nguyen677@yahoo.com.au,Canberra,ACT,31/07/2026,Google
+C11153,Liam Hall,Retail,liam.hall632@yahoo.com.au,Box Hill,VIC,2026-11-02,Google
+C10290,Arjun White,Retail,arjun.white14@icloud.com,Sandringham,VIC,2024-12-28,Referral
+C12034,Amelia Harris ,Retail,amelia.harris328@yahoo.com.au,Adelaide,SA,2026-08-06,Instagram
+C11139,Olivia Martin,Retail,olivia.martin140@yahoo.com.au,Footscray,VIC,2025-08-29,Farmers market
+C10898,Mei Allen,Retail,mei.allen325@bigpond.com,Camberwell,VIC,2026-04-25,Farmers market
+C10244,Liam King,Retail,liam.king128@icloud.com,Prahran,VIC,18/06/2025,Google
+C11610,Sienna Jones,Retail,sienna.jones341@icloud.com,Prahran,VIC,2025-09-05,Instagram
+C11589,Henry Williams,Retail,henry.williams704@bigpond.com,Northcote,VIC,02/04/2026,Instagram
+C10985,Wei Green,Retail,wei.green189@outlook.com,Collingwood,VIC,20/10/2026,Referral
+C10565,Wei Lewis,Retail,wei.lewis94@outlook.com,Carlton,VIC,16/07/2026,Google
+C12018,Omar Martin,Retail,omar.martin313@gmail.com,Geelong,VIC,2026-05-14,Instagram
+C10075,Lachlan Smith,Retail,lachlan.smith557@outlook.com,Moorabbin,VIC,2026-08-07,Referral
+C10490,Grace Harris,Retail,grace.harris56@bigpond.com,Hawthorn,VIC,2026-07-08,Google
+C11646,Mateo Lee,Retail,mateo.lee552@outlook.com,Carlton,VIC ,2025-01-22,Farmers market
+C10822,Lachlan Kim,Retail,lachlan.kim326@icloud.com,Sandringham,VIC,2025-06-18,Instagram
+C10969,Wei Singh,Retail,wei.singh313@yahoo.com.au,Footscray,VIC,2026-01-17,Referral
+W201,Good Kitchen,Wholesale,orders@goodkitchen.com.au,Sandringham,vic,2024-05-26,Wholesale rep
+C10764,Liam Wilson,Retail,liam.wilson652@gmail.com,Camberwell,VIC,2025-07-02,Referral
+C10674,Chloe Kim,Retail,chloe.kim940@outlook.com,Moorabbin,VIC,2025-09-02,Referral
+C11513,Hiroshi King,Retail,hiroshi.king671@bigpond.com,Bendigo,VIC,2026-03-04,Website
+C10673,Olivia Murphy,Retail,olivia.murphy978@icloud.com,Sydney,NSW,12/02/2025,Instagram
+C11004,Cooper Kim,Retail,cooper.kim534@outlook.com,Richmond,VIC,2025-03-15,Referral
+C10820,Hiroshi Wright,Retail,hiroshi.wright935@outlook.com,St Kilda,VIC,2026-10-31,Website
+C11617,Charlotte Nguyen,Retail,charlotte.nguyen371@yahoo.com.au,Cheltenham,VIC,2024-12-20,Website
+C10074,Oliver Lewis,Retail,oliver.lewis876@gmail.com,Hobart,TAS,01/04/2026,Farmers market
+C10152,Zoe Sato,Retail,zoe.sato548@bigpond.com,Adelaide,SA,2025-06-02,Referral
+C11087,Ruby Patel,Retail,ruby.patel661@gmail.com,Fitzroy,VIC,2025-03-18,Instagram
+C11096,Ava Lewis,Retail,ava.lewis537@yahoo.com.au,Moorabbin,VIC,2025-11-01,Farmers market
+C11636,Ruby Tran,Retail,ruby.tran5@yahoo.com.au,Carlton,VIC,2026-08-24,Instagram
+C11552,Olivia Hall,Retail,olivia.hall568@icloud.com,Sandringham,VIC,2026-11-07,Farmers market
+C10477,  EMILY WRIGHT,Retail,emily.wright162@outlook.com,Brunswick,VIC,06/04/2025,Instagram
+C10320,Mateo King,Retail,mateo.king704@yahoo.com.au,Glen Waverley,Victoria,20/08/2025,Google
+C10502,Mei Costa,Retail,mei.costa101@icloud.com,Box Hill,VIC,2026-01-06,Instagram
+C11140,henry allen ,Retail,henry.allen724@outlook.com,Mentone,VIC,2025-06-04,Instagram
+C10482,Harper Brown,Retail,harper.brown90@outlook.com,Coburg,VIC,2026-10-07,Google
+C10149,Ben Costa,Retail,ben.costa814@gmail.com,Prahran,VIC,2025-09-04,Instagram
+C11467,Olivia Rossi,Retail,olivia.rossi577@bigpond.com,Collingwood,VIC,12/08/2026,Website
+C11424,Emily Green,Retail,emily.green933@yahoo.com.au,Elwood,VIC,2025-09-09,Website
+C11110,Lachlan Wilson,Retail,lachlan.wilson576@icloud.com,Newcastle,NSW,2025-09-20,Instagram
+C11396,Henry Johnson,Retail,henry.johnson473@bigpond.com,St Kilda,VIC,2025-03-18,Farmers market
+C10570,Zoe Costa,Retail,zoe.costa148@gmail.com,Brighton,VIC,2026-10-26,Instagram
+C10458,Omar Taylor,Retail,omar.taylor968@outlook.com,Perth,WA,2026-09-20,Website
+C11439,Mateo Hughes,Retail,mateo.hughes250@gmail.com,Moorabbin,VIC,2026-02-23,Instagram
+C10361,Leo Green,Retail,leo.green242@outlook.com,Bendigo,VIC,2025-05-20,Farmers market
+C11026,Priya Hughes,Retail,priya.hughes347@icloud.com,Cheltenham,vic,2026-04-25,Instagram
+C10921,Sarah Kelly,Retail,sarah.kelly191@outlook.com,Moorabbin,VIC,12/10/2025,Referral
+C10317,Charlotte Sato,Retail,charlotte.sato5@outlook.com,Richmond,vic,2025-05-16,Website
+C10607,Harper Taylor,Retail,harper.taylor272@icloud.com,Camberwell,VIC,2026-03-13,Google
+C10929,Grace Allen,Retail,grace.allen589@outlook.com,Moorabbin,VIC,30/08/2025,Website
+C10845,Sofia King,Retail,sofia.king80@outlook.com,Bendigo,VIC,2026-01-20,Website
+C11166,Omar Young,Retail,omar.young465@yahoo.com.au,Prahran,VIC,2025-01-15,Website
+C10873,Cooper Nguyen,Retail,cooper.nguyen537@bigpond.com,Mentone,VIC,2025-02-25,Google
+C11348,Liam Green,Retail,liam.green660@gmail.com,Brighton,VIC,13/09/2026,Instagram
+C11207,Yuki Nguyen,Retail,yuki.nguyen240@gmail.com,Camberwell,VIC,28/10/2026,Google
+C11383,Emily Smith,Retail,emily.smith805@bigpond.com,Perth,WA,28/04/2025,Referral
+C11134,Amelia White,Retail,amelia.white200@gmail.com,Fitzroy,VIC,2026-09-18,Referral
+W250,Union Roasters Bar,Wholesale,orders@unionroastersbar.com.au,Hawthorn,VIC,12/02/2024,Wholesale rep
+C10710,Mei Thompson,Retail,mei.thompson749@outlook.com,Hobart,TAS,2025-06-22,Referral
+C10648,Ella Costa,Retail,ella.costa812@icloud.com,Hawthorn,VIC,2025-10-11,Instagram
+C10178,James Lee,Retail,james.lee616@yahoo.com.au,Footscray,VIC,2025-11-20,Farmers market
+C11466,Omar Wang,Retail,omar.wang775@icloud.com,St Kilda,VIC,23/10/2026,Website
+C10354,Wei Green,Retail,wei.green525@gmail.com,Box Hill,VIC,23/04/2026,Instagram
+C10752,Isla Baker,Retail,isla.baker92@bigpond.com,Richmond,VIC,2025-08-13,Google
+C11560,Matilda Young,Retail,matilda.young599@gmail.com,Fitzroy,VIC,2026-07-12,Instagram
+C11202,Aisha Clarke,Retail,aisha.clarke772@bigpond.com,Brunswick,VIC,2025-01-08,Instagram
+C10372,Lucas Harris,Retail,lucas.harris11@gmail.com,Geelong,VIC,2025-10-11,Referral
+C10347,Grace Taylor,Retail,grace.taylor361@icloud.com,Footscray,VIC,2025-04-15,Google
+C10740,Noah White,Retail,noah.white606@bigpond.com,Adelaide,SA,2025-02-20,Farmers market
+C10968,Yuki Tran,Retail,yuki.tran865@outlook.com,Geelong,VIC,11/05/2025,Referral
+C11258,Ava Murphy,Retail,ava.murphy409@yahoo.com.au,Coburg,VIC,2024-12-24,Referral
+C10129,Jack Smith,Retail,jack.smith149@bigpond.com,Bendigo,VIC,20/03/2026,Referral
+C10894,Aisha Baker,Retail,aisha.baker656@icloud.com,St Kilda,VIC,2026-08-18,Farmers market
+C10911,Harper Jones,Retail,harper.jones837@outlook.com,Prahran,VIC,2026-06-20,Instagram
+C10527,Charlotte Thompson,Retail,charlotte.thompson419@gmail.com,Cheltenham,VIC,2025-04-15,Google
+C10975,James Kelly,Retail,james.kelly846@gmail.com,Carlton,VIC,2025-01-19,Google
+C11275,Olivia Ryan,Retail,olivia.ryan866@outlook.com,Shepparton,VIC,17/03/2025,Google
+C11407,Sofia Hall,Retail,sofia.hall298@yahoo.com.au,Hawthorn,VIC,2025-01-07,Google
+C10355,Henry Taylor,Retail,henry.taylor399@bigpond.com,Fitzroy,VIC,16/04/2026,Referral
+C11601,Ella Sato,Retail,ella.sato315@yahoo.com.au,Glen Waverley,VIC,2026-09-18,Farmers market
+C11027,Sarah Taylor,Retail,sarah.taylor374@yahoo.com.au,Sandringham,VIC,2026-02-02,Referral
+C11579,Wei Tran,Retail,wei.tran489@gmail.com,Richmond,VIC ,2025-07-24,Referral
+C10332,Grace Scott,Retail,grace.scott714@gmail.com,Collingwood,VIC,18/09/2025,Instagram
+C10195,Lucas Taylor,Retail,lucas.taylor826@yahoo.com.au,Brunswick,VIC,2026-02-16,Google
+C10169,Leo Rossi,Retail,leo.rossi844@outlook.com,Fitzroy,VIC,2025-05-18,Website
+C10443,Arjun Anderson,Retail,arjun.anderson315@gmail.com,Elwood,VIC,27/01/2025,Website
+C10626,Charlotte Rossi,Retail,charlotte.rossi508@gmail.com,Coburg,VIC,2025-06-25,Instagram
+C10087,Sienna Jones,Retail,sienna.jones247@gmail.com,Adelaide,SA,2026-03-14,Farmers market
+C11175,Charlotte Smith,Retail,charlotte.smith854@icloud.com,Box Hill,VIC,2025-06-05,Website
+C11179,Noah Harris,Retail,noah.harris669@outlook.com,Brunswick,VIC,2025-10-30,Google
+C11592,Zoe Thompson,Retail,zoe.thompson921@gmail.com,Glen Waverley,VIC,2025-11-19,Referral
+C11643,William Wang,Retail,william.wang440@yahoo.com.au,Fitzroy,VIC,22/02/2026,Google
+C11236,Harper Brown,Retail,harper.brown579@yahoo.com.au,Fitzroy,VIC,30/04/2025,Farmers market
+C10064,Matilda Lee,Retail,matilda.lee70@icloud.com,Moorabbin,VIC,2026-07-05,Instagram
+C11029,Sofia Patel,Retail,sofia.patel306@bigpond.com,Adelaide,SA,2025-11-16,Instagram
+W208,Brew Kitchen,Wholesale,orders@brewkitchen.com.au,Northcote,Victoria,2024-08-25,Wholesale rep
+C10217,Yuki Ali,Retail,yuki.ali349@gmail.com,Cheltenham,VIC,2026-10-22,Website
+C11316,Priya Green,Retail,priya.green762@outlook.com,Carlton,VIC,2026-10-10,Website
+C10105,Amelia Clarke,Retail,amelia.clarke413@icloud.com,Moorabbin,VIC,2025-06-01,Google
+C10771,Grace Brown,Retail,grace.brown724@bigpond.com,Elwood,VIC ,2026-11-06,Instagram
+C10412,mei patel ,Retail,mei.patel388@bigpond.com,Adelaide,SA,21/12/2024,Website
+C10335,Zoe Anderson,Retail,zoe.anderson578@icloud.com,Box Hill,VIC,23/07/2025,Website
+C11265,Oliver Patel,Retail,oliver.patel372@gmail.com,Perth,WA,2026-08-25,Instagram
+W252,Fox Coffee Co,Wholesale,orders@foxcoffeeco.com.au,Camberwell,VIC,2023-05-01,Wholesale rep
+C10708,Mateo Costa,Retail,mateo.costa746@icloud.com,Mentone,Vic,2026-07-05,Website
+C10578,Charlotte Wang,Retail,charlotte.wang293@icloud.com,Glen Waverley,VIC,2026-05-16,Farmers market
+C10749,Charlotte Harris,Retail,charlotte.harris688@yahoo.com.au,Hobart,TAS,2026-05-23,Google
+C11113,Sarah Anderson,Retail,sarah.anderson945@icloud.com,Hobart,Tas,2025-11-01,Referral
+C10585,Tom Martin,Retail,tom.martin19@icloud.com,Sandringham,VIC,2025-07-05,Referral
+C11497,Oliver Harris,Retail,oliver.harris292@outlook.com,Cheltenham,VIC,16/10/2025,Instagram
+C10462,Leo Walker,Retail,leo.walker151@gmail.com,Footscray,VIC,2025-03-04,Google
+C10203,Mei Kelly,Retail,mei.kelly401@icloud.com,Box Hill,VIC,2026-11-01,Google
+C11598,Jack Young,Retail,jack.young498@gmail.com,Northcote,VIC,2026-08-21,Instagram
+C10425,Amelia Rossi,Retail,amelia.rossi895@icloud.com,St Kilda,VIC,2026-01-30,Instagram
+C11548,Mei King,Retail,mei.king562@gmail.com,Elwood,VIC,2026-05-09,Google
+C10193,Olivia Green,Retail,olivia.green23@bigpond.com,Mentone,VIC,2025-08-13,Referral
+C11292,Priya Kaur,Retail,priya.kaur922@outlook.com,Hawthorn,Vic,2026-03-11,Google
+C10067,Jack Lewis,Retail,jack.lewis613@bigpond.com,Sandringham,VIC,2026-09-11,Farmers market
+C10520,Arjun Costa,Retail,arjun.costa562@yahoo.com.au,Footscray,VIC,25/05/2026,Google
+C10545,William White,Retail,william.white179@icloud.com,Newcastle,NSW,16/12/2024,Website
+C10385,Isla Murphy,Retail,isla.murphy492@outlook.com,Geelong,VIC,2025-09-12,Referral
+C11315,  RUBY ALLEN,Retail,ruby.allen861@icloud.com,Mentone,VIC,2025-11-08,Google
+C10953,Emily Baker,Retail,emily.baker843@outlook.com,Mentone,VIC,2025-10-18,Instagram
+C11630,Ethan Harris,Retail,ethan.harris835@bigpond.com,Mentone,VIC,2025-06-05,Referral
+C10426,Mia Walker,Retail,mia.walker940@gmail.com,Northcote,VIC,2026-08-01,Website
+C11568,Olivia Anderson,Retail,olivia.anderson328@outlook.com,Box Hill,VIC,2025-07-13,Website
+C12017,Wei Martin,Retail,WEI.MARTIN760@BIGPOND.COM,Mentone,VIC,2025-05-11,Farmers market
+C10942,Yuki Wang,Retail,yuki.wang626@gmail.com,Glen Waverley,VIC,2025-07-29,Website
+C10435,Matilda Clarke,Retail,matilda.clarke785@outlook.com,Brisbane,QLD,2025-11-18,Website
+C11612,Amelia Hughes,Retail,amelia.hughes376@bigpond.com,Canberra,ACT,2026-11-02,Website
+W212,Golden Social,Wholesale,orders@goldensocial.com.au,Ballarat,VIC,2023-03-15,Wholesale rep
+C11058,William Wang,Retail,william.wang198@outlook.com,Camberwell,VIC,2026-03-11,Referral
+C10340,Mei Baker,Retail,mei.baker705@icloud.com,,VIC,2025-06-01,Instagram
+C10498,William Sato,Retail,william.sato492@bigpond.com,Sandringham,VIC ,2026-04-30,Farmers market
+C11188,Aisha Hughes,Retail,aisha.hughes180@outlook.com,,NSW,2026-07-26,Instagram
+C11416,Ella Singh,Retail,ella.singh459@yahoo.com.au,Collingwood,VIC,19/01/2025,Website
+C11168,Omar Smith,Retail,omar.smith635@gmail.com,Coburg,VIC,2025-01-25,Referral
+C10026,Henry Baker,Retail,henry.baker471@yahoo.com.au,Bendigo,VIC,04/06/2026,Google
+C10680,Emily Allen,Retail,emily.allen310@icloud.com,Fitzroy,VIC,2025-05-09,Google
+C10246,Ava Harris,Retail,ava.harris439@gmail.com,Newcastle,NSW,2025-11-07,Website
+C11259,Matilda Ryan,Retail,matilda.ryan768@bigpond.com,Shepparton,VIC,2025-11-28,Farmers market
+C10185,Aisha Lee,Retail,aisha.lee373@outlook.com,Hawthorn,VIC,2025-09-23,Referral
+C10254,Harper Baker,Retail,harper.baker178@bigpond.com,Footscray,VIC,2025-06-14,Google
+C10702,Sofia Williams,Retail,sofia.williams922@icloud.com,Northcote,Vic,2025-02-17,Farmers market
+C10226,Ruby Kim,Retail,ruby.kim391@icloud.com,Carlton,VIC,2025-07-25,Google
+C10671,Isla Anderson,Retail,isla.anderson673@icloud.com,Elwood,VIC,2026-07-21,Farmers market
+C11107,Sarah Lewis,Retail,sarah.lewis59@bigpond.com,Elwood,VIC,2025-09-05,Instagram
+C10714,Sarah Kelly,Retail,sarah.kelly507@outlook.com,Canberra,ACT,2026-02-28,Farmers market
+C11317,Wei Harris,Retail,wei.harris651@gmail.com,Prahran,vic,2025-05-09,Farmers market
+C10389,Jack Tran,Retail,jack.tran979@yahoo.com.au,Richmond,VIC,2026-10-26,Instagram
+C10387,Ben Brown,Retail,ben.brown348@outlook.com,Perth,WA,2025-10-06,Website
+C10182,Tom White,Retail,tom.white553@yahoo.com.au,Bendigo,VIC,2026-05-08,Farmers market
+C11304,Wei Young,Retail,wei.young586@bigpond.com,,SA,2025-01-07,Website
+C10695,Emily Williams,Retail,emily.williams727@icloud.com,Hawthorn,VIC,2025-12-13,Referral
+C10642,Mateo Wright,Retail,mateo.wright846@outlook.com,Footscray,VIC,2026-01-06,Website
+C11305,Omar Lee,Retail,omar.lee920@bigpond.com,Gold Coast,QLD,25/10/2025,Referral
+C10093,Mei Lewis,Retail,mei.lewis857@bigpond.com,Prahran,VIC,2025-01-21,Referral
+C11594,Harper Smith,Retail,harper.smith289@icloud.com,Carlton,VIC,2026-08-06,Referral
+C11357,Sarah Clarke,Retail,sarah.clarke983@icloud.com,Glen Waverley,VIC,2025-12-08,Website
+C10420,William Young,Retail,william.young56@yahoo.com.au,Brisbane,QLD,2025-07-27,Farmers market
+C10832,Harper Ali,Retail,harper.ali250@icloud.com,Glen Waverley,Victoria,2025-09-13,Website
+C10295,Leo Sato,Retail,leo.sato597@outlook.com,Coburg,VIC,2026-06-08,Referral
+C10862,Aisha Hall,Retail,aisha.hall589@gmail.com,Glen Waverley,VIC,2026-10-13,Referral
+C12033,Jack Johnson,Retail,JACK.JOHNSON587@BIGPOND.COM,Cheltenham,VIC,2025-02-18,Farmers market
+C10573,Mei Ryan,Retail,mei.ryan892@bigpond.com,Fitzroy,VIC,12/02/2026,Referral
+C11600,Emily Hughes,Retail,emily.hughes522@outlook.com,Brisbane,QLD,2025-07-20,Google
+C10278,Yuki Johnson,Retail,yuki.johnson731@bigpond.com,Ballarat,VIC,2026-08-08,Website
+C10551,Jack Harris,Retail,jack.harris966@icloud.com,Coburg,Victoria,22/05/2025,Referral
+C10753,Liam Kaur,Retail,liam.kaur341@bigpond.com,Shepparton,VIC,2025-12-27,Google
+C10593,Ella Hall,Retail,ella.hall948@bigpond.com,St Kilda,VIC,2026-03-27,Instagram
+C10292,Noah Kaur,Retail,noah.kaur768@bigpond.com,Footscray,VIC,2025-07-15,Instagram
+C11184,Leo Ali,Retail,leo.ali152@yahoo.com.au,Collingwood,Vic,2026-08-08,Farmers market
+C10633,Grace Tran,Retail,grace.tran654@yahoo.com.au,Brighton,VIC,2026-10-31,Referral
+C10751,Lucas Kelly,Retail,lucas.kelly16@gmail.com,Brisbane,Qld,2026-05-05,Google
+C11031,Wei Kaur,Retail,wei.kaur767@outlook.com,Bendigo,VIC,2024-12-23,Instagram
+C10032,William Smith,Retail,william.smith104@bigpond.com,Prahran,Victoria,2025-03-31,Google
+C10647,Sienna Lewis,Retail,sienna.lewis965@gmail.com,Brisbane,QLD,2025-12-18,Website
+C10173,Arjun Smith,Retail,arjun.smith212@yahoo.com.au,Collingwood,VIC,11/04/2025,Website
+C10553,Isla Chen,Retail,isla.chen611@icloud.com,Coburg,VIC,2026-03-12,Referral
+C11642,Sofia Taylor,Retail,sofia.taylor47@yahoo.com.au,St Kilda,VIC,2025-09-26,Google
+C10941,Wei Wang,Retail,wei.wang863@icloud.com,Sandringham,VIC,2026-07-26,Referral
+C10736,Lachlan Sato,Retail,lachlan.sato442@icloud.com,Sandringham,VIC,13/06/2026,Referral
+C10006,  PRIYA CLARKE,Retail,priya.clarke382@icloud.com,Camberwell,VIC,2025-12-27,Farmers market
+C11252,Aisha Singh,Retail,aisha.singh665@bigpond.com,Northcote,VIC,2025-01-29,Google
+C10299,Matilda Hall,Retail,matilda.hall431@outlook.com,Elwood,VIC,2026-08-06,Referral
+C11389,Mia Scott,Retail,mia.scott228@yahoo.com.au,Canberra,ACT,2026-07-26,Farmers market
+C12023,Arjun Martin,Retail,ARJUN.MARTIN53@OUTLOOK.COM,Cheltenham,VIC,2025-04-03,Farmers market
+C11078,Lachlan Singh,Retail,lachlan.singh34@bigpond.com,Coburg,VIC,2025-07-22,Google
+C10943,Lucas Rossi,Retail,lucas.rossi545@icloud.com,Fitzroy,VIC,2026-11-08,Referral
+C11337,Liam Lewis,Retail,liam.lewis35@icloud.com,Cheltenham,VIC,2025-01-02,Website
+C11363,Amelia Tran,Retail,amelia.tran723@bigpond.com,Moorabbin,VIC,20/12/2025,Google
+C10608,Ben Green,Retail,ben.green224@gmail.com,Northcote,VIC,2024-12-31,Google
+C11410,Henry Wilson,Retail,henry.wilson412@bigpond.com,,QLD,2025-02-23,Google
+C10145,Priya Allen,Retail,priya.allen462@yahoo.com.au,Perth,WA,2025-01-06,Farmers market
+C11280,Zoe Scott,Retail,zoe.scott159@bigpond.com,Geelong,VIC,23/01/2026,Website
+C11162,Sofia Johnson,Retail,sofia.johnson552@icloud.com,,VIC,2025-11-08,Farmers market
+C10297,Emily Johnson,Retail,emily.johnson447@bigpond.com,Box Hill,VIC,2025-11-29,Referral
+C10793,Ethan Chen,Retail,ethan.chen962@outlook.com,Shepparton,VIC ,2026-04-06,Farmers market
+C11563,Liam Kelly,Retail,liam.kelly417@gmail.com,Footscray,VIC,2025-06-11,Website
+C10745,Leo Thompson,Retail,leo.thompson951@gmail.com,Northcote,VIC,2024-12-22,Google
+C10727,Harper Costa,Retail,harper.costa835@outlook.com,Shepparton,VIC ,2025-05-27,Website
+W245,Good Cafe,Wholesale,orders@goodcafe.com.au,Brunswick,VIC,2023-11-22,Wholesale rep
+C10550,Matilda Jones,Retail,matilda.jones34@yahoo.com.au,Gold Coast,QLD,2025-03-15,Farmers market
+C11272,Matilda Sato,Retail,matilda.sato48@gmail.com,Perth,WA,31/10/2025,Website
+C10117,Sofia Singh,Retail,sofia.singh367@gmail.com,Box Hill,VIC,2025-11-19,Referral
+C10966,Chloe Kelly,Retail,chloe.kelly909@gmail.com,Adelaide,SA,2025-02-23,Website
+C10999,Priya Johnson,Retail,priya.johnson477@bigpond.com,Glen Waverley,VIC,2026-03-02,Instagram
+C10791,Hiroshi Lee,Retail,hiroshi.lee667@icloud.com,Coburg,VIC,2026-07-30,Farmers market
+C10328,Ava Lee,Retail,ava.lee302@gmail.com,Hawthorn,VIC,2026-11-03,Instagram
+C11064,Jack Wright,Retail,jack.wright525@icloud.com,Mentone,VIC,2026-05-18,Google
+C10976,James Anderson,Retail,james.anderson826@icloud.com,Adelaide,SA,2025-03-29,Farmers market
+C10028,  JAMES CLARKE,Retail,james.clarke205@outlook.com,Elwood,VIC,2026-04-12,Website
+C11510,Leo Walker,Retail,leo.walker37@icloud.com,Gold Coast,Qld,14/09/2026,Farmers market
+C11239,Wei Kim,Retail,wei.kim408@outlook.com,Glen Waverley,VIC,2026-08-11,Referral
+C11559,James Ali,Retail,james.ali354@bigpond.com,,VIC,2026-06-07,Instagram
+C10909,tom ali ,Retail,tom.ali711@yahoo.com.au,Coburg,VIC,2026-10-16,Google
+C10156,mateo clarke ,Retail,mateo.clarke598@outlook.com,Carlton,VIC,2026-05-21,Instagram
+C10768,Ava Young,Retail,ava.young20@icloud.com,Carlton,VIC,2025-10-06,Referral
+C10406,Ben Anderson,Retail,ben.anderson918@icloud.com,Brighton,VIC,2025-11-30,Website
+C11521,Mia Young,Retail,mia.young243@outlook.com,Northcote,VIC,2025-07-08,Google
+C11010,Lucas Kelly,Retail,lucas.kelly660@outlook.com,Newcastle,NSW,2025-06-12,Farmers market
+C10058,Wei Singh,Retail,wei.singh804@icloud.com,Glen Waverley,VIC,2025-10-21,Farmers market
+C11573,  LEO BAKER,Retail,leo.baker609@yahoo.com.au,Northcote,VIC,2025-07-10,Website
+C10122,Ella Harris,Retail,ella.harris894@outlook.com,Adelaide,SA,2026-01-18,Google
+C10612,William White,Retail,william.white622@yahoo.com.au,Brighton,VIC,02/09/2026,Instagram
+C11347,Cooper Patel,Retail,cooper.patel655@yahoo.com.au,Ballarat,VIC,2025-07-24,Referral
+C10731,Ava Brown,Retail,ava.brown771@outlook.com,Footscray,VIC,2025-01-27,Google
+C10489,Isla White,Retail,isla.white563@icloud.com,Box Hill,VIC,2025-11-26,Instagram
+W223,Corner Espresso,Wholesale,orders@cornerespresso.com.au,Northcote,VIC,20/02/2024,Wholesale rep
+C11491,Cooper Thompson,Retail,cooper.thompson214@outlook.com,Moorabbin,VIC,2025-12-31,Instagram
+C11593,Amelia Harris,Retail,amelia.harris849@gmail.com,Cheltenham,VIC,2026-05-08,Google
+C10617,Lachlan Walker,Retail,lachlan.walker821@icloud.com,Richmond,VIC,2026-08-07,Farmers market
+C10223,  WILLIAM WHITE,Retail,william.white928@gmail.com,Collingwood,VIC,20/05/2026,Instagram
+C10870,  SARAH BROWN,Retail,sarah.brown142@outlook.com,Glen Waverley,VIC,2025-03-10,Website
+C11173,Hiroshi Martin,Retail,hiroshi.martin302@icloud.com,Box Hill,VIC,2025-03-22,Website
+C11050,Amelia Martin,Retail,amelia.martin591@yahoo.com.au,Footscray,VIC,2025-09-24,Google
+C11328,Sofia Murphy,Retail,sofia.murphy595@gmail.com,Bendigo,VIC,2025-07-08,Instagram
+C11307,Emily Ryan,Retail,emily.ryan166@gmail.com,Prahran,VIC,2026-08-18,Website
+C10627,Zoe Taylor,Retail,zoe.taylor686@icloud.com,Canberra,ACT,2026-09-05,Google
+C10821,Lucas Allen,Retail,lucas.allen766@icloud.com,Cheltenham,VIC,2025-04-04,Instagram
+C11129,Henry Young,Retail,henry.young711@yahoo.com.au,Bendigo,VIC,2026-06-07,Referral
+C11122,Harper Ryan,Retail,harper.ryan433@outlook.com,Box Hill,Victoria,2025-08-22,Website
+C11268,Priya Patel,Retail,priya.patel58@gmail.com,Canberra,ACT,2025-02-11,Google
+C10017,Priya Lewis,Retail,priya.lewis140@yahoo.com.au,,SA,2025-07-16,Website
+C11044,Matilda Smith,Retail,matilda.smith642@yahoo.com.au,Prahran,VIC,2025-08-09,Farmers market
+C11318,Amelia Lewis,Retail,amelia.lewis886@yahoo.com.au,Prahran,VIC,2025-07-21,Referral
+C10830,William Taylor,Retail,william.taylor602@gmail.com,Elwood,VIC,2025-08-10,Google
+C11341,Sarah Kim,Retail,sarah.kim252@outlook.com,Moorabbin,VIC,2025-02-18,Referral
+C10632,Ruby Lewis,Retail,ruby.lewis209@bigpond.com,Brighton,Victoria,2026-01-26,Farmers market
+C10423,Cooper Anderson,Retail,cooper.anderson946@bigpond.com,Glen Waverley,VIC,2025-10-05,Referral
+C11365,Zoe Kaur,Retail,zoe.kaur927@outlook.com,Footscray,VIC,2026-03-04,Referral
+C11007,Ethan Ali,Retail,ethan.ali668@icloud.com,Cheltenham,VIC,2026-06-27,Website
+C11028,Wei Sato,Retail,wei.sato236@bigpond.com,Geelong,VIC ,10/10/2025,Referral
+C11486,matilda tran ,Retail,matilda.tran327@icloud.com,Ballarat,VIC,2026-08-24,Website
+C10907,Jack Ryan,Retail,jack.ryan29@outlook.com,Elwood,VIC,2026-02-06,Referral
+C10316,Arjun Hall,Retail,arjun.hall943@icloud.com,Brighton,VIC,2025-08-14,Instagram
+C11152,Harper White,Retail,harper.white629@icloud.com,Geelong,VIC,2026-01-15,Website
+C11446,Ben Kelly,Retail,ben.kelly291@gmail.com,Brunswick,VIC,2025-12-21,Google
+C10783,Harper Brown,Retail,harper.brown381@bigpond.com,St Kilda,VIC,2026-01-07,Website
+C10366,Isla Brown,Retail,isla.brown806@yahoo.com.au,Sandringham,VIC,2026-08-17,Referral
+C10816,Ella Kim,Retail,ella.kim123@icloud.com,Brunswick,VIC,2025-07-24,Referral
+C11398,Olivia Chen,Retail,olivia.chen723@gmail.com,Geelong,VIC,11/01/2026,Google
+C11282,Wei Kelly,Retail,wei.kelly51@yahoo.com.au,Gold Coast,QLD,2025-11-27,Referral
+C10664,Sarah White,Retail,sarah.white575@outlook.com,Collingwood,VIC,2025-01-08,Website
+C10378,James Allen,Retail,james.allen125@gmail.com,Sydney,NSW,2026-06-13,Google
+C10373,Mei White,Retail,mei.white609@bigpond.com,Hawthorn,VIC,2025-12-23,Instagram
+W227,Corner Eatery,Wholesale,orders@cornereatery.com.au,Bendigo,VIC,2024-04-16,Wholesale rep
+C10774,Mei Tran,Retail,mei.tran837@bigpond.com,Geelong,VIC,2025-11-05,Instagram
+C11558,Mateo Wright,Retail,mateo.wright600@outlook.com,Shepparton,VIC,2025-07-23,Referral
+C10678,Wei Anderson,Retail,wei.anderson466@bigpond.com,Collingwood,Victoria,2025-02-03,Website
+C11368,Ella Lee,Retail,ella.lee542@yahoo.com.au,Carlton,VIC,2025-10-22,Google
+C10755,Sofia Baker,Retail,sofia.baker869@bigpond.com,Fitzroy,Vic,2026-05-11,Referral
+C11597,William Brown,Retail,william.brown765@gmail.com,Prahran,Victoria,2025-10-12,Google
+C10080,Yuki Young,Retail,yuki.young666@icloud.com,Prahran,VIC,21/10/2025,Farmers market
+C10978,Wei Chen,Retail,wei.chen267@yahoo.com.au,Glen Waverley,VIC,2025-06-21,Instagram
+C11531,Ruby Scott,Retail,ruby.scott118@yahoo.com.au,Cheltenham,VIC,2025-09-08,Referral
+C10802,Amelia Thompson,Retail,amelia.thompson254@gmail.com,Moorabbin,VIC,26/09/2026,Google
+C11339,Henry Anderson,Retail,henry.anderson766@outlook.com,Footscray,VIC,2025-01-08,Instagram
+C10427,Sofia Lee,Retail,sofia.lee995@yahoo.com.au,Cheltenham,VIC,2025-01-25,Google
+C10014,Sarah Ali,Retail,sarah.ali646@bigpond.com,Richmond,VIC,2026-07-16,Instagram
+C11209,Aisha Chen,Retail,aisha.chen517@yahoo.com.au,Hawthorn,VIC,13/05/2026,Website
+C10450,Ben Wright,Retail,ben.wright704@icloud.com,Perth,WA,2026-07-15,Website
+W238,Third Coffee Co,Wholesale,orders@thirdcoffeeco.com.au,Cheltenham,VIC,2024-01-08,Wholesale rep
+C11290,Tom Kelly,Retail,tom.kelly538@bigpond.com,Prahran,VIC,2025-03-18,Google
+C10125,Hiroshi Kaur,Retail,hiroshi.kaur101@bigpond.com,Sandringham,VIC,08/02/2026,Referral
+C10781,William Wilson,Retail,william.wilson515@gmail.com,Sandringham,VIC,2026-03-16,Instagram
+W213,Little Roasters Bar,Wholesale,orders@littleroastersbar.com.au,Sandringham,VIC,2023-08-22,Wholesale rep
+C11509,Ruby Murphy,Retail,ruby.murphy352@icloud.com,Cheltenham,VIC,2026-05-30,Google
+C10616,Hiroshi Hughes,Retail,hiroshi.hughes939@bigpond.com,Coburg,Victoria,2025-05-09,Website
+C11123,Grace Clarke,Retail,grace.clarke959@icloud.com,Adelaide,SA,2025-04-07,Farmers market
+C10835,Charlotte Kelly,Retail,charlotte.kelly713@gmail.com,Perth,WA,2025-11-05,Farmers market
+C10998,Hiroshi Kelly,Retail,hiroshi.kelly372@gmail.com,Northcote,VIC,2026-08-29,Instagram
+C10213,James Tran,Retail,james.tran83@gmail.com,Box Hill,Victoria,01/04/2026,Referral
+C10893,Aisha Ali,Retail,aisha.ali458@outlook.com,Gold Coast,QLD,2025-08-12,Google
+C10747,Henry Martin,Retail,henry.martin381@gmail.com,Camberwell,Victoria,2025-02-10,Farmers market
+C10908,Ella Chen,Retail,ella.chen779@outlook.com,Glen Waverley,VIC,2025-02-09,Instagram
+C10192,Hiroshi Harris,Retail,hiroshi.harris710@yahoo.com.au,Glen Waverley,VIC,2025-04-26,Referral
+C12009,William Smith,Retail,WILLIAM.SMITH104@BIGPOND.COM,Prahran,Victoria,2025-03-31,Google
+C10637,Hiroshi Young,Retail,hiroshi.young551@gmail.com,Camberwell,VIC,06/10/2026,Referral
+C10410,Oliver Hall,Retail,oliver.hall919@icloud.com,Newcastle,NSW,2024-12-16,Instagram
+C10394,  WILLIAM RYAN,Retail,william.ryan228@yahoo.com.au,Hawthorn,VIC,2026-10-11,Farmers market
+C11606,Sofia Baker,Retail,sofia.baker807@icloud.com,Adelaide,SA,2025-09-23,Instagram
+C10919,Oliver Williams,Retail,oliver.williams571@yahoo.com.au,Moorabbin,VIC,2026-10-17,Website
+C11332,Lucas Tran,Retail,lucas.tran206@gmail.com,Brisbane,QLD,2026-02-02,Farmers market
+C10097,Yuki Thompson,Retail,yuki.thompson145@yahoo.com.au,St Kilda,VIC,2026-02-14,Referral
+C11340,Harper Anderson,Retail,harper.anderson110@gmail.com,Sydney,NSW,2025-03-04,Instagram
+C11081,Lachlan Young,Retail,lachlan.young984@outlook.com,Coburg,Vic,15/04/2025,Referral
+C11059,Mia Kaur,Retail,mia.kaur420@gmail.com,Elwood,VIC,2026-09-21,Website
+C11283,Matilda Baker,Retail,matilda.baker63@icloud.com,Geelong,VIC,24/10/2025,Google
+C11345,Emily Smith,Retail,emily.smith271@bigpond.com,Prahran,VIC,2025-07-30,Referral
+C10171,Sofia Lee,Retail,sofia.lee678@icloud.com,Bendigo,VIC,2026-05-08,Google
+C10897,Hiroshi Green,Retail,hiroshi.green871@outlook.com,Camberwell,VIC,2025-06-21,Website
+C10184,Hiroshi Walker,Retail,hiroshi.walker211@icloud.com,Elwood,VIC,27/08/2026,Google
+W224,Laneway Eatery,Wholesale,orders@lanewayeatery.com.au,Glen Waverley,VIC,2024-02-13,Wholesale rep
+C10098,William Martin,Retail,william.martin802@yahoo.com.au,Elwood,VIC,2025-12-12,Google
+C12026,Olivia Hughes,Retail,olivia.hughes938@gmail.com,Camberwell,VIC,2026-03-06,Website
+C11375,Priya Hall,Retail,priya.hall350@outlook.com,Box Hill,Victoria,2025-08-29,Instagram
+C10984,Ethan Chen,Retail,ethan.chen281@bigpond.com,Hawthorn,VIC,2026-03-12,Farmers market
+C11372,ava lee ,Retail,ava.lee118@yahoo.com.au,Brunswick,VIC,2026-05-30,Website
+C10268,Priya Sato,Retail,priya.sato641@icloud.com,Brighton,VIC,11/05/2026,Google
+C10103,Ethan Murphy,Retail,ethan.murphy271@bigpond.com,Adelaide,SA,2025-02-07,Website
+C10666,Jack Ali,Retail,jack.ali898@gmail.com,Cheltenham,VIC,2025-11-28,Google
+C11054,Mei Thompson,Retail,mei.thompson148@gmail.com,Glen Waverley,VIC,2025-01-28,Referral
+W249,Bean Espresso,Wholesale,orders@beanespresso.com.au,Richmond,VIC,2024-07-14,Wholesale rep
+C11277,Jack Kaur,Retail,jack.kaur992@yahoo.com.au,Brunswick,VIC,2025-05-23,Website
+C11330,Harper Murphy,Retail,harper.murphy558@yahoo.com.au,Elwood,VIC,2025-07-08,Google
+C10432,Aisha King,Retail,aisha.king395@outlook.com,Mentone,VIC,2025-03-21,Farmers market
+C10634,Zoe Brown,Retail,zoe.brown580@outlook.com,Coburg,VIC,2026-08-25,Instagram
+C11066,Noah Johnson,Retail,noah.johnson490@gmail.com,Mentone,VIC,2026-08-28,Referral
+C11588,Liam Clarke,Retail,liam.clarke957@icloud.com,Hawthorn,VIC,2026-08-10,Instagram
+C10912,James Murphy,Retail,james.murphy273@gmail.com,Camberwell,VIC,2025-12-10,Instagram
+C10773,Sofia Baker,Retail,sofia.baker89@yahoo.com.au,Richmond,VIC,2026-04-21,Referral
+C10236,Aisha Wang,Retail,aisha.wang445@yahoo.com.au,Adelaide,SA,2026-07-24,Google
+C11535,Sofia Anderson,Retail,sofia.anderson927@bigpond.com,Collingwood,VIC,2024-12-21,Google
+C11557,Omar Hall,Retail,omar.hall848@icloud.com,Prahran,VIC,2026-07-18,Website
+C11322,Lucas Murphy,Retail,lucas.murphy673@outlook.com,Mentone,VIC,2025-06-02,Farmers market
+C10792,Wei White,Retail,wei.white289@bigpond.com,Footscray,VIC,2025-03-13,Website
+C11214,Cooper Allen,Retail,cooper.allen175@bigpond.com,Elwood,Vic,2026-07-15,Google
+C10155,Liam Clarke,Retail,liam.clarke348@yahoo.com.au,Hawthorn,VIC,2025-05-10,Google
+C11628,Cooper Chen,Retail,cooper.chen684@icloud.com,Sandringham,VIC,2025-01-31,Instagram
+C10725,Sarah Anderson,Retail,sarah.anderson779@icloud.com,Richmond,VIC,2026-07-10,Website
+C11469,Wei Singh,Retail,wei.singh155@icloud.com,Canberra,ACT,2026-03-03,Instagram
+C11537,Arjun Rossi,Retail,arjun.rossi423@bigpond.com,Glen Waverley,VIC,2026-08-05,Website
+C10177,Lachlan Walker,Retail,lachlan.walker869@gmail.com,Cheltenham,VIC,22/08/2026,Website
+C11550,Sarah Wright,Retail,sarah.wright293@bigpond.com,Brunswick,VIC,2026-10-16,Referral
+C10937,Olivia Hughes,Retail,olivia.hughes198@outlook.com,Coburg,VIC,2026-07-25,Referral
+C11566,Wei Sato,Retail,wei.sato905@bigpond.com,Fitzroy,Victoria,2025-04-04,Farmers market
+C10655,Ethan Anderson,Retail,ethan.anderson360@yahoo.com.au,Northcote,VIC,2025-11-07,Instagram
+C11631,Chloe Tran,Retail,chloe.tran243@yahoo.com.au,Richmond,VIC,10/10/2025,Referral
+C11458,Amelia Smith,Retail,amelia.smith133@yahoo.com.au,Camberwell,VIC,11/09/2026,Google
+C10615,Hiroshi Jones,Retail,hiroshi.jones314@gmail.com,Sandringham,VIC,2025-04-17,Google
+C12037,Omar Ryan ,Retail,OMAR.RYAN617@OUTLOOK.COM,Sandringham,VIC,2025-05-14,Google
+C10675,Sienna Harris,Retail,sienna.harris497@gmail.com,Canberra,ACT,2025-02-27,Instagram
+C10801,Tom Williams,Retail,tom.williams790@icloud.com,Northcote,VIC ,2024-12-27,Google
+C10452,Henry Clarke,Retail,henry.clarke130@bigpond.com,Hawthorn,VIC,2024-12-14,Instagram
+C10934,William Young,Retail,william.young600@yahoo.com.au,Footscray,VIC,2025-12-28,Website
+C11444,Chloe Singh,Retail,chloe.singh215@icloud.com,Collingwood,VIC,2025-12-30,Website
+C10861,Jack King,Retail,jack.king50@icloud.com,Newcastle,NSW,2025-09-11,Referral
+C11613,Lucas Martin,Retail,lucas.martin829@bigpond.com,St Kilda,VIC,2025-01-01,Website
+C10533,Chloe Lee,Retail,chloe.lee511@gmail.com,Prahran,vic,2026-11-02,Instagram
+C11408,Charlotte Williams,Retail,charlotte.williams893@outlook.com,Footscray,VIC,2026-10-18,Website
+C10191,Mei Rossi,Retail,mei.rossi716@bigpond.com,Brighton,Victoria,2026-02-25,Google
+C11442,Ethan Johnson,Retail,ethan.johnson172@outlook.com,Box Hill,VIC,2024-12-25,Google
+C11619,James Harris,Retail,james.harris469@bigpond.com,Coburg,VIC,2025-05-03,Referral
+C10438,Ava Allen,Retail,ava.allen349@bigpond.com,,vic,2026-05-28,Referral
+C10563,Lachlan Taylor,Retail,lachlan.taylor548@outlook.com,Prahran,VIC,2026-07-09,Google
+C10659,  MEI KING,Retail,mei.king252@gmail.com,Brunswick,VIC,2026-07-10,Referral
+C10404,Noah Murphy,Retail,noah.murphy306@bigpond.com,Prahran,Victoria,2026-09-13,Google
+C11499,Priya Smith,Retail,priya.smith544@yahoo.com.au,Cheltenham,VIC,2026-07-14,Website
+C10029,Hiroshi Singh,Retail,hiroshi.singh945@yahoo.com.au,Canberra,ACT,02/11/2025,Referral
+C11009,Ruby Allen,Retail,ruby.allen627@bigpond.com,,VIC,2025-05-04,Farmers market
+C10397,Sarah Wright,Retail,sarah.wright747@outlook.com,Shepparton,VIC,2026-10-17,Instagram
+C10756,Grace Lee,Retail,grace.lee971@yahoo.com.au,Perth,WA,2026-06-17,Website
+C12029,Matilda King,Retail,MATILDA.KING210@OUTLOOK.COM,Brunswick,VIC,2026-05-18,Instagram
+C10301,Isla Taylor,Retail,isla.taylor971@bigpond.com,Ballarat,VIC,2026-02-23,Website
+C10592,Aisha Clarke,Retail,aisha.clarke431@icloud.com,Collingwood,VIC,2025-11-04,Instagram
+C11155,Amelia Rossi,Retail,amelia.rossi574@gmail.com,Gold Coast,QLD,2026-02-06,Website
+C10776,Lachlan Chen,Retail,lachlan.chen545@yahoo.com.au,Northcote,VIC,2026-01-11,Website
+C11190,Sofia Wright,Retail,sofia.wright3@icloud.com,Ballarat,VIC,2025-06-02,Farmers market
+C10630,Lachlan Chen,Retail,lachlan.chen656@outlook.com,St Kilda,VIC,2026-08-31,Farmers market
+C11223,Ella Wilson,Retail,ella.wilson780@yahoo.com.au,Collingwood,vic,2024-12-25,Website
+C10933,Emily White,Retail,emily.white861@gmail.com,Cheltenham,VIC,2025-09-28,Farmers market
+C11412,Emily Patel,Retail,emily.patel156@bigpond.com,Moorabbin,VIC,2025-03-03,Instagram
+C11092,Tom Hughes,Retail,tom.hughes800@icloud.com,Fitzroy,VIC,2024-12-28,Farmers market
+C10470,Mateo Harris,Retail,mateo.harris860@gmail.com,Elwood,Vic,2026-04-16,Website
+C11503,James Wright,Retail,james.wright623@bigpond.com,Shepparton,VIC,2025-05-30,Referral
+C10866,Yuki Taylor,Retail,yuki.taylor858@icloud.com,Cheltenham,VIC,2025-09-08,Website
+C11072,Mateo Rossi,Retail,mateo.rossi526@gmail.com,Sandringham,VIC,2025-01-04,Website
+C10569,Hiroshi King,Retail,hiroshi.king993@icloud.com,Mentone,VIC,17/07/2026,Farmers market
+C11171,Henry Wright,Retail,henry.wright320@icloud.com,Sydney,NSW,2026-09-27,Google
+C11008,sofia allen ,Retail,sofia.allen542@bigpond.com,Moorabbin,VIC,01/02/2026,Google
+C11251,Harper Wilson,Retail,harper.wilson600@outlook.com,Brisbane,QLD,2025-01-31,Website
+C10670,Zoe Smith,Retail,zoe.smith28@outlook.com,Camberwell,VIC,2026-04-21,Instagram
+C10180,Isla Taylor,Retail,isla.taylor763@gmail.com,Mentone,VIC,2026-10-23,Google
+C10549,Priya Wright,Retail,priya.wright831@gmail.com,Carlton,VIC,09/09/2026,Instagram
+C10073,Chloe Tran,Retail,chloe.tran336@icloud.com,Fitzroy,VIC,2025-10-08,Website
+C10591,Zoe Nguyen,Retail,zoe.nguyen853@icloud.com,Carlton,VIC,2026-09-30,Website
+C11555,Matilda Rossi,Retail,matilda.rossi213@icloud.com,Gold Coast,QLD,2026-10-20,Google
+C10188,Chloe Kelly,Retail,chloe.kelly244@gmail.com,Adelaide,SA,2026-05-28,Google
+W229,Wild Larder,Wholesale,orders@wildlarder.com.au,Brunswick,vic,2024-12-30,Wholesale rep
+C10106,Mateo Hall,Retail,mateo.hall80@yahoo.com.au,Sydney,NSW,2025-01-02,Referral
+C10743,Mei Kim,Retail,mei.kim64@gmail.com,Canberra,ACT,2026-10-12,Instagram
+C10377,Yuki Kim,Retail,yuki.kim595@bigpond.com,St Kilda,VIC,2026-10-13,Instagram
+C10808,Mei Harris,Retail,mei.harris385@icloud.com,Fitzroy,VIC,2026-03-26,Referral
+C12015,Tom Hughes,Retail,TOM.HUGHES800@ICLOUD.COM,Fitzroy,VIC,2024-12-28,Farmers market
+C10794,Yuki Kelly,Retail,yuki.kelly701@outlook.com,Sydney,NSW,2025-12-31,Google
+C11224,Sarah Patel,Retail,sarah.patel258@icloud.com,Bendigo,VIC,2025-09-12,Referral
+C10548,Isla Allen,Retail,isla.allen788@gmail.com,Sandringham,VIC,02/04/2025,Referral
+C10468,Ethan Wilson,Retail,ethan.wilson936@outlook.com,Brunswick,VIC,2026-09-18,Website
+C10826,Matilda Kaur,Retail,matilda.kaur81@outlook.com,Box Hill,VIC,2026-03-04,Google
+C10914,Mia Young,Retail,mia.young189@yahoo.com.au,Coburg,VIC,2026-08-09,Google
+C11570,Liam Johnson,Retail,liam.johnson602@outlook.com,Prahran,vic,2025-01-26,Referral
+C11380,Sarah Harris,Retail,sarah.harris577@outlook.com,Adelaide,SA,28/02/2025,Instagram
+C10983,Henry Walker,Retail,henry.walker206@bigpond.com,Cheltenham,VIC,02/09/2026,Referral
+W239,Copper Larder,Wholesale,orders@copperlarder.com.au,Ballarat,VIC ,2023-04-14,Wholesale rep
+C10362,Wei Ali,Retail,wei.ali248@yahoo.com.au,Shepparton,VIC,2025-10-19,Google
+C10811,Ella Kim,Retail,ella.kim566@yahoo.com.au,Footscray,VIC,2026-03-13,Farmers market
+C11367,Zoe Lee,Retail,zoe.lee438@outlook.com,Collingwood,VIC,2026-05-23,Instagram
+C10766,Grace Martin,Retail,grace.martin736@gmail.com,Bendigo,VIC,07/05/2025,Instagram
+C10041,Jack Harris,Retail,jack.harris648@gmail.com,Hawthorn,vic,2025-01-22,Google
+C11607,Grace White,Retail,grace.white17@yahoo.com.au,Carlton,Victoria,2026-03-22,Farmers market
+C10082,Lucas Anderson,Retail,lucas.anderson795@bigpond.com,Canberra,ACT,2026-06-28,Farmers market
+C10834,Ben Anderson,Retail,ben.anderson521@bigpond.com,Box Hill,VIC,2025-07-13,Google
+C10823,Zoe Taylor,Retail,zoe.taylor950@outlook.com,Footscray,VIC,2026-01-25,Google
+C10939,Harper Ryan,Retail,harper.ryan420@gmail.com,Brunswick,VIC,2025-05-04,Farmers market
+C11325,Cooper Anderson,Retail,cooper.anderson638@icloud.com,Sydney,NSW,21/12/2025,Instagram
+C10603,Ethan Brown,Retail,ethan.brown560@bigpond.com,Sandringham,VIC,26/06/2025,Google
+C10790,Liam Kelly,Retail,liam.kelly510@yahoo.com.au,Carlton,VIC,2025-03-12,Google
+C10269,Olivia Patel,Retail,olivia.patel91@gmail.com,Hobart,TAS,2026-02-17,Website
+C11342,James Wang,Retail,james.wang84@yahoo.com.au,Fitzroy,Victoria,2026-10-08,Referral
+C10329,Grace Lee,Retail,grace.lee522@outlook.com,Collingwood,VIC,2026-04-11,Referral
+W242,Union Canteen,Wholesale,orders@unioncanteen.com.au,Prahran,VIC,20/11/2023,Wholesale rep
+C10561,Aisha Clarke,Retail,aisha.clarke32@bigpond.com,Sandringham,VIC,2025-03-13,Instagram
+C11519,Matilda Chen,Retail,matilda.chen546@icloud.com,Brunswick,VIC,25/04/2026,Referral
+C10352,Matilda Walker,Retail,matilda.walker398@gmail.com,Footscray,VIC,31/05/2025,Website
+C10803,Lucas Thompson,Retail,lucas.thompson523@yahoo.com.au,Richmond,VIC,2025-12-06,Farmers market
+C10102,Sienna Martin,Retail,sienna.martin142@icloud.com,Box Hill,VIC,2026-10-10,Referral
+C11534,Ava Patel,Retail,ava.patel329@outlook.com,Shepparton,VIC,2025-08-24,Farmers market
+C10454,Cooper Singh,Retail,cooper.singh49@yahoo.com.au,Ballarat,VIC,2025-08-25,Website
+C11226,Mia Ryan,Retail,mia.ryan567@gmail.com,Mentone,VIC,2026-03-29,Farmers market
+C10015,Sarah Johnson,Retail,sarah.johnson209@outlook.com,,TAS,27/05/2025,Referral
+C10034,Isla Taylor,Retail,isla.taylor817@icloud.com,,VIC,29/06/2026,Referral
+C11145,Yuki Johnson,Retail,yuki.johnson437@bigpond.com,Brunswick,Victoria,2026-03-28,Referral
+C10531,Olivia Hall,Retail,olivia.hall484@yahoo.com.au,Shepparton,VIC,2026-07-18,Referral
+C11470,Arjun Costa,Retail,arjun.costa243@bigpond.com,Canberra,ACT,2025-03-22,Referral
+C10493,Zoe Lee,Retail,zoe.lee92@yahoo.com.au,Sandringham,VIC,2025-12-12,Farmers market
+C11002,Yuki Walker,Retail,yuki.walker161@bigpond.com,Sydney,NSW,2025-02-07,Website
+C11231,Zoe Scott,Retail,zoe.scott640@bigpond.com,Brisbane,QLD,2026-10-05,Google
+C10524,Lachlan Williams,Retail,lachlan.williams185@icloud.com,Mentone,VIC,2026-06-04,Website
+C11075,Isla King,Retail,isla.king480@gmail.com,Canberra,ACT,2026-09-11,Referral
+C11540,oliver smith ,Retail,oliver.smith529@gmail.com,Hawthorn,Vic,2025-02-11,Website
+C12022,Hiroshi King ,Retail,hiroshi.king993@icloud.com,Mentone,VIC,17/07/2026,Farmers market
+C11012,Isla King,Retail,isla.king451@bigpond.com,Perth,WA,2026-02-02,Farmers market
+W210,Bean Canteen,Wholesale,orders@beancanteen.com.au,Footscray,VIC ,2023-01-30,Wholesale rep
+C10892,Ruby Johnson,Retail,ruby.johnson388@icloud.com,Richmond,VIC,2026-11-07,Google
+C10208,Aisha Taylor,Retail,aisha.taylor345@bigpond.com,Hawthorn,VIC,2026-05-20,Instagram
+C10259,Emily Young,Retail,emily.young647@icloud.com,Brunswick,vic,2024-12-22,Website
+C11242,Arjun Baker,Retail,arjun.baker959@outlook.com,Collingwood,VIC,2025-03-05,Referral
+W205,Copper Kitchen,Wholesale,orders@copperkitchen.com.au,Hawthorn,VIC,2023-11-22,Wholesale rep
+C10144,Oliver Kim,Retail,oliver.kim535@gmail.com,Moorabbin,VIC,2025-08-14,Farmers market
+C10763,Mia Wang,Retail,mia.wang90@icloud.com,Brighton,VIC,01/08/2026,Instagram
+C10319,Henry Hall,Retail,henry.hall132@yahoo.com.au,Hawthorn,VIC,2025-06-19,Instagram
+C10514,Tom Hughes,Retail,tom.hughes407@icloud.com,Sandringham,VIC,2026-10-10,Website
+C10303,Isla Singh,Retail,isla.singh446@bigpond.com,Sydney,NSW,2025-12-14,Farmers market
+W231,Grounded Eatery,Wholesale,orders@groundedeatery.com.au,Brunswick,VIC,2023-03-22,Wholesale rep
+C11634,James Young,Retail,james.young338@gmail.com,Mentone,VIC ,2026-03-05,Farmers market
+C10056,Mei Allen,Retail,mei.allen517@yahoo.com.au,Hawthorn,VIC,2025-12-16,Google
+C11586,Ella Sato,Retail,ella.sato288@gmail.com,St Kilda,VIC,2026-08-19,Google
+C11350,Amelia White,Retail,amelia.white752@gmail.com,Northcote,VIC,2025-04-24,Google
+C11309,Liam Kelly,Retail,liam.kelly170@icloud.com,Gold Coast,QLD,2025-06-11,Instagram
+C10676,Liam Johnson,Retail,liam.johnson335@gmail.com,St Kilda,VIC,2026-07-15,Website
+C11073,Aisha Clarke,Retail,aisha.clarke470@outlook.com,Sandringham,VIC,2025-08-28,Google
+C10376,Sarah Anderson,Retail,sarah.anderson362@icloud.com,Adelaide,SA,2026-02-09,Google
+C11111,Lucas Lee,Retail,lucas.lee841@yahoo.com.au,Fitzroy,VIC,2025-08-09,Google
+C10516,Grace White,Retail,grace.white954@yahoo.com.au,Fitzroy,VIC,2025-07-20,Website
+C10264,Mateo Jones,Retail,mateo.jones864@bigpond.com,Northcote,VIC,2025-05-12,Instagram
+C11124,  LIAM WRIGHT,Retail,liam.wright265@icloud.com,Collingwood,VIC,2025-02-14,Farmers market
+C10825,Charlotte Young,Retail,charlotte.young887@outlook.com,Cheltenham,VIC,2025-02-24,Instagram
+C11565,Lucas Smith,Retail,lucas.smith226@bigpond.com,Brisbane,QLD,2025-07-11,Instagram
+C11011,William Singh,Retail,william.singh990@yahoo.com.au,Footscray,VIC,2026-11-01,Google
+C10643,Sienna Kim,Retail,sienna.kim215@icloud.com,Box Hill,VIC,2025-01-02,Farmers market
+C10926,Ruby Smith,Retail,ruby.smith939@outlook.com,Footscray,VIC,2026-01-31,Referral
+C10163,Aisha Allen,Retail,aisha.allen851@icloud.com,Newcastle,N.S.W.,2025-03-25,Farmers market
+C10024,Ben Scott,Retail,ben.scott691@yahoo.com.au,Sydney,NSW,2025-11-28,Google
+C10657,Ava Patel,Retail,ava.patel201@outlook.com,St Kilda,VIC,2026-04-25,Website
+C10628,Ruby Taylor,Retail,ruby.taylor135@outlook.com,,NSW,08/05/2026,Referral
+C10872,Grace Hughes,Retail,grace.hughes704@bigpond.com,Canberra,ACT,20/06/2025,Instagram
+C10375,Mateo Harris,Retail,mateo.harris862@outlook.com,Elwood,VIC,2025-06-03,Farmers market
+C11074,Yuki Chen,Retail,yuki.chen833@gmail.com,Bendigo,Vic,2025-04-20,Website
+C10275,Arjun Smith,Retail,arjun.smith800@bigpond.com,Ballarat,VIC ,2026-05-15,Google
+C11024,Ruby Ryan,Retail,ruby.ryan124@bigpond.com,Perth,WA,27/12/2025,Google
+C11191,Ava Murphy,Retail,ava.murphy89@yahoo.com.au,Gold Coast,QLD,2026-02-16,Website
+C10201,Ben Clarke,Retail,ben.clarke320@gmail.com,Mentone,VIC,2025-11-09,Referral
+C10686,Wei Brown,Retail,wei.brown93@bigpond.com,Sandringham,VIC,2025-12-11,Referral
+C10021,sienna white ,Retail,sienna.white303@yahoo.com.au,Hawthorn,VIC,26/08/2025,Google
+C11413,  OLIVIA TRAN,Retail,olivia.tran261@bigpond.com,Glen Waverley,VIC,2025-05-12,Website
+W253,Field Social,Wholesale,orders@fieldsocial.com.au,Camberwell,VIC,2024-06-11,Wholesale rep
+C11245,Ben Hughes,Retail,ben.hughes661@yahoo.com.au,Footscray,VIC,2026-11-06,Instagram
+C11358,  LACHLAN JOHNSON,Retail,lachlan.johnson932@bigpond.com,Adelaide,SA,2025-03-11,Website
+C10088,Sarah Wilson,Retail,sarah.wilson452@gmail.com,Sandringham,VIC,28/03/2026,Referral
+C11042,Arjun Brown,Retail,arjun.brown621@bigpond.com,Shepparton,VIC,2025-04-03,Google
+C11246,Yuki Harris,Retail,yuki.harris138@outlook.com,Box Hill,VIC,2025-08-13,Website
+C10358,Emily Tran,Retail,emily.tran913@yahoo.com.au,Adelaide,SA,17/09/2026,Referral
+C10746,Emily Clarke,Retail,emily.clarke546@yahoo.com.au,Gold Coast,QLD,2026-03-07,Farmers market
+C10307,Arjun Ali,Retail,arjun.ali248@outlook.com,Brisbane,QLD,2025-03-26,Referral
+C10484,Isla Rossi,Retail,isla.rossi778@bigpond.com,Brisbane,QLD,2025-06-29,Referral
+W254,Little Kitchen,Wholesale,orders@littlekitchen.com.au,Brunswick,VIC,2025-01-21,Wholesale rep
+C11108,Sienna Wright,Retail,sienna.wright88@outlook.com,Box Hill,VIC,2026-10-06,Website
+C11119,Isla Clarke,Retail,isla.clarke174@yahoo.com.au,Brighton,VIC,2026-09-22,Farmers market
+C10700,Priya Wright,Retail,priya.wright659@bigpond.com,Gold Coast,QLD,2026-05-26,Referral
+C11232,Oliver Kim,Retail,oliver.kim906@gmail.com,Fitzroy,VIC,2025-06-08,Instagram
+C10848,Hiroshi Lewis,Retail,hiroshi.lewis137@bigpond.com,Moorabbin,VIC,2025-09-03,Referral
+C11205,Olivia Nguyen,Retail,olivia.nguyen215@gmail.com,Brighton,VIC,2026-10-04,Instagram
+C10112,Ava Scott,Retail,ava.scott598@outlook.com,Elwood,VIC,2025-10-17,Website
+C10199,Mateo Smith,Retail,mateo.smith781@icloud.com,Adelaide,SA,2024-12-29,Website
+C11492,Charlotte Smith,Retail,charlotte.smith983@icloud.com,St Kilda,VIC,14/12/2025,Instagram
+C10560,Olivia Martin,Retail,olivia.martin532@bigpond.com,Northcote,VIC,2025-01-11,Instagram
+C11376,Ruby Young,Retail,ruby.young35@yahoo.com.au,Brisbane,QLD,2025-12-24,Farmers market
+C10986,Mei Hughes,Retail,mei.hughes289@bigpond.com,Gold Coast,QLD,2026-03-13,Website
+C10050,Sarah Lee,Retail,sarah.lee17@gmail.com,,VIC,2025-01-26,Referral
+C11421,Leo Kim,Retail,leo.kim152@outlook.com,Carlton,VIC,2024-12-16,Google
+C11436,Yuki Brown,Retail,yuki.brown723@gmail.com,Brunswick,VIC,13/11/2025,Farmers market
+C10760,Amelia Baker,Retail,amelia.baker108@outlook.com,Hawthorn,VIC,28/04/2025,Website
+C11034,Omar Ali,Retail,omar.ali463@bigpond.com,Gold Coast,QLD,2026-01-26,Google
+C10391,Leo White,Retail,leo.white904@bigpond.com,Ballarat,VIC,2025-12-31,Instagram
+C11018,Liam Walker,Retail,liam.walker931@icloud.com,Moorabbin,VIC,19/06/2026,Instagram
+C11198,Ethan King,Retail,ethan.king44@bigpond.com,Elwood,VIC,2025-04-19,Farmers market
+C11172,Emily Lee,Retail,emily.lee710@icloud.com,Prahran,VIC,2025-01-08,Website
+W233,Field House,Wholesale,orders@fieldhouse.com.au,Mentone,VIC,2023-06-10,Wholesale rep
+C10646,Isla Kaur,Retail,isla.kaur547@yahoo.com.au,Prahran,VIC,2025-05-28,Google
+C10974,Oliver Allen,Retail,oliver.allen518@icloud.com,Fitzroy,VIC,18/09/2025,Google
+C10114,Jack Anderson,Retail,jack.anderson633@gmail.com,Coburg,Vic,2025-09-08,Website
+C11102,Arjun Thompson,Retail,arjun.thompson542@icloud.com,Hobart,TAS,2026-07-20,Google
+C11143,Jack Hughes,Retail,jack.hughes979@outlook.com,Ballarat,Victoria,2026-04-10,Google
+C10338,Harper Scott,Retail,harper.scott75@yahoo.com.au,Fitzroy,VIC,2026-10-15,Website
+C11331,William Wright,Retail,william.wright413@bigpond.com,Camberwell,VIC,2025-01-03,Website
+C11338,William Rossi,Retail,william.rossi813@gmail.com,Sydney,NSW,2025-05-11,Instagram
+C10973,Jack Patel,Retail,jack.patel832@outlook.com,Richmond,VIC,2026-08-12,Instagram
+C11434,Ethan Wang,Retail,ethan.wang328@outlook.com,Northcote,VIC,2026-01-19,Google
+C12014,Wei Anderson,Retail,wei.anderson466@bigpond.com,Collingwood,Victoria,2025-02-03,Website
+C11085,Cooper Wright,Retail,cooper.wright456@outlook.com,Fitzroy,VIC,2025-06-05,Website
+C10085,Oliver Ali,Retail,oliver.ali494@bigpond.com,Perth,WA,2024-12-16,Website
+C10283,Ruby Singh,Retail,ruby.singh70@bigpond.com,Richmond,VIC,2026-10-07,Instagram
+C11319,Priya Baker,Retail,priya.baker812@bigpond.com,Hawthorn,VIC,19/03/2026,Referral
+C10965,Isla Hughes,Retail,isla.hughes163@outlook.com,Fitzroy,VIC,2025-04-29,Google
+C10132,Sarah King,Retail,sarah.king636@yahoo.com.au,Richmond,VIC,2026-01-18,Farmers market
+C10990,James Ryan,Retail,james.ryan793@yahoo.com.au,,TAS,2026-02-01,Farmers market
+C10904,Sarah Martin,Retail,sarah.martin414@gmail.com,Glen Waverley,VIC ,2025-11-05,Website
+C10769,Ethan Clarke,Retail,ethan.clarke74@outlook.com,Geelong,VIC,2025-09-06,Instagram
+C11575,Grace Clarke,Retail,grace.clarke498@icloud.com,Cheltenham,VIC,2025-09-12,Referral
+W241,Field Coffee Co,Wholesale,orders@fieldcoffeeco.com.au,Geelong,Victoria,2023-03-17,Wholesale rep
+C10342,Jack Tran,Retail,jack.tran987@yahoo.com.au,Carlton,VIC,2025-08-12,Website
+C10889,Ben Anderson,Retail,ben.anderson829@icloud.com,Brunswick,VIC,2025-10-02,Website
+C11130,Cooper Hughes,Retail,cooper.hughes492@icloud.com,Sydney,NSW,2026-06-18,Referral
+C11287,Mei Walker,Retail,mei.walker752@bigpond.com,Perth,WA,2026-02-16,Website
+C10960,Ruby Smith,Retail,ruby.smith182@gmail.com,Collingwood,VIC,2025-06-06,Instagram
+W221,Common Cafe,Wholesale,orders@commoncafe.com.au,Moorabbin,VIC,2024-01-20,Wholesale rep
+C10621,Harper Smith,Retail,harper.smith770@bigpond.com,Footscray,VIC,2026-05-19,Referral
+C11091,Amelia Young,Retail,amelia.young688@bigpond.com,Mentone,VIC,2024-12-28,Website
+C11036,Olivia Wang,Retail,olivia.wang928@icloud.com,Box Hill,VIC,2025-05-02,Website
+C11244,Arjun Young,Retail,arjun.young670@bigpond.com,Footscray,VIC,2025-01-03,Farmers market
+C11299,Cooper White,Retail,cooper.white154@yahoo.com.au,Carlton,VIC,2025-11-27,Instagram
+C11415,Charlotte Baker,Retail,charlotte.baker415@outlook.com,Northcote,VIC,13/02/2026,Website
+C11419,Arjun Singh,Retail,arjun.singh77@yahoo.com.au,Camberwell,VIC,2025-03-10,Google
+C10079,Matilda Baker,Retail,matilda.baker240@outlook.com,Mentone,VIC,2025-01-04,Website
+C11460,Mia Walker,Retail,mia.walker8@yahoo.com.au,Perth,WA,2026-02-22,Farmers market
+C10005,James Scott,Retail,james.scott90@outlook.com,Mentone,VIC,2025-02-27,Google
+C10063,Amelia Johnson,Retail,amelia.johnson127@icloud.com,Gold Coast,QLD,2025-10-30,Instagram
+C11616,Amelia Walker,Retail,amelia.walker192@bigpond.com,Mentone,VIC,2025-08-24,Farmers market
+C11243,matilda johnson ,Retail,matilda.johnson85@bigpond.com,Brunswick,VIC,2025-07-03,Google
+C10868,leo brown ,Retail,leo.brown768@yahoo.com.au,Camberwell,VIC,2026-09-25,Google
+C10411,Noah Kaur,Retail,noah.kaur888@bigpond.com,Sydney,NSW,2026-05-26,Google
+C10220,Lucas Jones,Retail,lucas.jones317@outlook.com,Newcastle,NSW,2025-12-01,Instagram
+C11089,Jack Singh,Retail,jack.singh369@gmail.com,Gold Coast,QLD,2026-11-06,Website
+C10153,Zoe Baker,Retail,zoe.baker744@bigpond.com,Prahran,VIC,28/12/2025,Website
+C10838,Aisha Chen,Retail,aisha.chen95@icloud.com,Richmond,vic,2025-09-15,Instagram
+C10308,Harper Hall,Retail,harper.hall612@icloud.com,Hawthorn,VIC,2025-07-07,Referral
+C11562,Yuki Williams,Retail,yuki.williams894@outlook.com,Canberra,ACT,2025-06-12,Google
+C11400,Harper Scott,Retail,harper.scott172@outlook.com,Prahran,VIC,13/05/2026,Google
+C11528,Lucas Hughes,Retail,lucas.hughes174@yahoo.com.au,St Kilda,vic,2026-04-11,Farmers market
+C10534,Isla Smith,Retail,isla.smith508@outlook.com,Box Hill,VIC,26/02/2026,Website
+C10204,Wei Singh,Retail,wei.singh12@outlook.com,Collingwood,VIC,2026-01-18,Farmers market
+C10871,Aisha Singh,Retail,aisha.singh643@icloud.com,Footscray,vic,07/01/2025,Referral
+C10302,Omar Thompson,Retail,omar.thompson622@outlook.com,Moorabbin,VIC,2026-05-01,Farmers market
+C10517,Liam White,Retail,liam.white636@icloud.com,Fitzroy,VIC,2025-06-04,Referral
+C10296,Cooper Kaur,Retail,cooper.kaur244@icloud.com,Sandringham,VIC,2026-06-24,Farmers market
+C11461,Wei Chen,Retail,wei.chen160@gmail.com,St Kilda,VIC,2025-04-17,Google
+C10383,Matilda Clarke,Retail,matilda.clarke834@yahoo.com.au,Brighton,VIC,21/07/2025,Website
+C11501,Charlotte Jones,Retail,charlotte.jones751@outlook.com,Sydney,N.S.W.,2025-05-12,Google
+C10130,Ava King,Retail,ava.king82@bigpond.com,Coburg,VIC,2026-06-11,Farmers market
+C10798,Harper Costa,Retail,harper.costa251@outlook.com,Adelaide,SA,11/04/2026,Google
+C11217,Mia Jones,Retail,mia.jones792@icloud.com,Glen Waverley,VIC,17/01/2026,Farmers market
+C10101,Isla Williams,Retail,isla.williams56@gmail.com,Gold Coast,QLD,2026-01-15,Instagram
+C11487,Isla Kim,Retail,isla.kim513@bigpond.com,Mentone,VIC,2025-06-09,Referral
+C11477,Matilda Costa,Retail,matilda.costa264@icloud.com,Elwood,VIC,2025-03-25,Google
+C11440,Aisha Wilson,Retail,aisha.wilson213@outlook.com,Elwood,VIC,2026-10-18,Google
+C11639,Henry Baker,Retail,henry.baker436@outlook.com,Richmond,VIC,2025-01-08,Referral
+C10072,Matilda Sato,Retail,matilda.sato606@outlook.com,,vic,2025-05-06,Website
+C11578,Matilda Martin,Retail,matilda.martin837@gmail.com,Box Hill,VIC,27/02/2025,Website
+C10693,Liam Harris,Retail,liam.harris114@gmail.com,Coburg,VIC,2025-06-15,Google
+C10401,Noah Wang,Retail,noah.wang868@bigpond.com,Canberra,ACT,2025-06-23,Instagram
+C11508,Ben Brown,Retail,ben.brown304@gmail.com,Gold Coast,QLD,30/03/2025,Google
+C10697,Ben Allen,Retail,ben.allen513@bigpond.com,Perth,WA,2026-06-30,Referral
+W246,Union Social,Wholesale,orders@unionsocial.com.au,Geelong,VIC,2023-04-04,Wholesale rep
+C10262,Aisha Nguyen,Retail,aisha.nguyen114@bigpond.com,Box Hill,VIC,2026-05-31,Website
+C10503,Grace Lewis,Retail,grace.lewis811@yahoo.com.au,Shepparton,VIC,2025-09-09,Website
+C10814,Henry Johnson,Retail,henry.johnson713@yahoo.com.au,Adelaide,SA,2026-06-16,Website
+C11211,Noah Murphy,Retail,noah.murphy457@icloud.com,Shepparton,VIC,2026-08-30,Instagram
+C10715,matilda wright ,Retail,matilda.wright120@outlook.com,Mentone,VIC,2025-02-07,Google
+C11159,William Tran,Retail,william.tran823@outlook.com,Box Hill,VIC,2026-04-21,Referral
+W228,Paper Canteen,Wholesale,orders@papercanteen.com.au,Brunswick,VIC,03/02/2024,Wholesale rep
+C10583,William Wilson,Retail,william.wilson903@outlook.com,St Kilda,VIC ,2025-01-29,Instagram
+C10698,Oliver Lewis,Retail,oliver.lewis102@icloud.com,Gold Coast,Qld,2025-01-04,Referral
+C11484,Aisha Clarke,Retail,aisha.clarke903@yahoo.com.au,Box Hill,VIC,2025-03-11,Referral
+C10135,Ben White,Retail,ben.white718@yahoo.com.au,Sydney,NSW,2025-02-23,Referral
+C11082,Zoe Lewis,Retail,zoe.lewis984@icloud.com,Prahran,VIC,2025-12-30,Google
+C10734,Chloe Kaur,Retail,chloe.kaur410@gmail.com,St Kilda,VIC,2026-04-23,Website
+C10952,Mateo Jones,Retail,mateo.jones310@outlook.com,Brisbane,QLD,2025-07-24,Instagram
+C11599,Noah Allen,Retail,noah.allen414@yahoo.com.au,Box Hill,VIC,2026-03-23,Website
+C10917,grace lee ,Retail,grace.lee948@icloud.com,Perth,WA,2025-05-04,Referral
+C11227,Sofia Kim,Retail,sofia.kim339@gmail.com,Mentone,VIC,2026-06-23,Instagram
+C11279,Arjun Patel,Retail,arjun.patel52@yahoo.com.au,Carlton,VIC,2026-06-15,Instagram
+C10905,Sienna Wang,Retail,sienna.wang706@yahoo.com.au,Elwood,VIC,2026-07-28,Google
+C10211,Lachlan Harris,Retail,lachlan.harris189@bigpond.com,Fitzroy,VIC,05/05/2026,Referral
+C10388,William Ali,Retail,william.ali359@yahoo.com.au,Fitzroy,VIC,2026-01-01,Website
+C10818,Chloe Nguyen,Retail,chloe.nguyen875@gmail.com,Richmond,VIC ,2025-06-21,Google
+C10775,Priya Murphy,Retail,priya.murphy100@gmail.com,Newcastle,NSW,30/04/2025,Google
+C10817,Amelia Baker,Retail,amelia.baker869@bigpond.com,Geelong,Vic,2025-10-04,Google
+C10422,Leo Kelly,Retail,leo.kelly278@bigpond.com,Cheltenham,VIC,2026-07-20,Instagram
+C11582,Sarah Hall,Retail,sarah.hall433@icloud.com,Footscray,VIC,2026-07-13,Instagram
+C10959,Emily Nguyen,Retail,emily.nguyen11@bigpond.com,Newcastle,NSW,2025-11-22,Google
+C10668,Sofia Thompson,Retail,sofia.thompson708@yahoo.com.au,Brunswick,VIC,2025-09-26,Instagram
+C10920,Cooper Taylor,Retail,cooper.taylor799@bigpond.com,Fitzroy,VIC,2025-10-17,Referral
+C11212,Sarah Kim,Retail,sarah.kim481@icloud.com,Camberwell,VIC,2026-10-30,Website
+C10662,Sofia Brown,Retail,sofia.brown607@yahoo.com.au,Geelong,VIC,2025-09-30,Farmers market
+C10109,Jack Wright,Retail,jack.wright348@bigpond.com,Bendigo,VIC,2025-07-19,Website
+C11336,Ella Wilson,Retail,ella.wilson753@outlook.com,Mentone,VIC,2026-10-12,Referral
+C11148,Henry Patel,Retail,henry.patel815@gmail.com,Elwood,VIC,2025-12-21,Instagram
+C11623,Mia Lewis,Retail,mia.lewis447@icloud.com,Coburg,Victoria,2026-01-02,Farmers market
+C10038,Charlotte Thompson,Retail,charlotte.thompson687@bigpond.com,Cheltenham,VIC,2025-07-12,Farmers market
+C10879,Emily Wilson,Retail,emily.wilson128@outlook.com,Northcote,VIC,2025-06-22,Google
+C11506,Harper Rossi,Retail,harper.rossi815@outlook.com,Hawthorn,VIC,2025-07-29,Referral
+C10012,Sienna Ali,Retail,sienna.ali968@gmail.com,Box Hill,VIC,2025-02-06,Farmers market
+W259,Morning Roasters Bar,Wholesale,orders@morningroastersbar.com.au,Moorabbin,VIC,2024-06-10,Wholesale rep
+C11520,Sofia Chen,Retail,sofia.chen911@bigpond.com,Fitzroy,VIC,2026-05-19,Referral
+C10331,  AVA SCOTT,Retail,ava.scott854@bigpond.com,Collingwood,VIC,2026-02-12,Website
+C11180,Wei Costa,Retail,wei.costa182@gmail.com,Brighton,VIC,2026-05-17,Instagram
+C10915,Grace Kaur,Retail,grace.kaur435@gmail.com,Collingwood,VIC,2025-09-07,Farmers market
+C10704,Mei Wang,Retail,mei.wang814@bigpond.com,Perth,WA,2025-03-07,Referral
+C10306,Noah Tran,Retail,noah.tran647@bigpond.com,St Kilda,VIC,17/07/2026,Google
+C11098,Olivia Sato,Retail,olivia.sato84@yahoo.com.au,Hawthorn,VIC,2025-09-01,Instagram
+C12013,Mei Patel ,Retail,MEI.PATEL388@BIGPOND.COM,Adelaide,SA,21/12/2024,Website
+C11403,Emily Nguyen,Retail,emily.nguyen375@outlook.com,Coburg,VIC,2025-05-01,Website
+C11112,  SARAH LEWIS,Retail,sarah.lewis391@gmail.com,Perth,WA,2025-02-21,Farmers market
+C10810,Noah Scott,Retail,noah.scott194@outlook.com,Collingwood,Vic,2025-09-21,Website
+C10654,Harper Chen,Retail,harper.chen388@yahoo.com.au,Carlton,VIC,2026-07-30,Website
+C12005,Charlotte Rossi,Retail,CHARLOTTE.ROSSI418@OUTLOOK.COM,Carlton,VIC,2026-05-12,Instagram
+C11039,Oliver Walker,Retail,oliver.walker849@icloud.com,Collingwood,VIC,2026-11-05,Farmers market
+C10653,Ruby Murphy,Retail,ruby.murphy685@gmail.com,Moorabbin,VIC,2025-11-09,Google
+C10437,Harper Green,Retail,harper.green548@icloud.com,Cheltenham,VIC,2025-07-17,Instagram
+C11507,Wei King,Retail,wei.king245@bigpond.com,Cheltenham,VIC,2025-11-20,Farmers market
+C11312,Priya Hall,Retail,priya.hall627@bigpond.com,Moorabbin,VIC,2025-09-09,Instagram
+C10885,  OLIVER BROWN,Retail,oliver.brown774@bigpond.com,Carlton,VIC,2025-12-07,Google
+C11142,Charlotte Chen,Retail,charlotte.chen691@bigpond.com,Brighton,VIC,2025-10-16,Instagram
+C10417,Omar Scott,Retail,omar.scott335@gmail.com,Ballarat,VIC,2025-06-11,Referral
+C10962,Emily Tran,Retail,emily.tran159@yahoo.com.au,Newcastle,NSW,2026-05-09,Farmers market
+C11033,Tom Costa,Retail,tom.costa881@bigpond.com,Brisbane,QLD,2025-03-10,Website
+C10779,Tom Smith,Retail,tom.smith525@gmail.com,Brunswick,VIC,2025-01-16,Referral
+C11302,Mei Murphy,Retail,mei.murphy345@yahoo.com.au,Cheltenham,VIC,2025-01-31,Instagram
+C10408,Oliver Kaur,Retail,oliver.kaur711@yahoo.com.au,Hobart,TAS,2025-08-24,Referral
+C10588,  LIAM WILSON,Retail,liam.wilson530@yahoo.com.au,Box Hill,VIC,2025-01-21,Website
+C11289,Omar Brown,Retail,omar.brown381@outlook.com,Glen Waverley,VIC,2026-06-09,Farmers market
+C10797,Cooper Costa,Retail,cooper.costa298@yahoo.com.au,Bendigo,VIC,2026-01-22,Farmers market
+C12008,Mia Jones,Retail,mia.jones809@bigpond.com,Hawthorn,VIC,2024-12-15,Google
+C11017,Priya Hall,Retail,priya.hall924@outlook.com,Gold Coast,QLD,2025-10-03,Referral
+C10150,Isla Scott,Retail,isla.scott277@bigpond.com,Sydney,NSW,2025-02-02,Instagram
+C11233,Jack Taylor,Retail,jack.taylor507@icloud.com,Gold Coast,QLD,2025-01-07,Farmers market
+C11449,Sarah Ryan,Retail,sarah.ryan370@gmail.com,Brighton,VIC,2026-05-24,Referral
+C10300,Harper Taylor,Retail,harper.taylor495@yahoo.com.au,,VIC,2025-07-19,Instagram
+C11399,Aisha Hall,Retail,aisha.hall173@bigpond.com,Richmond,VIC,2026-04-01,Instagram
+C10888,Chloe Nguyen,Retail,chloe.nguyen324@outlook.com,Coburg,VIC,2025-06-28,Google
+C11482,Tom Costa,Retail,tom.costa120@yahoo.com.au,Richmond,VIC,2025-02-08,Referral
+C10241,William King,Retail,william.king601@bigpond.com,Ballarat,VIC,2026-09-04,Instagram
+C10200,Ethan Clarke,Retail,ethan.clarke731@gmail.com,Richmond,vic,2025-10-09,Instagram
+C10046,Tom Wang,Retail,tom.wang796@gmail.com,,SA,2024-12-21,Google
+C11291,Amelia Young,Retail,amelia.young666@icloud.com,Sandringham,VIC,2025-01-29,Google
+C11165,Omar Lewis,Retail,omar.lewis510@outlook.com,Footscray,VIC,2026-09-11,Website
+C10138,Ava Green,Retail,ava.green979@outlook.com,Brisbane,Qld,26/09/2026,Website
+C11361,Matilda Taylor,Retail,matilda.taylor169@gmail.com,Camberwell,VIC,2025-04-17,Website
+C11060,Sarah Walker,Retail,sarah.walker179@yahoo.com.au,Brisbane,QLD,08/11/2026,Farmers market
+C11496,William Sato,Retail,william.sato454@bigpond.com,Northcote,VIC,2026-08-22,Google
+C11216,Sienna Ali,Retail,sienna.ali813@bigpond.com,Sandringham,VIC,2025-04-04,Farmers market
+W235,Harbour Social,Wholesale,orders@harboursocial.com.au,Brighton,VIC,2024-04-12,Wholesale rep
+C11204,Aisha Sato,Retail,aisha.sato634@yahoo.com.au,Canberra,ACT,2026-10-22,Instagram
+C10382,Lucas Johnson,Retail,lucas.johnson493@bigpond.com,Collingwood,VIC,07/09/2026,Farmers market
+C10206,Ava Rossi,Retail,ava.rossi894@outlook.com,Footscray,VIC,2026-01-07,Website
+C11489,Wei Kim,Retail,wei.kim455@bigpond.com,Coburg,VIC,2025-03-10,Farmers market
+C11454,Ella King,Retail,ella.king487@outlook.com,Moorabbin,VIC,2025-11-26,Farmers market
+C10639,Chloe Chen,Retail,chloe.chen285@gmail.com,Cheltenham,VIC,2025-09-04,Website
+C10449,Omar Sato,Retail,omar.sato471@outlook.com,Fitzroy,VIC,2025-06-03,Farmers market
+C10511,Ben Rossi,Retail,ben.rossi246@gmail.com,Glen Waverley,VIC,2026-06-18,Instagram
+C10424,Emily Green,Retail,emily.green37@icloud.com,Sandringham,VIC,2025-05-09,Google
+C10007,Hiroshi Anderson,Retail,hiroshi.anderson29@yahoo.com.au,Gold Coast,QLD,19/04/2026,Referral
+C10159,Ethan Taylor,Retail,ethan.taylor474@bigpond.com,Geelong,VIC,2025-08-26,Google
+C10033,Ruby Kim,Retail,ruby.kim568@bigpond.com,Sydney,N.S.W.,2025-03-18,Farmers market
+C11581,Cooper Wilson,Retail,cooper.wilson845@outlook.com,Mentone,VIC ,2025-10-21,Google
+C10157,Priya Brown,Retail,priya.brown939@bigpond.com,Mentone,VIC,2026-10-07,Google
+C10522,Arjun Martin,Retail,arjun.martin733@gmail.com,Glen Waverley,VIC,24/05/2025,Instagram
+C10491,Lucas Ali,Retail,lucas.ali718@bigpond.com,Prahran,VIC,2025-01-02,Referral
+C11005,Priya Chen,Retail,priya.chen688@gmail.com,Hawthorn,VIC,2025-10-28,Google
+C10594,Sienna Anderson,Retail,sienna.anderson28@icloud.com,Brunswick,VIC,2025-08-17,Instagram
+C12003,Priya Lewis,Retail,PRIYA.LEWIS140@YAHOO.COM.AU,,SA,2025-07-16,Website
+C10623,Lachlan Lee,Retail,lachlan.lee789@outlook.com,Collingwood,Vic,2025-03-09,Instagram
+C10995,Lucas Chen,Retail,lucas.chen677@icloud.com,Brighton,VIC,2026-07-21,Website
+C11498,Ava Jones,Retail,ava.jones743@outlook.com,Sydney,NSW,2025-03-15,Referral
+C10407,Sarah Ali,Retail,sarah.ali550@gmail.com,Canberra,ACT,2025-09-16,Google
+C10940,Ruby Wang,Retail,ruby.wang193@yahoo.com.au,Fitzroy,VIC,2026-07-24,Website
+C10546,Sofia Rossi,Retail,sofia.rossi742@yahoo.com.au,Moorabbin,VIC,2026-05-28,Referral
+C11572,Mia Clarke,Retail,mia.clarke137@outlook.com,Gold Coast,QLD,2025-10-07,Website
+C11371,Ruby Ryan,Retail,ruby.ryan530@yahoo.com.au,Hawthorn,VIC,2026-03-04,Farmers market
+C11229,Chloe Baker,Retail,chloe.baker848@icloud.com,Bendigo,VIC,2025-04-28,Website
+C12025,Liam Lee ,Retail,LIAM.LEE218@GMAIL.COM,Brunswick,VIC,2026-04-29,Instagram
+C10682,Mateo Hughes,Retail,mateo.hughes174@gmail.com,Prahran,VIC,2025-01-05,Google
+C10896,Noah Sato,Retail,noah.sato949@icloud.com,Geelong,VIC,14/10/2025,Referral
+C10154,Henry Costa,Retail,henry.costa279@outlook.com,Geelong,VIC,2025-03-12,Google
+C10123,Jack Rossi,Retail,jack.rossi9@gmail.com,Footscray,Victoria,2025-12-31,Farmers market
+C10121,Mateo Brown,Retail,mateo.brown551@gmail.com,Hawthorn,VIC,2025-11-18,Google
+C11422,Lachlan Chen,Retail,lachlan.chen748@bigpond.com,Mentone,VIC,2026-05-29,Referral
+C10847,Sofia King,Retail,sofia.king900@bigpond.com,Box Hill,VIC,25/12/2025,Farmers market
+C10601,William Lewis,Retail,william.lewis515@yahoo.com.au,Northcote,VIC,09/08/2026,Google
+C10464,Grace Patel,Retail,grace.patel797@outlook.com,Geelong,Vic,2025-06-17,Instagram
+C11183,Grace Brown,Retail,grace.brown216@outlook.com,,VIC,2026-08-01,Instagram
+C11479,Amelia Ali,Retail,amelia.ali937@yahoo.com.au,Cheltenham,VIC,2026-02-24,Instagram
+C11549,Sofia Nguyen,Retail,sofia.nguyen26@yahoo.com.au,Elwood,VIC,2025-11-01,Instagram
+C10587,Wei Ali,Retail,wei.ali857@gmail.com,Gold Coast,Qld,2025-05-25,Google
+C10947,Ruby Allen,Retail,ruby.allen299@bigpond.com,Gold Coast,QLD,30/06/2026,Website
+C11373,Ella Thompson,Retail,ella.thompson427@gmail.com,Sydney,NSW,2025-08-26,Referral
+C11326,Liam Kim,Retail,liam.kim142@icloud.com,Hawthorn,VIC,2025-01-25,Referral
+C11355,Noah Clarke,Retail,noah.clarke77@bigpond.com,Perth,WA,2025-04-21,Instagram
+C10523,Sofia Brown,Retail,sofia.brown98@icloud.com,Cheltenham,Victoria,2026-03-08,Farmers market
+C10198,Charlotte Kaur,Retail,charlotte.kaur69@yahoo.com.au,Coburg,VIC,2025-11-30,Website
+C10151,Charlotte Ali,Retail,charlotte.ali584@yahoo.com.au,Footscray,vic,2026-08-27,Website
+C10529,Liam Brown,Retail,liam.brown472@icloud.com,Box Hill,VIC,2026-01-20,Referral
+C10691,Noah Hughes,Retail,noah.hughes951@outlook.com,,VIC,2025-12-17,Website
+C10181,Priya Rossi,Retail,priya.rossi773@yahoo.com.au,Geelong,VIC,2025-11-03,Farmers market
+C10993,Charlotte Murphy,Retail,charlotte.murphy354@outlook.com,,VIC,2026-08-09,Farmers market
+C11267,Cooper Taylor,Retail,cooper.taylor630@bigpond.com,Adelaide,SA,2025-06-22,Website
+C10833,Matilda King,Retail,matilda.king690@icloud.com,Glen Waverley,VIC,2026-07-29,Farmers market
+C11547,Lachlan Nguyen,Retail,lachlan.nguyen580@icloud.com,Brighton,VIC,2025-03-19,Instagram
+C10651,Charlotte Singh,Retail,charlotte.singh422@yahoo.com.au,Camberwell,VIC,2026-03-17,Google
+C10258,Grace Baker,Retail,grace.baker713@yahoo.com.au,Fitzroy,VIC,2025-12-31,Google
+C11238,Ava Patel,Retail,ava.patel246@outlook.com,Sydney,NSW,28/09/2025,Referral
+C11046,Mei Singh,Retail,mei.singh341@yahoo.com.au,Footscray,VIC,2025-06-09,Referral
+C11384,henry costa ,Retail,henry.costa358@yahoo.com.au,Sandringham,VIC,12/04/2026,Instagram
+C11303,James Hughes,Retail,james.hughes993@icloud.com,Richmond,VIC,2025-10-28,Website
+C10475,Chloe Scott,Retail,chloe.scott282@icloud.com,Richmond,VIC,2026-09-25,Instagram
+C10119,Aisha Hall,Retail,aisha.hall316@outlook.com,Coburg,VIC,2026-10-31,Website
+C10179,Lucas Scott,Retail,lucas.scott959@bigpond.com,Glen Waverley,Victoria,2025-05-01,Farmers market
+C10687,Cooper Nguyen,Retail,cooper.nguyen535@yahoo.com.au,Sydney,NSW,2025-10-26,Referral
+C10298,Henry Ali,Retail,henry.ali597@outlook.com,Ballarat,VIC,2026-07-16,Referral
+C11515,Charlotte Kim,Retail,charlotte.kim899@yahoo.com.au,Cheltenham,VIC,2026-07-10,Google
+C10762,Charlotte Lewis,Retail,charlotte.lewis498@bigpond.com,Carlton,vic,2026-08-10,Google
+C11638,Leo Tran,Retail,leo.tran877@outlook.com,St Kilda,VIC,2025-12-01,Website
+C10110,Harper King,Retail,harper.king774@gmail.com,Shepparton,VIC,06/09/2026,Referral
+C11626,Noah Lee,Retail,noah.lee984@gmail.com,Brunswick,VIC,2026-10-28,Google
+C10543,Mateo Costa,Retail,mateo.costa264@yahoo.com.au,Brighton,VIC ,2025-08-21,Google
+C10936,Oliver Harris,Retail,oliver.harris151@outlook.com,Northcote,Victoria,2026-09-10,Instagram
+C10650,Amelia Jones,Retail,amelia.jones851@gmail.com,Moorabbin,Victoria,2025-05-14,Instagram
+C10713,Ella Johnson,Retail,ella.johnson522@yahoo.com.au,Fitzroy,VIC,2026-09-24,Instagram
+C11554,Ella Jones,Retail,ella.jones971@gmail.com,Perth,WA,2026-05-11,Google
+C11045,Sofia Ali,Retail,sofia.ali876@outlook.com,Brisbane,QLD,2026-06-04,Instagram
+C11035,Sofia Young,Retail,sofia.young745@yahoo.com.au,Fitzroy,VIC,2025-09-12,Instagram
+C10733,Ben White,Retail,ben.white820@outlook.com,Elwood,VIC,2025-10-04,Referral
+C10918,Emily Baker,Retail,emily.baker908@gmail.com,Richmond,VIC,2025-04-25,Referral
+C11126,Amelia Harris,Retail,amelia.harris328@yahoo.com.au,Adelaide,SA,2026-08-06,Instagram
+C11402,Leo Wilson,Retail,leo.wilson273@bigpond.com,Canberra,ACT,17/12/2025,Website
+C10140,James Martin,Retail,james.martin46@bigpond.com,Richmond,VIC,2025-11-23,Farmers market
+C10224,Hiroshi Brown,Retail,hiroshi.brown278@outlook.com,Canberra,ACT,13/08/2025,Instagram
+C10076,Sofia Lewis,Retail,sofia.lewis987@icloud.com,Bendigo,VIC,2025-06-06,Website
+C10883,Grace Scott,Retail,grace.scott116@outlook.com,Shepparton,VIC,28/10/2025,Google
+C11387,Chloe Singh,Retail,chloe.singh660@gmail.com,Box Hill,VIC,12/03/2025,Referral
+C10644,Oliver Anderson,Retail,oliver.anderson667@gmail.com,Prahran,VIC,2026-01-06,Instagram
+C10589,Matilda Wang,Retail,matilda.wang725@gmail.com,Collingwood,VIC,2025-07-23,Referral
+C12020,Leo Rossi,Retail,leo.rossi844@outlook.com,Fitzroy,VIC,2025-05-18,Website
+C10709,Sarah Wang,Retail,sarah.wang227@yahoo.com.au,Gold Coast,Qld,2026-07-06,Google
+C11149,Tom King,Retail,tom.king158@gmail.com,Gold Coast,QLD,2025-09-21,Farmers market
+C10624,Henry Thompson,Retail,henry.thompson873@outlook.com,Sandringham,VIC,2026-06-02,Website
+C10724,Hiroshi Jones,Retail,hiroshi.jones499@bigpond.com,Richmond,VIC,2026-02-05,Referral
+C11523,Sarah Smith,Retail,sarah.smith407@outlook.com,Collingwood,VIC,2025-03-21,Referral
+C11310,Ruby Williams,Retail,ruby.williams936@yahoo.com.au,Brunswick,VIC,12/06/2025,Referral
+C11429,Sienna Wright,Retail,sienna.wright482@bigpond.com,Shepparton,VIC,2025-03-19,Website
+C11343,Zoe Rossi,Retail,zoe.rossi547@outlook.com,Elwood,VIC,2025-02-14,Referral
+C10396,Ben Ryan,Retail,ben.ryan238@gmail.com,Shepparton,VIC,2025-01-29,Referral
+C10840,Sienna Anderson,Retail,sienna.anderson815@gmail.com,Bendigo,vic,22/05/2026,Referral
+C11080,Harper Ali,Retail,harper.ali641@gmail.com,Perth,WA,2026-08-12,Referral
+C11512,James Rossi,Retail,james.rossi464@bigpond.com,Moorabbin,VIC,2026-04-29,Instagram
+C11627,Sofia Kim,Retail,sofia.kim167@bigpond.com,Canberra,ACT,2025-05-20,Farmers market
+C10166,Priya Wilson,Retail,priya.wilson903@icloud.com,Newcastle,N.S.W.,2026-03-29,Referral
+C11524,Henry Johnson,Retail,henry.johnson141@gmail.com,Glen Waverley,vic,2025-07-25,Referral
+C10116,Chloe Clarke,Retail,chloe.clarke907@yahoo.com.au,Canberra,ACT,2025-08-26,Referral
+C10683,Harper Hall,Retail,harper.hall299@yahoo.com.au,Camberwell,vic,2025-12-15,Instagram
+C10311,Olivia White,Retail,olivia.white1@outlook.com,Carlton,VIC,30/05/2025,Website
+C11649,Cooper Green,Retail,cooper.green328@bigpond.com,Prahran,VIC,2026-05-30,Farmers market
+C10476,Ben Johnson,Retail,ben.johnson554@outlook.com,Geelong,Victoria,2026-04-03,Google
+C10421,Yuki Wilson,Retail,yuki.wilson155@outlook.com,Brunswick,VIC,2025-10-04,Google
+C10555,Chloe Kelly,Retail,chloe.kelly153@outlook.com,Carlton,VIC,2026-04-05,Farmers market
+C11438,Leo Brown,Retail,leo.brown470@icloud.com,Richmond,vic,2025-09-30,Referral
+C10219,Matilda Martin,Retail,matilda.martin383@outlook.com,Camberwell,VIC,2026-06-13,Instagram
+C10212,Sienna Sato,Retail,sienna.sato349@yahoo.com.au,Perth,WA,28/04/2026,Referral
+C10635,Grace Allen,Retail,grace.allen225@gmail.com,Hobart,TAS,2026-05-10,Website
+C10055,Mia Singh,Retail,mia.singh23@outlook.com,Gold Coast,QLD,2025-04-28,Farmers market
+C11079,Ethan Taylor,Retail,ethan.taylor517@bigpond.com,Brisbane,QLD,2026-03-27,Website
+C11349,Harper Brown,Retail,harper.brown333@bigpond.com,Prahran,vic,2026-08-21,Farmers market
+C10649,Emily Baker,Retail,emily.baker492@bigpond.com,Carlton,VIC,2025-01-17,Website
+C12002,Sofia Lee,Retail,sofia.lee678@icloud.com,Bendigo,VIC,2026-05-08,Google
+C11313,Hiroshi Wang,Retail,hiroshi.wang938@yahoo.com.au,Fitzroy,VIC,2025-08-16,Farmers market
+C11404,Harper Martin,Retail,harper.martin582@icloud.com,Northcote,VIC,2026-08-24,Farmers market
+C10719,Lachlan Wang,Retail,lachlan.wang974@yahoo.com.au,Collingwood,VIC,2026-04-03,Farmers market
+C11364,Hiroshi Allen,Retail,hiroshi.allen501@outlook.com,Carlton,VIC,29/11/2025,Instagram
+C10148,Mia Green,Retail,mia.green964@outlook.com,Sydney,NSW,2025-09-07,Referral
+C10954,Ruby Williams,Retail,ruby.williams365@gmail.com,Fitzroy,VIC,2026-07-21,Referral
+C10255,Omar Lee,Retail,omar.lee974@bigpond.com,Moorabbin,VIC ,2026-01-05,Google
+C10107,Tom King,Retail,tom.king683@outlook.com,Elwood,VIC,07/04/2026,Instagram
+C10566,Oliver Clarke,Retail,oliver.clarke695@icloud.com,Sandringham,VIC,2025-12-02,Farmers market
+C10393,Mia Scott,Retail,mia.scott951@bigpond.com,Hawthorn,VIC,09/10/2026,Referral
+C11369,Lucas Ryan,Retail,lucas.ryan405@outlook.com,Brunswick,VIC,2025-11-26,Instagram
+C10231,Wei Clarke,Retail,wei.clarke359@outlook.com,Sandringham,VIC,2025-04-18,Website
+C10147,Matilda King,Retail,matilda.king170@bigpond.com,Newcastle,NSW,2025-07-09,Google
+W230,Little Larder,Wholesale,orders@littlelarder.com.au,Sandringham,VIC,2024-03-25,Wholesale rep
+C11020,Harper Taylor,Retail,harper.taylor628@icloud.com,Hawthorn,VIC,2025-03-02,Instagram
+C10168,Leo Kim,Retail,leo.kim146@yahoo.com.au,Newcastle,NSW,2025-11-14,Google
+C10957,Arjun Hall,Retail,arjun.hall450@outlook.com,Hawthorn,VIC,2026-07-07,Google
+C10053,Lucas White,Retail,lucas.white155@gmail.com,Cheltenham,VIC,2026-04-22,Instagram
+C10599,matilda scott ,Retail,matilda.scott575@icloud.com,Collingwood,VIC,07/04/2025,Website
+C10809,Isla Rossi,Retail,isla.rossi386@yahoo.com.au,Adelaide,SA,2025-05-18,Website
+C11553,Isla Hughes,Retail,isla.hughes713@outlook.com,Elwood,VIC,2026-01-17,Referral
+C10400,Ben Thompson,Retail,ben.thompson577@bigpond.com,St Kilda,VIC,29/07/2025,Referral
+C12010,Sarah Kaur ,Retail,sarah.kaur417@icloud.com,Gold Coast,QLD,2026-03-05,Farmers market
+C10652,William White,Retail,william.white311@yahoo.com.au,Footscray,VIC,01/10/2026,Farmers market
+C11187,Aisha Kelly,Retail,aisha.kelly697@icloud.com,Newcastle,NSW,2026-07-30,Instagram
+C10859,Grace Williams,Retail,grace.williams901@icloud.com,Camberwell,VIC,2025-11-22,Instagram
+C10469,Emily Johnson,Retail,emily.johnson851@gmail.com,Brunswick,VIC,2025-02-13,Instagram
+C11378,Aisha Martin,Retail,aisha.martin140@bigpond.com,Brighton,VIC,2025-02-23,Instagram
+C11536,Wei Thompson,Retail,wei.thompson762@outlook.com,Box Hill,VIC,12/10/2025,Website
+C10348,Ava Patel,Retail,ava.patel437@yahoo.com.au,Carlton,VIC,2026-05-26,Google
+C10281,Harper Williams,Retail,harper.williams38@gmail.com,Richmond,VIC,2026-10-27,Instagram
+C10991,Leo Allen,Retail,leo.allen688@bigpond.com,Mentone,VIC,2025-09-25,Farmers market
+C11418,Emily Jones,Retail,emily.jones377@icloud.com,Brisbane,QLD,2025-03-14,Farmers market
+C10716,Isla Walker,Retail,isla.walker764@bigpond.com,Mentone,Victoria,2025-06-06,Website
+C10010,  AISHA YOUNG,Retail,aisha.young715@gmail.com,Elwood,VIC,2026-07-30,Google
+C10741,Olivia Ryan,Retail,olivia.ryan607@icloud.com,Brighton,VIC,2024-12-14,Farmers market
+C10271,Zoe Ali,Retail,zoe.ali116@gmail.com,Ballarat,VIC,2025-01-13,Farmers market
+C11481,Ella Kim,Retail,ella.kim125@icloud.com,Coburg,VIC,29/03/2026,Farmers market
+C10286,Emily King,Retail,emily.king277@icloud.com,Fitzroy,VIC,2026-03-16,Website
+C10542,Lachlan Hughes,Retail,lachlan.hughes611@icloud.com,Brisbane,QLD,2025-07-28,Website
+C10742,Amelia Martin,Retail,amelia.martin834@outlook.com,Glen Waverley,vic,2026-06-22,Google
+C10445,Mateo Green,Retail,mateo.green419@outlook.com,Hawthorn,VIC,2025-05-15,Instagram
+C11614,Liam Johnson,Retail,liam.johnson998@outlook.com,Footscray,VIC,28/05/2026,Farmers market
+C10831,Lachlan Murphy,Retail,lachlan.murphy705@gmail.com,Camberwell,VIC,2025-06-07,Farmers market
+C10104,Mei Tran,Retail,mei.tran502@gmail.com,,VIC,2025-01-17,Referral
+C11576,Henry Patel,Retail,henry.patel941@gmail.com,Camberwell,VIC,03/03/2025,Referral
+C10100,Noah White,Retail,noah.white128@outlook.com,Collingwood,vic,24/07/2025,Referral
+C10782,Olivia Rossi,Retail,olivia.rossi795@bigpond.com,Ballarat,VIC,2025-03-01,Website
+C10804,Omar Kaur,Retail,omar.kaur726@icloud.com,Camberwell,VIC,2026-03-06,Instagram
+C10856,Sarah Johnson,Retail,sarah.johnson630@yahoo.com.au,Brunswick,VIC,2026-10-17,Website
+C11382,Zoe Patel,Retail,zoe.patel385@gmail.com,,VIC,2026-10-19,Google
+C10496,Arjun Johnson,Retail,arjun.johnson522@gmail.com,Moorabbin,VIC ,19/03/2026,Farmers market
+C10433,Yuki Smith,Retail,yuki.smith600@icloud.com,Ballarat,VIC,2025-03-21,Referral
+C10143,Cooper Kim,Retail,cooper.kim631@outlook.com,Fitzroy,VIC,2025-11-07,Google
+C10828,Omar Murphy,Retail,omar.murphy203@gmail.com,Carlton,VIC,2025-09-16,Farmers market
+C10167,Hiroshi Nguyen,Retail,hiroshi.nguyen616@yahoo.com.au,Brighton,VIC,2026-04-05,Referral
+C10162,  MEI LEWIS,Retail,mei.lewis689@yahoo.com.au,Glen Waverley,VIC,18/10/2026,Instagram
+C11161,Ava Ali,Retail,ava.ali151@gmail.com,Fitzroy,VIC,2026-05-07,Referral
+C11041,Noah Baker,Retail,noah.baker201@bigpond.com,Shepparton,VIC,2026-04-01,Referral
+C11138,lachlan anderson ,Retail,lachlan.anderson218@icloud.com,Prahran,Vic,2026-08-15,Website
+C10008,Emily Johnson,Retail,emily.johnson744@gmail.com,Shepparton,VIC,2026-08-14,Referral
+C11220,Leo Costa,Retail,leo.costa257@gmail.com,Hawthorn,VIC ,2026-01-30,Website
+C11397,Chloe White,Retail,chloe.white512@outlook.com,Sandringham,VIC,19/02/2025,Referral
+C10174,Mateo Green,Retail,mateo.green491@icloud.com,St Kilda,VIC,2025-03-26,Farmers market
+C10447,Mia Rossi,Retail,mia.rossi324@gmail.com,Elwood,VIC,2025-11-20,Google
+C12004,James Scott ,Retail,james.scott90@outlook.com,Mentone,VIC,2025-02-27,Google
+C11556,Ethan Lee,Retail,ethan.lee48@yahoo.com.au,St Kilda,VIC,2024-12-16,Instagram
+C10867,Mateo Singh,Retail,mateo.singh366@icloud.com,Brunswick,VIC,05/09/2025,Website
+C10580,Noah Hall,Retail,noah.hall583@outlook.com,Collingwood,VIC,2026-03-11,Referral
+W203,Morning Larder,Wholesale,orders@morninglarder.com.au,Cheltenham,VIC,2025-05-20,Wholesale rep
+C10205,Sarah Scott,Retail,sarah.scott643@bigpond.com,Box Hill,VIC,23/06/2026,Google
+C10903,Liam Lee,Retail,liam.lee218@gmail.com,Brunswick,VIC,2026-04-29,Instagram
+C10581,  CHLOE CHEN,Retail,chloe.chen732@outlook.com,Brisbane,QLD,2025-04-30,Instagram
+C11615,Liam Kim,Retail,liam.kim408@bigpond.com,Sydney,NSW,2025-07-21,Website
+C11137,Omar Hall,Retail,omar.hall758@yahoo.com.au,Richmond,VIC,2024-12-13,Google
+C11603,Isla Wang,Retail,isla.wang394@yahoo.com.au,Prahran,VIC,2026-07-10,Google
+C10486,Priya Tran,Retail,priya.tran637@gmail.com,Mentone,VIC,26/07/2025,Referral
+C11001,Omar Nguyen,Retail,omar.nguyen352@outlook.com,Canberra,ACT,2026-09-10,Referral
+C10645,Amelia Kaur,Retail,amelia.kaur493@icloud.com,Sydney,NSW,15/12/2025,Farmers market
+W214,Paper House,Wholesale,orders@paperhouse.com.au,Carlton,VIC,2024-07-12,Wholesale rep
+C11625,Isla King,Retail,isla.king575@bigpond.com,Cheltenham,VIC,2025-07-06,Instagram
+C10860,Noah Tran,Retail,noah.tran441@yahoo.com.au,St Kilda,VIC,2025-06-29,Instagram
+C11401,Mei White,Retail,mei.white530@icloud.com,Box Hill,VIC,2025-06-10,Website
+C10004,Jack Harris,Retail,jack.harris621@gmail.com,Footscray,Victoria,2025-03-09,Referral
+C11504,Aisha Hughes,Retail,aisha.hughes127@icloud.com,,Victoria,27/04/2025,Instagram
+C10359,Sienna Smith,Retail,sienna.smith439@icloud.com,Gold Coast,QLD,2026-01-07,Referral
+C10429,James Chen,Retail,james.chen165@bigpond.com,Canberra,ACT,2025-07-19,Farmers market
+C10277,Cooper Singh,Retail,cooper.singh292@outlook.com,Adelaide,SA,2025-12-21,Instagram
+C10267,Jack Hall,Retail,jack.hall824@yahoo.com.au,Bendigo,VIC,2025-02-20,Google
+C10750,Emily Sato,Retail,emily.sato111@yahoo.com.au,Box Hill,VIC ,31/05/2026,Referral
+C11254,Zoe Johnson,Retail,zoe.johnson137@bigpond.com,Elwood,VIC,27/01/2025,Instagram
+C12019,Ella King ,Retail,ELLA.KING487@OUTLOOK.COM,Moorabbin,VIC,2025-11-26,Farmers market
+C10031,Aisha Taylor,Retail,aisha.taylor886@icloud.com,Cheltenham,VIC,2025-06-09,Instagram
+C10446,Priya Patel,Retail,priya.patel788@yahoo.com.au,Cheltenham,Vic,2026-02-07,Website
+C10761,Yuki Rossi,Retail,yuki.rossi997@outlook.com,Moorabbin,VIC,2025-02-21,Google
+C10374,Ruby Brown,Retail,ruby.brown731@yahoo.com.au,Elwood,VIC,2025-04-02,Website
+C11359,Harper Scott,Retail,harper.scott389@icloud.com,Sydney,NSW,29/09/2026,Referral
+C11385,Ben Chen,Retail,ben.chen699@icloud.com,St Kilda,VIC,19/05/2026,Instagram
+C11141,Lucas Kaur,Retail,lucas.kaur6@yahoo.com.au,,VIC,2025-09-26,Referral
+C11247,Jack Smith,Retail,jack.smith817@outlook.com,Hobart,TAS,2025-06-26,Google
+C10618,Charlotte Chen,Retail,charlotte.chen714@gmail.com,Box Hill,VIC,2026-03-02,Website
+C12024,Lachlan Thompson,Retail,lachlan.thompson827@outlook.com,Footscray,VIC,2025-03-20,Google
+C11225,Sofia White,Retail,sofia.white201@gmail.com,Richmond,VIC,2026-07-24,Farmers market
+C11456,Ava Baker,Retail,ava.baker107@gmail.com,Cheltenham,VIC,31/05/2026,Farmers market
+C10343,Harper Green,Retail,harper.green644@bigpond.com,Richmond,VIC,2026-01-02,Google
+C11587,Omar Jones,Retail,omar.jones278@outlook.com,Cheltenham,VIC,2024-12-18,Instagram
+C11546,Mei Hall,Retail,mei.hall825@gmail.com,Hawthorn,VIC,2026-07-09,Referral
+C11542,Emily White,Retail,emily.white331@bigpond.com,Glen Waverley,VIC,2026-08-11,Instagram
+C10945,Tom Patel,Retail,tom.patel619@outlook.com,,ACT,2025-02-14,Farmers market
+C10392,Aisha Singh,Retail,aisha.singh555@bigpond.com,Newcastle,NSW,2026-03-24,Website
+C10229,Harper Scott,Retail,harper.scott27@yahoo.com.au,Northcote,VIC,2026-04-15,Website
+C11518,Henry Brown,Retail,henry.brown820@bigpond.com,Footscray,VIC,2025-01-25,Google
+C10518,Wei Brown,Retail,wei.brown590@yahoo.com.au,Brighton,VIC,2026-11-04,Website
+C10480,Olivia Lewis,Retail,olivia.lewis899@icloud.com,Prahran,VIC,2026-09-12,Instagram
+C10800,Priya Young,Retail,priya.young467@yahoo.com.au,Fitzroy,VIC,03/01/2025,Instagram
+C10035,Jack Lee,Retail,jack.lee748@bigpond.com,Prahran,VIC,2026-06-10,Website
+C11269,Liam Wilson,Retail,liam.wilson299@yahoo.com.au,Geelong,VIC,2025-06-05,Google
+C10009,Ella Singh,Retail,ella.singh184@gmail.com,Adelaide,SA,2025-12-21,Referral
+C10232,Oliver Rossi,Retail,oliver.rossi248@bigpond.com,Mentone,vic,2025-03-17,Farmers market
+C11344,Sarah Ryan,Retail,sarah.ryan123@bigpond.com,St Kilda,VIC,2025-01-09,Instagram
+C10441,Chloe Wright,Retail,chloe.wright654@yahoo.com.au,Collingwood,VIC,2025-12-03,Instagram
+C10526,Ethan Thompson,Retail,ethan.thompson64@bigpond.com,Elwood,VIC,2025-02-21,Referral
+C10625,Harper Sato,Retail,harper.sato158@bigpond.com,Carlton,Victoria,2026-02-08,Farmers market
+W215,Fox Social,Wholesale,orders@foxsocial.com.au,Moorabbin,VIC,2024-04-19,Wholesale rep
+C10095,Priya Rossi,Retail,priya.rossi923@bigpond.com,Prahran,VIC,11/08/2025,Referral
+C10544,William Wang,Retail,william.wang930@bigpond.com,Canberra,ACT,2025-09-18,Referral
+C11450,Wei Kelly,Retail,wei.kelly126@icloud.com,Sydney,NSW,2024-12-26,Google
+C10971,Harper Ryan,Retail,harper.ryan113@gmail.com,Sandringham,VIC,21/06/2025,Website
+C11465,Henry Harris,Retail,henry.harris361@icloud.com,Camberwell,VIC,18/02/2026,Referral
+C10210,Tom Scott,Retail,tom.scott202@outlook.com,Shepparton,VIC,2025-11-23,Referral
+C11200,Amelia Young,Retail,amelia.young8@yahoo.com.au,Brighton,VIC,2026-10-04,Referral
+C10282,Zoe Scott,Retail,zoe.scott836@yahoo.com.au,Mentone,VIC,2025-11-29,Instagram
+C11131,James Rossi,Retail,james.rossi94@yahoo.com.au,Carlton,VIC,08/11/2025,Referral
+C10390,Lachlan Young,Retail,lachlan.young199@gmail.com,Gold Coast,QLD,20/10/2026,Website
+C10949,Amelia Johnson,Retail,amelia.johnson988@icloud.com,Moorabbin,VIC,2026-04-07,Referral
+C10252,Mei Hall,Retail,mei.hall125@outlook.com,Box Hill,Vic,05/02/2025,Farmers market
+C11541,Charlotte Ali,Retail,charlotte.ali94@bigpond.com,Camberwell,VIC,2026-07-06,Referral
+C11158,Hiroshi Smith,Retail,hiroshi.smith168@icloud.com,Moorabbin,VIC,2025-08-02,Farmers market
+C10891,Leo Rossi,Retail,leo.rossi727@gmail.com,Moorabbin,VIC,18/01/2026,Farmers market
+C11551,Lucas Green,Retail,lucas.green460@icloud.com,Camberwell,VIC,2025-10-27,Farmers market
+C10521,Isla Wilson,Retail,isla.wilson280@bigpond.com,Ballarat,VIC,27/06/2025,Website
+C11352,Ben Harris,Retail,ben.harris422@bigpond.com,Sandringham,VIC,20/02/2025,Website
+C11037,  WEI JOHNSON,Retail,wei.johnson65@bigpond.com,Camberwell,VIC ,2026-10-18,Instagram
+C11511,Sarah Ali,Retail,sarah.ali547@bigpond.com,Hawthorn,VIC,2026-03-03,Google
+C10669,Lucas Thompson,Retail,lucas.thompson848@yahoo.com.au,Cheltenham,VIC,2025-06-10,Instagram
+C11577,Matilda Anderson,Retail,matilda.anderson910@bigpond.com,Elwood,VIC,2025-04-07,Referral
+C10877,Charlotte Green,Retail,charlotte.green901@gmail.com,,VIC ,2025-05-22,Referral
+C11574,Mateo Ryan,Retail,mateo.ryan130@outlook.com,Glen Waverley,VIC,2026-05-15,Instagram
+C11545,Aisha Scott,Retail,aisha.scott633@gmail.com,Footscray,VIC,2026-06-19,Google
+C11014,Noah Costa,Retail,noah.costa375@yahoo.com.au,Box Hill,VIC,19/02/2026,Farmers market
+C11567,Mia Johnson,Retail,mia.johnson151@bigpond.com,St Kilda,VIC,2025-06-28,Google
+C10754,Aisha Baker,Retail,aisha.baker888@icloud.com,Glen Waverley,VIC,2025-02-17,Instagram
+C11263,Zoe Baker,Retail,zoe.baker442@bigpond.com,Collingwood,VIC,2026-10-25,Referral
+C10214,Aisha Patel,Retail,aisha.patel941@icloud.com,Cheltenham,VIC,2025-01-25,Google
+C11241,Lucas Lewis,Retail,lucas.lewis31@bigpond.com,Collingwood,VIC,2025-03-21,Referral
+C10958,Mia Kim,Retail,mia.kim791@bigpond.com,Moorabbin,vic,2025-09-23,Website
+C11505,William Jones,Retail,william.jones805@outlook.com,Carlton,VIC,2025-07-20,Website
+C10568,Isla Wang,Retail,isla.wang469@icloud.com,,VIC,07/05/2026,Referral
+C10069,William Tran,Retail,william.tran726@bigpond.com,Northcote,VIC,2025-09-07,Instagram
+C10086,Liam Tran,Retail,liam.tran836@bigpond.com,Elwood,VIC,2025-07-16,Google
+C11527,Amelia King,Retail,amelia.king987@bigpond.com,Canberra,ACT,2025-12-28,Referral
+C10913,Henry Baker,Retail,henry.baker387@bigpond.com,Coburg,VIC,2025-11-03,Farmers market
+C10467,Amelia King,Retail,amelia.king547@yahoo.com.au,Brighton,VIC,2026-04-06,Instagram
+C10880,ella baker ,Retail,ella.baker647@bigpond.com,Gold Coast,Qld,2024-12-21,Referral
+C10430,Mia Sato,Retail,mia.sato535@gmail.com,Moorabbin,VIC ,2026-05-19,Website
+C10418,Oliver Allen,Retail,oliver.allen399@outlook.com,Northcote,VIC,02/06/2025,Website
+C10413,Noah Johnson,Retail,noah.johnson961@icloud.com,Newcastle,NSW,2026-03-15,Farmers market
+C10197,Mateo Wang,Retail,mateo.wang81@yahoo.com.au,Coburg,Vic,2025-10-17,Instagram
+C11609,Harper Allen,Retail,harper.allen784@outlook.com,Glen Waverley,VIC,26/10/2025,Referral
+C10285,Leo King,Retail,leo.king903@bigpond.com,Moorabbin,VIC,28/07/2025,Website
+C11136,Aisha Allen,Retail,aisha.allen476@icloud.com,St Kilda,Victoria,2026-09-26,Website
+C11170,Omar Patel,Retail,omar.patel145@outlook.com,Brunswick,VIC,2024-12-30,Website
+C10667,Jack White,Retail,jack.white932@bigpond.com,Footscray,VIC,2026-10-24,Google
+C10685,Henry Taylor,Retail,henry.taylor735@yahoo.com.au,Sandringham,vic,28/02/2026,Website
+C10381,Isla Baker,Retail,isla.baker527@gmail.com,Carlton,VIC,2026-02-21,Google
+C11013,Yuki Green,Retail,yuki.green622@yahoo.com.au,Ballarat,VIC,2025-09-20,Instagram
+C11533,Lachlan Hall,Retail,lachlan.hall170@icloud.com,Glen Waverley,VIC,2025-01-24,Google
+C10291,Ava White,Retail,ava.white640@yahoo.com.au,Carlton,VIC,2024-12-21,Referral
+C10360,harper patel ,Retail,harper.patel644@bigpond.com,Canberra,ACT,2025-07-24,Website
+C10365,Sarah Costa,Retail,sarah.costa846@icloud.com,Hobart,TAS,2026-06-21,Instagram
+C10525,Ethan White,Retail,ethan.white193@icloud.com,Sydney,N.S.W.,2025-07-28,Instagram
+C10575,Omar Kaur,Retail,omar.kaur941@bigpond.com,Hobart,TAS,2025-11-28,Instagram
+C10694,William Williams,Retail,william.williams479@bigpond.com,Prahran,VIC,27/01/2026,Google
+C10705,  JAMES SATO,Retail,james.sato947@icloud.com,Prahran,VIC,2026-05-23,Referral
+C10113,Jack Williams,Retail,jack.williams391@bigpond.com,Box Hill,VIC,2025-12-09,Referral
+C11127,Yuki Chen,Retail,yuki.chen68@yahoo.com.au,Camberwell,VIC,02/03/2026,Referral
+C10415,Priya Singh,Retail,priya.singh34@outlook.com,Hawthorn,VIC,2024-12-15,Instagram
+C10590,William Kim,Retail,william.kim164@outlook.com,Brunswick,VIC ,2025-03-04,Instagram
+C11215,Isla Wang,Retail,isla.wang690@outlook.com,Geelong,Victoria,2025-05-27,Instagram
+W211,Golden House,Wholesale,orders@goldenhouse.com.au,Brighton,VIC,16/12/2023,Wholesale rep
+C10487,Lucas Chen,Retail,lucas.chen11@gmail.com,Bendigo,VIC,2025-10-21,Farmers market
+C11077,Lachlan White,Retail,lachlan.white554@gmail.com,Elwood,VIC,2025-01-08,Website
+C11053,Sienna Ryan,Retail,sienna.ryan639@yahoo.com.au,Prahran,VIC,2025-02-28,Website
+C11090,Wei Baker,Retail,wei.baker163@icloud.com,Glen Waverley,VIC,2025-10-05,Farmers market
+C10875,Tom Nguyen,Retail,tom.nguyen665@outlook.com,Northcote,VIC,2025-05-25,Referral
+C11538,Omar Taylor,Retail,omar.taylor392@yahoo.com.au,Cheltenham,VIC,2026-04-06,Referral
+C11346,William Lewis,Retail,william.lewis496@outlook.com,Sydney,NSW,2025-11-12,Instagram
+C10844,Cooper Jones,Retail,cooper.jones585@icloud.com,Canberra,ACT,17/04/2025,Website
+C10967,Grace Walker,Retail,grace.walker719@outlook.com,Brighton,Victoria,2026-02-08,Referral
+C10595,Charlotte Singh,Retail,charlotte.singh716@outlook.com,Brighton,Victoria,2026-04-09,Referral
+C10928,Lucas Lee,Retail,lucas.lee709@icloud.com,St Kilda,VIC,2026-10-29,Instagram
+C10309,Aisha Hall,Retail,aisha.hall864@bigpond.com,Collingwood,VIC ,2025-02-25,Referral
+C11411,Zoe Hughes,Retail,zoe.hughes785@yahoo.com.au,Collingwood,VIC,2025-08-14,Referral
+C11379,Priya Martin,Retail,priya.martin436@outlook.com,Coburg,VIC,2026-09-16,Referral
+C10059,Noah Harris,Retail,noah.harris399@outlook.com,Perth,WA,2026-03-26,Farmers market
+C10160,Cooper Patel,Retail,cooper.patel432@outlook.com,Brisbane,QLD,13/08/2026,Farmers market
+C11611,Yuki Clarke,Retail,yuki.clarke772@bigpond.com,Brighton,VIC,2025-07-25,Website
+C10187,Mei Kaur,Retail,mei.kaur9@gmail.com,Camberwell,VIC,02/11/2025,Farmers market
+C10245,Charlotte Martin,Retail,charlotte.martin899@gmail.com,Fitzroy,VIC,2025-05-27,Website
+C11392,Ella Sato,Retail,ella.sato170@icloud.com,Ballarat,VIC ,2025-08-08,Instagram
+W217,Good Eatery,Wholesale,orders@goodeatery.com.au,Bendigo,VIC,2024-09-25,Wholesale rep
+C10158,  ISLA WHITE,Retail,isla.white742@yahoo.com.au,Hawthorn,Victoria,04/04/2025,Farmers market
+C10127,Ben Kaur,Retail,ben.kaur719@outlook.com,,VIC,2025-09-16,Referral
+C10323,Isla Nguyen,Retail,isla.nguyen571@gmail.com,Geelong,VIC,2026-06-11,Instagram
+C11084,Grace Costa,Retail,grace.costa37@gmail.com,Hobart,Tas,2025-11-04,Instagram
+C10805,Ava Sato,Retail,ava.sato886@icloud.com,Camberwell,VIC ,2026-06-01,Farmers market
+C11237,Isla Clarke,Retail,isla.clarke685@yahoo.com.au,St Kilda,VIC,2026-04-15,Instagram
+C10778,Harper Wilson,Retail,harper.wilson169@outlook.com,St Kilda,VIC,2025-03-27,Google
+C11128,Jack Green,Retail,jack.green863@outlook.com,Mentone,VIC,2025-05-23,Referral
+C11455,Mateo Williams,Retail,mateo.williams164@yahoo.com.au,Brighton,VIC,2026-04-12,Instagram
+C11480,Isla White,Retail,isla.white126@outlook.com,Northcote,VIC,2025-01-12,Website
+C10846,Olivia Kelly,Retail,olivia.kelly354@gmail.com,Cheltenham,VIC,2026-03-07,Referral
+C12027,Leo Kim,Retail,LEO.KIM152@OUTLOOK.COM,Carlton,VIC,2024-12-16,Google
+C11253,Arjun Singh,Retail,arjun.singh519@bigpond.com,Glen Waverley,VIC,2026-07-08,Instagram
+C10274,Priya Rossi,Retail,priya.rossi635@yahoo.com.au,Elwood,VIC,2025-02-02,Website
+C10876,Arjun Tran,Retail,arjun.tran93@yahoo.com.au,Geelong,VIC,2026-06-22,Google
+C10183,Zoe Lewis,Retail,zoe.lewis711@bigpond.com,Brunswick,VIC,2026-01-18,Website
+C11474,Tom Sato,Retail,tom.sato505@bigpond.com,Prahran,VIC,2025-05-28,Google
+C11076,Olivia Scott,Retail,olivia.scott595@yahoo.com.au,Gold Coast,QLD,2025-09-08,Instagram
+C11222,Emily Brown,Retail,emily.brown236@outlook.com,Collingwood,VIC,14/07/2025,Instagram
+C10463,Cooper Harris,Retail,cooper.harris440@outlook.com,Newcastle,NSW,2025-12-22,Referral
+C10090,Mia Kelly,Retail,mia.kelly818@yahoo.com.au,Glen Waverley,VIC,2026-09-18,Website
+C11249,Noah Ryan,Retail,noah.ryan20@outlook.com,Brighton,VIC,2026-01-04,Google
+C11635,Aisha Walker,Retail,aisha.walker538@bigpond.com,Sydney,NSW,2025-01-02,Google
+C10051,Noah Scott,Retail,noah.scott215@bigpond.com,Brunswick,VIC,2025-06-13,Referral
+C10854,Ella Taylor,Retail,ella.taylor104@yahoo.com.au,Box Hill,VIC,2026-08-02,Website
+C10416,  HIROSHI BROWN,Retail,hiroshi.brown609@outlook.com,Hawthorn,vic,2025-03-21,Instagram
+C10677,Henry Lewis,Retail,henry.lewis752@bigpond.com,Hawthorn,VIC,2025-10-28,Google
+C11391,Ella Hughes,Retail,ella.hughes548@gmail.com,Bendigo,VIC,29/12/2025,Google
+C10535,Jack Ryan,Retail,jack.ryan430@yahoo.com.au,Perth,WA,2025-04-25,Referral
+C10235,Cooper Clarke,Retail,cooper.clarke904@bigpond.com,Camberwell,Vic,2025-02-09,Website
+C10681,Liam Singh,Retail,liam.singh825@yahoo.com.au,Northcote,VIC,2025-04-02,Google
+C10582,Ethan White,Retail,ethan.white466@gmail.com,Brisbane,QLD,2025-01-12,Referral
+C10402,James Clarke,Retail,james.clarke794@icloud.com,Carlton,VIC,2025-06-30,Website
+C10699,Sienna Kelly,Retail,sienna.kelly624@gmail.com,Prahran,VIC,2025-03-30,Farmers market
+C10439,James Chen,Retail,james.chen746@bigpond.com,Glen Waverley,vic,2025-11-11,Google
+C10528,Leo Harris,Retail,leo.harris635@outlook.com,Collingwood,VIC,2025-03-27,Website
+C11488,Hiroshi Lewis,Retail,hiroshi.lewis497@yahoo.com.au,Cheltenham,VIC,2026-07-22,Referral
+C11393,Cooper Chen,Retail,cooper.chen171@yahoo.com.au,Perth,WA,02/04/2026,Referral
+C10718,Leo Walker,Retail,leo.walker382@gmail.com,Shepparton,VIC,2025-11-18,Google
+C11176,Grace King,Retail,grace.king404@yahoo.com.au,Footscray,Vic,28/08/2025,Google
+C11464,Liam Rossi,Retail,liam.rossi991@icloud.com,Hawthorn,VIC,2025-04-27,Google
+C10133,Yuki Taylor,Retail,yuki.taylor588@yahoo.com.au,Gold Coast,QLD,2026-09-11,Website
+C10739,Grace Williams,Retail,grace.williams249@outlook.com,Gold Coast,QLD,2025-08-06,Referral
+C10030,Henry Nguyen,Retail,henry.nguyen164@outlook.com,Ballarat,VIC,2026-04-28,Referral
+C10640,ruby thompson ,Retail,ruby.thompson311@outlook.com,Richmond,VIC,2026-07-31,Farmers market
+C10239,Isla Rossi,Retail,isla.rossi844@bigpond.com,Gold Coast,QLD,2026-06-05,Farmers market
+C11360,Arjun Ali,Retail,arjun.ali262@icloud.com,Brunswick,VIC,26/12/2024,Referral
+C10324,Hiroshi Taylor,Retail,hiroshi.taylor23@gmail.com,Glen Waverley,vic,06/06/2026,Referral
+C10629,Zoe Wang,Retail,zoe.wang311@yahoo.com.au,Moorabbin,VIC,2026-02-09,Instagram
+W219,Laneway Coffee Co,Wholesale,orders@lanewaycoffeeco.com.au,Box Hill,VIC,2024-12-21,Wholesale rep
+C10770,Yuki Hall,Retail,yuki.hall468@icloud.com,Prahran,Victoria,31/12/2025,Website
+W247,Wild Eatery,Wholesale,orders@wildeatery.com.au,Sandringham,VIC,2024-05-21,Wholesale rep
+C11624,Sarah Kelly,Retail,sarah.kelly233@gmail.com,Brighton,VIC,2026-03-02,Website
+C11021,Mia Kaur,Retail,mia.kaur491@bigpond.com,Mentone,VIC,2025-08-02,Referral
+C10380,Harper Anderson,Retail,harper.anderson353@yahoo.com.au,Sydney,NSW,10/05/2026,Google
+C10748,Chloe Brown,Retail,chloe.brown321@icloud.com,St Kilda,VIC,2025-09-04,Instagram
+C11055,Mia Hughes,Retail,mia.hughes630@gmail.com,Fitzroy,VIC,2026-02-12,Google
+C11433,Ava Baker,Retail,ava.baker277@gmail.com,Adelaide,SA,2026-02-18,Website
+C10351,Lucas Costa,Retail,lucas.costa550@bigpond.com,Sandringham,VIC,2025-08-23,Website
+C11273,Arjun Hall,Retail,arjun.hall148@outlook.com,Geelong,VIC,2025-09-10,Website
+C10052,Zoe Wright,Retail,zoe.wright218@yahoo.com.au,Moorabbin,VIC,2026-04-18,Google
+C10508,Yuki Green,Retail,yuki.green123@icloud.com,Carlton,VIC,2025-04-06,Google
+C11061,Jack Singh,Retail,jack.singh929@outlook.com,Elwood,VIC,2026-04-16,Website
+C11103,William Nguyen,Retail,william.nguyen970@yahoo.com.au,Fitzroy,vic,2025-06-19,Referral
+C11038,James Lewis,Retail,james.lewis753@yahoo.com.au,Brighton,VIC,2025-05-11,Google
+C11083,Leo Chen,Retail,leo.chen920@outlook.com,Moorabbin,Vic,2026-04-14,Instagram
+C10576,Priya Rossi,Retail,priya.rossi810@bigpond.com,Bendigo,VIC,2025-11-08,Referral
+C10234,Amelia Smith,Retail,amelia.smith357@outlook.com,Gold Coast,QLD,2025-10-05,Instagram
+C11532,Sarah Brown,Retail,sarah.brown434@outlook.com,Glen Waverley,VIC,2025-08-03,Website
+C11632,William Ali,Retail,william.ali43@outlook.com,Sydney,NSW,2026-04-18,Google
+C11437,Arjun Young,Retail,arjun.young883@outlook.com,Prahran,VIC,2026-04-27,Website
+C10744,Sienna Brown,Retail,sienna.brown555@bigpond.com,Mentone,VIC,2026-05-23,Instagram
+C10479,Amelia Scott,Retail,amelia.scott468@gmail.com,Moorabbin,VIC,2025-04-10,Website
+C11000,Cooper Hall,Retail,cooper.hall961@yahoo.com.au,Prahran,VIC,14/10/2025,Website
+C10194,James Ryan,Retail,james.ryan593@icloud.com,Collingwood,VIC,23/02/2026,Farmers market
+C11409,Lucas Murphy,Retail,lucas.murphy284@outlook.com,Perth,WA,2026-05-04,Farmers market
+C10405,Cooper Murphy,Retail,cooper.murphy667@yahoo.com.au,Glen Waverley,VIC,2025-01-27,Farmers market
+C11070,Lucas Kelly,Retail,lucas.kelly807@icloud.com,Fitzroy,VIC,2025-02-14,Instagram
+C10884,Mateo Johnson,Retail,mateo.johnson731@bigpond.com,Collingwood,VIC,2026-02-15,Instagram
+C10488,Noah Rossi,Retail,noah.rossi470@bigpond.com,St Kilda,VIC,2025-02-22,Instagram
+C11049,Priya Tran,Retail,priya.tran506@outlook.com,Cheltenham,VIC,24/06/2025,Google
+C10472,Cooper Harris,Retail,cooper.harris535@gmail.com,Mentone,VIC,23/06/2026,Referral
+C10257,Mateo Kim,Retail,mateo.kim70@icloud.com,Geelong,VIC,2025-10-15,Google
+C10895,Mia Chen,Retail,mia.chen935@outlook.com,Prahran,VIC,2025-02-07,Google
+C11596,Sienna Lee,Retail,sienna.lee828@icloud.com,Brighton,VIC,2025-08-03,Website
+C10139,Lucas Walker,Retail,lucas.walker173@bigpond.com,Prahran,VIC,2025-07-30,Farmers market
+C10492,Ruby Ali,Retail,ruby.ali469@yahoo.com.au,Geelong,VIC,2025-07-05,Farmers market
+C11271,Yuki Williams,Retail,yuki.williams318@yahoo.com.au,Glen Waverley,VIC,2026-04-21,Website
+C11147,Henry Clarke,Retail,henry.clarke297@outlook.com,St Kilda,VIC,2024-12-17,Referral
+C10579,Olivia Hughes,Retail,olivia.hughes938@gmail.com,Camberwell,VIC,2026-03-06,Website
+C10707,Aisha Hall,Retail,aisha.hall266@bigpond.com,Footscray,Vic,2026-02-24,Referral
+C10207,Priya Clarke,Retail,priya.clarke413@icloud.com,Geelong,VIC,2026-09-17,Google
+C11201,Aisha Hall,Retail,aisha.hall941@bigpond.com,Cheltenham,VIC,2025-12-01,Farmers market
+C10849,Ella Kelly,Retail,ella.kelly358@yahoo.com.au,Gold Coast,Qld,2025-11-09,Website
+C11544,Zoe Anderson,Retail,zoe.anderson87@icloud.com,Collingwood,VIC,2025-05-26,Referral
+C11591,cooper baker ,Retail,cooper.baker42@icloud.com,Brighton,VIC,2025-05-16,Farmers market
+C10001,Oliver Baker,Retail,oliver.baker386@gmail.com,Richmond,VIC,2025-03-26,Referral
+C10227,Lachlan Wang,Retail,lachlan.wang270@bigpond.com,St Kilda,VIC,2026-02-09,Website
+W257,Third Roasters Bar,Wholesale,orders@thirdroastersbar.com.au,Collingwood,Vic,2023-08-20,Wholesale rep
+C10250,Hiroshi Scott,Retail,hiroshi.scott862@gmail.com,Richmond,VIC,2026-09-21,Website
+C11494,Lachlan Kaur,Retail,lachlan.kaur3@icloud.com,Mentone,VIC ,2025-09-01,Google
+C10890,Jack Green,Retail,jack.green551@yahoo.com.au,Newcastle,NSW,2026-02-21,Farmers market
+C11133,Hiroshi Anderson,Retail,hiroshi.anderson454@outlook.com,Sandringham,VIC,06/03/2026,Farmers market
+C11451,Grace Hughes,Retail,grace.hughes625@yahoo.com.au,,VIC,2024-12-21,Instagram
+C10706,Mateo Harris,Retail,mateo.harris734@yahoo.com.au,Hobart,TAS,2026-09-22,Farmers market
+C10980,William Green,Retail,william.green417@outlook.com,Camberwell,VIC,2026-09-03,Google
+C11030,Liam Rossi,Retail,liam.rossi912@outlook.com,Richmond,VIC,2026-03-12,Referral
+C11285,Henry Ryan,Retail,henry.ryan467@yahoo.com.au,Prahran,vic,2026-07-22,Website
+C10284,Isla Hall,Retail,isla.hall379@outlook.com,Footscray,Vic,2025-09-02,Google
+C10314,Harper Smith,Retail,harper.smith683@icloud.com,Hawthorn,VIC,07/04/2026,Farmers market
+C10597,Matilda Chen,Retail,matilda.chen920@outlook.com,Canberra,ACT,18/08/2026,Google
+C10060,Lachlan Walker,Retail,lachlan.walker314@icloud.com,Collingwood,VIC,2026-02-06,Farmers market
+C11370,Tom Green,Retail,tom.green650@yahoo.com.au,Glen Waverley,VIC,12/06/2026,Referral
+C10048,Hiroshi Hall,Retail,hiroshi.hall669@yahoo.com.au,Elwood,VIC,2025-04-13,Farmers market
+C11644,Ruby Allen,Retail,ruby.allen381@yahoo.com.au,Sandringham,VIC,2025-08-22,Website
+C11327,Chloe Allen,Retail,chloe.allen344@gmail.com,Sandringham,VIC,2026-09-12,Google
+C11584,Omar Williams,Retail,omar.williams568@outlook.com,Footscray,VIC,23/07/2025,Instagram
+C10987,Mateo Kelly,Retail,mateo.kelly961@outlook.com,Fitzroy,VIC,20/11/2025,Instagram
+C10970,Leo Kaur,Retail,leo.kaur75@outlook.com,Mentone,VIC,2024-12-18,Referral
+C11311,Noah Patel,Retail,noah.patel49@bigpond.com,St Kilda,VIC,2025-03-10,Instagram
+W236,Grounded House,Wholesale,orders@groundedhouse.com.au,Northcote,VIC,2023-11-14,Wholesale rep
+W220,Laneway Espresso,Wholesale,orders@lanewayespresso.com.au,Richmond,Victoria,14/04/2024,Wholesale rep
+C10759,William Williams,Retail,william.williams326@gmail.com,Brighton,VIC,2026-01-01,Website
+C10979,Priya Anderson,Retail,priya.anderson538@outlook.com,Mentone,VIC,2026-07-10,Instagram
+C12028,Liam Wilson ,Retail,liam.wilson299@yahoo.com.au,Geelong,VIC,2025-06-05,Google
+C10313,Matilda Hughes,Retail,matilda.hughes415@icloud.com,Brunswick,VIC,2025-08-27,Website
+C10092,Arjun Wang,Retail,arjun.wang470@icloud.com,Cheltenham,VIC,2026-05-21,Farmers market
+C10722,Mei Kelly,Retail,mei.kelly544@outlook.com,Glen Waverley,VIC,2026-05-24,Instagram
+C11529,Mia Smith,Retail,mia.smith742@outlook.com,Carlton,Vic,10/04/2025,Farmers market
+C11266,Lucas Harris,Retail,lucas.harris985@icloud.com,Footscray,VIC,2026-10-11,Website
+C10735,Amelia Costa,Retail,amelia.costa545@outlook.com,Mentone,VIC,2025-09-19,Instagram
+C10812,Tom Jones,Retail,tom.jones452@gmail.com,Mentone,VIC,2025-11-09,Farmers market
+C10460,Lucas Allen,Retail,lucas.allen653@gmail.com,Sandringham,VIC,2026-04-03,Farmers market
+C11647,Amelia Johnson,Retail,amelia.johnson857@gmail.com,Elwood,VIC ,2026-03-26,Instagram
+C11485,Aisha Scott,Retail,aisha.scott104@bigpond.com,Prahran,VIC,2026-06-21,Instagram
+C10850,Tom Williams,Retail,tom.williams529@outlook.com,St Kilda,VIC,2025-08-25,Farmers market
+C10384,Yuki Thompson,Retail,yuki.thompson95@bigpond.com,Richmond,VIC,2025-11-30,Google
+C10018,Hiroshi Kaur,Retail,hiroshi.kaur49@outlook.com,Gold Coast,Qld,2026-09-19,Farmers market
+C10956,Mateo Chen,Retail,mateo.chen135@yahoo.com.au,Elwood,VIC,24/03/2026,Farmers market
+C11622,Ethan Wright,Retail,ethan.wright172@icloud.com,Mentone,VIC,2024-12-30,Referral
+C11067,Jack Chen,Retail,jack.chen575@outlook.com,St Kilda,VIC ,2025-11-20,Google
+C11210,Cooper Scott,Retail,cooper.scott96@outlook.com,Perth,WA,13/01/2025,Farmers market
+C10988,Wei Harris,Retail,wei.harris767@bigpond.com,Footscray,VIC,2026-11-04,Farmers market
+C11015,Amelia Wright,Retail,amelia.wright910@gmail.com,Fitzroy,VIC,31/12/2024,Website
+W240,Fox Cafe,Wholesale,orders@foxcafe.com.au,Carlton,VIC,2024-08-09,Wholesale rep
+W209,Laneway Larder,Wholesale,orders@lanewaylarder.com.au,Carlton,VIC,2025-03-30,Wholesale rep
+C10126,Aisha Sato,Retail,aisha.sato382@gmail.com,Mentone,VIC,2026-07-10,Farmers market
+C10512,Ella Singh,Retail,ella.singh703@icloud.com,Northcote,VIC,19/07/2025,Instagram
+C10077,Lachlan Lee,Retail,lachlan.lee516@outlook.com,Moorabbin,VIC,17/05/2026,Website
+C10931,Mei Scott,Retail,mei.scott877@icloud.com,Richmond,VIC,2026-04-18,Google
+C10142,Sienna Lewis,Retail,sienna.lewis646@bigpond.com,,Vic,2025-04-21,Instagram
+W255,Little Social,Wholesale,orders@littlesocial.com.au,Geelong,VIC,2024-12-05,Wholesale rep
+C10586,cooper king ,Retail,cooper.king786@yahoo.com.au,St Kilda,VIC,16/12/2025,Farmers market
+C10819,noah baker ,Retail,noah.baker516@icloud.com,Footscray,VIC,2026-03-04,Farmers market
+W244,Grounded Canteen,Wholesale,orders@groundedcanteen.com.au,Carlton,VIC,2025-01-24,Wholesale rep
+C10788,Priya Murphy,Retail,priya.murphy641@outlook.com,Brunswick,VIC,2025-07-16,Website
+C10556,Grace Jones,Retail,grace.jones601@outlook.com,Adelaide,SA,2025-09-02,Farmers market
+C11177,Harper Sato,Retail,harper.sato948@outlook.com,Northcote,VIC,30/08/2026,Website
+C11057,Chloe Smith,Retail,chloe.smith856@gmail.com,Bendigo,VIC,2024-12-21,Instagram
+C10016,Sofia Smith,Retail,sofia.smith185@gmail.com,Bendigo,VIC,2025-02-25,Instagram
+C10436,Omar Anderson,Retail,omar.anderson507@gmail.com,Prahran,VIC,2025-02-18,Instagram
+C10499,Sarah Hughes,Retail,sarah.hughes754@bigpond.com,Sandringham,VIC ,2026-08-28,Website
+C10620,Mei Baker,Retail,mei.baker540@yahoo.com.au,Brunswick,VIC,2025-06-10,Website
+C11530,Ruby Kelly,Retail,ruby.kelly240@yahoo.com.au,Glen Waverley,VIC,2026-04-25,Google
+C11428,  AISHA WALKER,Retail,aisha.walker161@bigpond.com,,VIC,2025-06-16,Instagram
+C10451,Ella Harris,Retail,ella.harris942@gmail.com,Mentone,VIC,20/01/2026,Farmers market
+C10767,Olivia Green,Retail,olivia.green365@outlook.com,Bendigo,VIC,2025-08-28,Website
+C10036,Arjun Lee,Retail,arjun.lee25@gmail.com,Brunswick,VIC ,2025-05-24,Website
+C10948,Noah Brown,Retail,noah.brown21@bigpond.com,Camberwell,VIC,2025-11-17,Website
+C11250,Mateo Taylor,Retail,mateo.taylor244@gmail.com,Newcastle,NSW,2026-02-10,Website
+C11197,Sofia Sato,Retail,sofia.sato281@outlook.com,Ballarat,VIC,2026-11-02,Google
+C10982,Ella Scott,Retail,ella.scott915@bigpond.com,Brighton,VIC,2025-06-16,Instagram
+C10242,Henry Wang,Retail,henry.wang895@yahoo.com.au,Camberwell,VIC,02/08/2026,Google
+C10530,Olivia Scott,Retail,olivia.scott765@gmail.com,Elwood,VIC,2026-08-05,Google
+C10344,Priya Scott,Retail,priya.scott137@yahoo.com.au,Carlton,VIC,2025-09-28,Referral
+C11181,Priya Scott,Retail,priya.scott652@yahoo.com.au,Footscray,VIC,2026-09-16,Instagram
+C11443,Sarah Baker,Retail,sarah.baker392@outlook.com,Shepparton,Vic,2026-01-24,Instagram
+W202,Wild Cafe,Wholesale,orders@wildcafe.com.au,Sandringham,vic,22/01/2025,Wholesale rep
+W206,Morning Cafe,Wholesale,orders@morningcafe.com.au,Brighton,VIC,2025-04-06,Wholesale rep
+C10887,Henry Allen,Retail,henry.allen588@outlook.com,Brighton,VIC,2026-03-21,Instagram
+C10507,William Green,Retail,william.green732@outlook.com,Brighton,VIC,2026-09-30,Instagram
+C12021,Henry Baker,Retail,HENRY.BAKER436@OUTLOOK.COM,Richmond,VIC,2025-01-08,Referral
+C11580,Lachlan Harris,Retail,lachlan.harris847@outlook.com,Camberwell,VIC,2024-12-27,Farmers market
+C10216,Ruby Nguyen,Retail,ruby.nguyen703@outlook.com,Footscray,VIC,2025-08-02,Referral
+C10209,Mateo Williams,Retail,mateo.williams583@outlook.com,Elwood,VIC,20/06/2026,Farmers market
+C10946,Hiroshi Allen,Retail,hiroshi.allen840@gmail.com,Mentone,VIC,23/04/2026,Google
+C10065,Jack Rossi,Retail,jack.rossi130@yahoo.com.au,St Kilda,VIC,2025-12-17,Website
+C10011,Zoe Hall,Retail,zoe.hall42@gmail.com,Ballarat,VIC,2026-01-18,Website
+C11203,Hiroshi Murphy,Retail,hiroshi.murphy239@bigpond.com,Collingwood,VIC,2026-06-05,Farmers market
+C10253,Aisha Scott,Retail,aisha.scott255@gmail.com,Hawthorn,VIC,2026-04-01,Farmers market
+C10604,Ben Kaur,Retail,ben.kaur209@outlook.com,Newcastle,New South Wales,2025-03-28,Referral
+C10806,Sarah Lewis,Retail,sarah.lewis428@yahoo.com.au,Glen Waverley,VIC,2026-10-15,Referral
+C11286,Harper Scott,Retail,harper.scott341@icloud.com,Prahran,VIC,2025-06-27,Farmers market
+C11125,Ava Kim,Retail,ava.kim463@bigpond.com,Coburg,VIC,21/01/2026,Website
+C11192,Ava Chen,Retail,ava.chen305@outlook.com,Brunswick,VIC,2025-11-18,Referral
+C11602,Yuki Baker,Retail,yuki.baker529@bigpond.com,St Kilda,vic,2026-10-22,Website
+C10315,Wei Harris,Retail,wei.harris77@gmail.com,Sandringham,Vic,2026-06-09,Website
+C10519,Sarah Tran,Retail,sarah.tran590@gmail.com,Brighton,VIC,15/04/2025,Google
+C10466,Liam Anderson,Retail,liam.anderson462@gmail.com,Prahran,vic,2025-02-08,Farmers market
+C10932,Ethan Wilson,Retail,ethan.wilson98@outlook.com,Brighton,VIC,04/09/2025,Referral
+C10964,Zoe Murphy,Retail,zoe.murphy653@gmail.com,Glen Waverley,VIC,2024-12-26,Farmers market
+C10843,Harper Brown,Retail,harper.brown613@icloud.com,Prahran,VIC,2025-07-09,Website
+C11471,Grace Green,Retail,grace.green931@outlook.com,Hawthorn,VIC,2025-12-25,Google
+W243,Laneway Cafe,Wholesale,orders@lanewaycafe.com.au,Northcote,VIC,2024-11-25,Wholesale rep
+C10368,Ava Taylor,Retail,ava.taylor146@outlook.com,Ballarat,VIC,2026-05-28,Website
+C10146,James Hughes,Retail,james.hughes633@icloud.com,,VIC,2025-09-07,Referral
+C10363,James Kelly,Retail,james.kelly928@icloud.com,Carlton,VIC,2025-05-22,Instagram
+C10631,Cooper Ali,Retail,cooper.ali941@bigpond.com,Brunswick,VIC,2025-10-23,Farmers market
+C10091,Jack Patel,Retail,jack.patel629@outlook.com,Newcastle,NSW,2025-03-21,Instagram
+C10322,Emily Kim,Retail,emily.kim138@bigpond.com,Brisbane,QLD,2025-03-06,Instagram
+C10186,Jack Lee,Retail,jack.lee362@bigpond.com,Richmond,VIC,2026-03-30,Farmers market
+C10925,Ethan Hall,Retail,ethan.hall308@outlook.com,Collingwood,VIC,2026-09-12,Website
+C11157,Ava Smith,Retail,ava.smith76@gmail.com,Carlton,VIC,2026-08-11,Google
+C10869,Emily Tran,Retail,emily.tran624@gmail.com,Hawthorn,VIC,2026-09-25,Farmers market
+C10757,Cooper Wright,Retail,cooper.wright998@icloud.com,Mentone,VIC,2025-08-30,Instagram
+C10120,Priya Martin,Retail,priya.martin149@yahoo.com.au,St Kilda,VIC,13/04/2025,Google
+C11571,Amelia Hall,Retail,amelia.hall45@gmail.com,Coburg,VIC,2026-07-08,Farmers market
+C11063,Sarah Singh,Retail,sarah.singh209@yahoo.com.au,Sandringham,VIC,27/12/2024,Website
+C10841,Jack White,Retail,jack.white419@bigpond.com,Canberra,ACT,2025-12-03,Instagram
+C10494,Matilda Wang,Retail,matilda.wang258@yahoo.com.au,Ballarat,VIC,25/09/2026,Referral
+C10444,Noah Johnson,Retail,noah.johnson265@outlook.com,Cheltenham,VIC,13/07/2025,Website
+C10339,William Clarke,Retail,william.clarke888@outlook.com,Coburg,vic,2026-10-05,Instagram
+C11109,Sofia Singh,Retail,sofia.singh741@outlook.com,Fitzroy,VIC,24/08/2025,Farmers market
+C10225,Hiroshi Wang,Retail,hiroshi.wang54@outlook.com,Coburg,VIC,2025-01-19,Referral
+C10020,Ben Jones,Retail,ben.jones171@yahoo.com.au,Moorabbin,VIC,2025-03-06,Website
+C11097,Matilda Kim,Retail,matilda.kim41@yahoo.com.au,Ballarat,VIC,2026-09-29,Farmers market
+C10419,Ella Nguyen,Retail,ella.nguyen435@yahoo.com.au,Perth,WA,2026-02-14,Farmers market
+C11100,Ethan Martin,Retail,ethan.martin141@yahoo.com.au,Glen Waverley,VIC,07/01/2026,Website
+C11405,oliver nguyen ,Retail,oliver.nguyen654@yahoo.com.au,Camberwell,VIC,2026-01-21,Website
+C10992,Olivia Sato,Retail,olivia.sato806@gmail.com,Geelong,VIC,15/05/2026,Instagram
+C10386,William Sato,Retail,william.sato419@gmail.com,Gold Coast,QLD,2026-09-03,Referral
+C10930,Jack Costa,Retail,jack.costa467@outlook.com,St Kilda,VIC,19/09/2025,Instagram
+C10453,Oliver Smith,Retail,oliver.smith467@icloud.com,Newcastle,NSW,2025-02-11,Referral
+C10265,Noah Scott,Retail,noah.scott139@icloud.com,Brisbane,QLD,2025-04-08,Instagram
+C11065,Cooper Baker,Retail,cooper.baker728@bigpond.com,Richmond,VIC,2025-06-22,Website
+C11453,Harper Thompson,Retail,harper.thompson822@bigpond.com,Ballarat,VIC,2026-11-01,Website
+C10161,Leo Williams,Retail,leo.williams374@outlook.com,Sandringham,VIC,2025-11-24,Referral
+C10111,Liam Taylor,Retail,liam.taylor805@gmail.com,Richmond,vic,2026-01-21,Google
+C10304,Zoe Johnson,Retail,zoe.johnson856@gmail.com,Footscray,VIC,2026-05-13,Farmers market
+W261,Little House,Wholesale,orders@littlehouse.com.au,Fitzroy,VIC,2024-04-06,Wholesale rep
+C10049,Charlotte Lee,Retail,charlotte.lee585@outlook.com,Brisbane,QLD,2025-08-23,Website
+C10510,Ruby Brown,Retail,ruby.brown599@icloud.com,Richmond,VIC,2026-04-07,Google
+C10019,Mateo Thompson,Retail,mateo.thompson640@yahoo.com.au,Moorabbin,VIC,2025-01-14,Google
+C11068,Emily King,Retail,emily.king51@outlook.com,Camberwell,VIC,2025-06-14,Website
+C11298,william jones ,Retail,william.jones176@gmail.com,Camberwell,VIC ,2026-05-15,Farmers market
+C11468,Noah Kelly,Retail,noah.kelly71@yahoo.com.au,Cheltenham,VIC,2026-05-31,Google
+C10935,Ben Johnson,Retail,ben.johnson345@icloud.com,Cheltenham,VIC,2026-05-28,Farmers market
+C11115,Grace King,Retail,grace.king223@bigpond.com,Brunswick,VIC,2024-12-19,Farmers market
+C10886,Emily Ryan,Retail,emily.ryan770@bigpond.com,Hobart,TAS,2025-07-23,Farmers market
+C10276,Lachlan Thompson,Retail,lachlan.thompson359@yahoo.com.au,Sydney,NSW,2026-06-15,Farmers market
+C10115,Amelia Clarke,Retail,amelia.clarke940@icloud.com,Moorabbin,VIC,2025-12-14,Referral
+C11353,Cooper Wilson,Retail,cooper.wilson519@yahoo.com.au,Fitzroy,VIC,2026-01-22,Google
+C11605,Leo Martin,Retail,leo.martin844@yahoo.com.au,Cheltenham,VIC,2026-09-12,Farmers market
+C11490,Noah Sato,Retail,noah.sato489@bigpond.com,Mentone,VIC,2026-01-02,Google
+C10728,Noah Lewis,Retail,noah.lewis424@bigpond.com,Hawthorn,VIC,2025-02-01,Farmers market
+C11156,Ethan Walker,Retail,ethan.walker937@bigpond.com,Northcote,VIC,2025-04-09,Instagram
+C10002,Yuki Thompson,Retail,yuki.thompson497@outlook.com,Prahran,VIC,2025-11-10,Referral
+C10228,Sarah Sato,Retail,sarah.sato159@bigpond.com,Bendigo,VIC,2025-11-27,Website
+C10134,Chloe Rossi,Retail,chloe.rossi600@bigpond.com,Elwood,vic,2025-04-04,Farmers market
+C10249,Hiroshi Lee,Retail,hiroshi.lee358@bigpond.com,Shepparton,VIC,2026-01-22,Instagram
+C11308,Ben Patel,Retail,ben.patel580@icloud.com,Moorabbin,VIC,2026-05-31,Instagram
+C10497,Mia King,Retail,mia.king688@yahoo.com.au,Sandringham,VIC,2026-04-20,Website
+C10961,Arjun Thompson,Retail,arjun.thompson647@gmail.com,Northcote,Victoria,2025-05-17,Instagram
+C10336,Oliver Young,Retail,oliver.young742@icloud.com,Moorabbin,VIC,2026-06-22,Google
+C10440,Oliver Walker,Retail,oliver.walker682@yahoo.com.au,Perth,WA,2026-09-22,Google
+C11288,Henry Nguyen,Retail,henry.nguyen100@gmail.com,Northcote,VIC,2025-07-30,Google
+C11167,Henry Tran,Retail,henry.tran657@yahoo.com.au,Prahran,VIC ,2026-09-22,Instagram
+C11270,Yuki Murphy,Retail,yuki.murphy459@bigpond.com,Moorabbin,VIC,2026-09-03,Website
+C10813,Hiroshi Murphy,Retail,hiroshi.murphy338@outlook.com,Elwood,VIC,2026-09-02,Referral
+C11052,Leo Williams,Retail,leo.williams549@outlook.com,Camberwell,VIC,2025-10-14,Farmers market
+C10442,Wei Sato,Retail,wei.sato236@gmail.com,Camberwell,vic,2025-08-30,Instagram
+C11163,Grace Harris,Retail,grace.harris215@yahoo.com.au,Newcastle,New South Wales,2026-04-10,Instagram
+C11388,Wei Williams,Retail,wei.williams684@yahoo.com.au,Brighton,VIC ,2026-05-08,Instagram
+C11114,Sofia Harris,Retail,sofia.harris785@yahoo.com.au,Bendigo,VIC,2025-07-21,Referral
+C10839,Lachlan Thompson,Retail,lachlan.thompson827@outlook.com,Footscray,VIC,2025-03-20,Google
+C11048,Mateo Wang,Retail,mateo.wang97@outlook.com,Perth,WA,2026-01-29,Referral
+C11633,Ruby Lee,Retail,ruby.lee118@gmail.com,Collingwood,Victoria,16/07/2026,Farmers market
+C11104,Tom Scott,Retail,tom.scott866@outlook.com,Fitzroy,VIC,2026-05-10,Google
+C11150,James Lee,Retail,james.lee95@gmail.com,Glen Waverley,VIC ,2025-04-10,Farmers market
+C10243,Olivia Rossi,Retail,olivia.rossi58@icloud.com,Hobart,TAS,06/05/2025,Farmers market
+C11395,Sofia Taylor,Retail,sofia.taylor122@outlook.com,Bendigo,VIC,2026-07-21,Website
+C10684,Ella Hall,Retail,ella.hall54@outlook.com,Prahran,VIC,02/03/2026,Referral
+C11351,Chloe Taylor,Retail,chloe.taylor184@yahoo.com.au,Carlton,VIC,12/08/2025,Website
+C11604,Liam Chen,Retail,liam.chen199@bigpond.com,Canberra,ACT,2026-08-20,Google
+C10658,Sarah Kelly,Retail,sarah.kelly294@yahoo.com.au,Camberwell,VIC,2024-12-16,Website
+C10505,Ethan Brown,Retail,ethan.brown810@bigpond.com,Bendigo,VIC,2026-08-30,Referral
+C10409,James Taylor,Retail,james.taylor467@yahoo.com.au,Elwood,VIC,2025-08-29,Google
+C12036,Harper Brown,Retail,harper.brown333@bigpond.com,Prahran,vic,2026-08-21,Farmers market
+C11106,Liam Murphy,Retail,liam.murphy544@yahoo.com.au,Geelong,VIC,2025-08-13,Instagram
+C11493,Ava Young,Retail,ava.young220@bigpond.com,Canberra,ACT,2025-07-21,Website
+C11256,Mia Thompson,Retail,mia.thompson333@bigpond.com,Richmond,VIC,2025-01-28,Instagram
+C11526,Matilda Wilson,Retail,matilda.wilson520@gmail.com,Coburg,VIC,2026-02-28,Instagram
+C11062,Lachlan Patel,Retail,lachlan.patel266@outlook.com,Box Hill,VIC,2025-03-22,Google
+C10141,Ben Johnson,Retail,ben.johnson591@outlook.com,Prahran,VIC,2026-08-08,Google
+C10547,isla ryan ,Retail,isla.ryan677@outlook.com,Ballarat,Victoria,28/03/2025,Referral
+C10901,Omar Williams,Retail,omar.williams269@gmail.com,Sandringham,VIC,2025-12-30,Farmers market
+C10638,Zoe Jones,Retail,zoe.jones593@bigpond.com,Richmond,VIC,2025-03-06,Farmers market
+C11261,Zoe Green,Retail,zoe.green406@bigpond.com,Canberra,ACT,2026-10-30,Referral
+C11441,Liam Martin,Retail,liam.martin886@gmail.com,,NSW,27/09/2025,Farmers market
+C10689,Grace Martin,Retail,grace.martin432@yahoo.com.au,Elwood,VIC,2026-05-07,Farmers market
+C11629,Mei King,Retail,mei.king745@outlook.com,Sydney,NSW,2025-06-08,Google
+C10622,Aisha Tran,Retail,aisha.tran448@bigpond.com,Carlton,VIC,2025-05-13,Google
+C10851,Sarah Kim,Retail,sarah.kim107@icloud.com,Prahran,VIC,2025-10-03,Farmers market
+C10584,Tom Johnson,Retail,tom.johnson321@gmail.com,Cheltenham,VIC,2025-02-24,Farmers market
+W248,Stone Eatery,Wholesale,orders@stoneeatery.com.au,Cheltenham,VIC,2024-10-31,Wholesale rep
+C10333,Yuki Green,Retail,yuki.green507@gmail.com,Cheltenham,VIC,28/03/2025,Website
+C11294,Harper Allen,Retail,harper.allen201@bigpond.com,Box Hill,VIC,2026-05-02,Farmers market
+C11362,Ava Hall,Retail,ava.hall688@yahoo.com.au,Brisbane,QLD,2025-03-01,Referral
+C11116,Ava Murphy,Retail,ava.murphy630@gmail.com,Coburg,VIC,25/09/2026,Google
+C11105,Tom Thompson,Retail,tom.thompson343@icloud.com,Camberwell,VIC,2026-01-25,Google
+C12016,Oliver Brown ,Retail,oliver.brown774@bigpond.com,Carlton,VIC,2025-12-07,Google
+C99999,TEST ACCOUNT,Retail,test@southsideroasters.com.au,Cheltenham,VIC,2025-07-01,Website
