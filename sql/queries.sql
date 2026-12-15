@@ -5,6 +5,19 @@
 
 -- Q1. Data check: orders by status, and number of duplicate rows in order_items
 
+-- Q1a. What statuses exist?
+SELECT DISTINCT status FROM orders;
+
+-- Q1b. How many orders per status?
+SELECT status, COUNT(*) AS orders
+FROM orders
+GROUP BY status
+ORDER BY COUNT(*) DESC;
+
+-- Q1c. How many duplicate rows are in order_items?
+SELECT
+    (SELECT COUNT(*) FROM order_items)
+  - (SELECT COUNT(*) FROM (SELECT DISTINCT * FROM order_items)) AS duplicate_rows;
 
 -- Q2. Revenue by channel, with % of total
 
